@@ -1,6 +1,7 @@
 ---
 titulo: "¿Cuándo llegará la IA general? Mejor preguntar otra cosa"
-fecha: 2026-12-28
+fecha: 2026-12-17
+fijado: true
 resumen: "Nadie sabe la fecha, y quizá la pregunta esté mal planteada. Lo que sí se puede medir: cuánto duran las tareas que la IA hace sola, y a qué ritmo crece."
 categoria: Capacidades
 etiquetas: [capacidades, plazos, agentes]
