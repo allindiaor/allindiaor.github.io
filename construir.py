@@ -90,6 +90,7 @@ def a_fecha(v, ruta):
 
 
 RESOLVER = None  # lo fija main() con la base cargada
+CITAR = None
 
 
 def preparar_md(texto):
@@ -98,8 +99,9 @@ def preparar_md(texto):
         texto = re.sub(r"\]\(#([a-z]{1,3}-[^)\s]+)\)",
                        lambda m: f"]({RESOLVER(m.group(1)) or '#'})", texto)
     texto = re.sub(r"\]\((?:\.\./)*figuras/", "](/figuras/", texto)
+    citar = CITAR or esc
     texto = re.sub(r"\[@([^\]]+)\]",
-                   lambda m: '<span class="cita">(' + esc(m.group(1).replace("@", "")) + ")</span>",
+                   lambda m: '<span class="cita">(' + "; ".join(citar(c.strip().lstrip("@")) for c in m.group(1).split(";")) + ")</span>",
                    texto)
     return texto
 
@@ -255,11 +257,12 @@ def main():
     articulos = cargar_entradas("articulos")
     noticias = cargar_entradas("noticias")
     paginas = {p.stem: leer_md(p) for p in (RAIZ / "contenido" / "paginas").glob("*.md")}
-    global RESOLVER
+    global RESOLVER, CITAR
     base = Base(RAIZ / "datos" / "base.json", md_a_html)
     _b.SEG = _b.seguimiento(RAIZ)
     if base.ok:
         RESOLVER = base.resolver_hash
+        CITAR = base.cita_fuente
     articulos = cargar_entradas("articulos")  # otra vez, ya con los enlaces resueltos
     noticias = cargar_entradas("noticias")
     predicciones = base.tipos("prediccion") if base.ok else []
