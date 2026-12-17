@@ -218,7 +218,7 @@ def pagina(titulo, cuerpo, activa="/", descripcion=None, con_lateral=True, later
 def tarjeta(e):
     return f"""<a class="tarjeta" href="{e['url']}">
 <div class="tarjeta-imagen {e['color']}"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{e['icono']}"/></svg></div>
-<div class="tarjeta-cuerpo"><span class="categoria {e['color']}">{esc(e.get('categoria', 'Artículo'))}</span>
+<div class="tarjeta-cuerpo">{'<span class="fijado">Fijado</span>' if e.get('fijado') else ''}<span class="categoria {e['color']}">{esc(e.get('categoria', 'Artículo'))}</span>
 <h3>{esc(e['titulo'])}</h3><p>{esc(e['resumen'])}</p><span class="meta">{fecha_corta(e['fecha'])}</span></div></a>"""
 
 
@@ -302,7 +302,8 @@ def main():
         partes.append('<section aria-labelledby="h-noticias">'
                       + cabecera_seccion("Últimas noticias", "/noticias/", "Todas las noticias →").replace('class="titulo-seccion"', 'class="titulo-seccion" id="h-noticias"')
                       + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias[:5]) + "</div></section>")
-    resto = [a for a in articulos if a is not destacado][:6]
+    resto = [a for a in articulos if a is not destacado]
+    resto = ([a for a in resto if a.get("fijado")] + [a for a in resto if not a.get("fijado")])[:6]  # fijados siempre primero
     if resto:
         partes.append("<section>" + cabecera_seccion("Artículos recientes", "/articulos/")
                       + '<div class="tarjetas">' + "".join(tarjeta(a) for a in resto) + "</div></section>")

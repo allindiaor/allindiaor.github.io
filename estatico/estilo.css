@@ -207,3 +207,4 @@ section+section{margin-top:28px}
 @media (max-width:760px){.marcador{grid-template-columns:repeat(2,1fr)}.fila-pred,.fila-ejes,.fila-hoy{grid-template-columns:1fr;gap:4px}.fila-ejes .fila-titulo,.fila-hoy .fila-titulo{display:none}.fila-hoy{inset:20px 0 0 0}.panel-pred{padding:14px}}
 .tick-hoy{position:absolute;top:-6px;bottom:-6px;border-left:2px dashed var(--oro)}
 .anio.a-ini{transform:none}.anio.a-fin{transform:translateX(-100%)}
+.fijado{display:inline-block;margin-right:6px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;padding:2px 8px;border-radius:999px;background:var(--oro);color:#1a1500}
