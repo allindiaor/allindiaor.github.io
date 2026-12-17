@@ -290,7 +290,7 @@ def main():
     destacado = next((a for a in articulos if a.get("destacado")), articulos[0] if articulos else None)
     partes = []
     if destacado:
-        figura = (LOGO.replace('width="40" height="40"', 'width="240" height="240"') if destacado.get("imagen") == "/logo.svg" else
+        figura = (LOGO.replace('width="40" height="40"', 'width="220" height="220"') + '<span class="hecho-en">Made in Asturies</span>' if destacado.get("imagen") == "/logo.svg" else
                   f'<img src="{esc(destacado["imagen"])}" alt="">' if destacado.get("imagen") else
                   f'<svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="{destacado["icono"]}"/></svg>')
         partes.append(f"""<a class="destacado" href="{destacado['url']}">
