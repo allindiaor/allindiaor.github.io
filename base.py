@@ -513,7 +513,7 @@ def panel_predicciones(base, preds, hoy=None, completo=True):
     for x in preds:
         c = ESTADOS.get(str(x.get("situacion", "pendiente")), ("", "pend"))[1]
         cuenta[c] = cuenta.get(c, 0) + 1
-    marcador = "".join(f'<div class="marca m-{c}"><strong>{cuenta.get(c, 0)}</strong><span>{t}</span></div>'
+    marcador = "".join(f'<div class="marca-pred m-{c}"><strong>{cuenta.get(c, 0)}</strong><span>{t}</span></div>'
                        for c, t in (("ok", "cumplidas"), ("pend", "en curso"), ("duda", "en duda"), ("ko", "fallidas")))
     a0 = min(i for _, i, _ in filas).year
     a1 = max(f for _, _, f in filas).year + 1
@@ -540,6 +540,6 @@ def panel_predicciones(base, preds, hoy=None, completo=True):
     return (f'<div class="panel-pred">'
             f'<div class="marcador">{marcador}</div>'
             f'<div class="cronologia"><div class="fila-ejes"><span class="fila-titulo"></span><span class="pista ejes">{ejes}'
-            f'<span class="hoy" style="left:{hoy_p:.2f}%">hoy</span></span></div>'
+            f'<span class="hoy-pred" style="left:{hoy_p:.2f}%">hoy</span></span></div>'
             + "".join(cuerpo)
             + '</div><p class="leyenda">Cada barra va de cuándo se hizo la predicción a su plazo. La parte rellena es el tiempo ya transcurrido, la línea discontinua marca hoy y el punto, la fecha límite.</p></div>')
