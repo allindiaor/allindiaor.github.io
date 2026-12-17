@@ -13,3 +13,6 @@ menu:
   - {nombre: Conceptos, url: /conceptos/}
   - {nombre: La base, url: /investigacion/}
   - {nombre: Acerca de, url: /acerca/}
+# Códigos para demostrar a Google y Bing que el sitio es tuyo (los da cada buscador al dar de alta el sitio).
+verificacion_google: ""
+verificacion_bing: ""
