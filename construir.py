@@ -311,8 +311,7 @@ def main():
                   key=lambda p: str(p.get("horizonte") or "9999"))[:3]
     if predicciones:
         partes.append('<section class="seccion-pred">' + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
-                      + panel_predicciones(base, predicciones)
-                      + '<div class="predicciones">' + "".join(tarjeta_pred(base, p) for p in pend) + "</div></section>")
+                      + panel_predicciones(base, predicciones) + "</section>")
         partes.insert(1 if destacado else 0, partes.pop())  # justo debajo del destacado
     escribir("index.html", pagina(None, "".join(partes), "/", lateral=lat))
 
