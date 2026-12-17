@@ -1,0 +1,136 @@
+/* L'Allindiaor · azul y oro de la bandera asturiana */
+:root{color-scheme:light dark;
+--fondo:light-dark(#fdfcfa,#111214);--tinta:light-dark(#17191e,#e9e7e2);--tinta2:light-dark(#3d414a,#c4c7ce);
+--tenue:light-dark(#5b606c,#a0a4ad);--linea:light-dark(#dddcd6,#2d3037);--suave:light-dark(#f3f1ec,#1a1c20);
+--tarjeta:light-dark(#fff,#17191d);--azul:light-dark(#0050a8,#79b0ff);--azul-suave:light-dark(#e6effa,#16263d);
+--oro:#f6c400;--oro-texto:light-dark(#7a5c00,#ffd54a);--oro-suave:light-dark(#fff6d6,#3a3010);
+--verde:light-dark(#0b6e66,#4fd1c5);--verde-suave:light-dark(#e4f3f1,#13302d);
+--violeta:light-dark(#7a2bc2,#c99bff);--violeta-suave:light-dark(#f2e9fb,#2c1d3d);
+--serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html[data-tema=claro]{color-scheme:light}html[data-tema=oscuro]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--sans);font-size:16px;line-height:1.55}
+a{color:inherit;text-decoration:none}a:hover{color:var(--azul)}
+.saltar{position:absolute;left:-999px}.saltar:focus{left:12px;top:12px;background:var(--tarjeta);padding:8px 12px;z-index:9}
+.contenedor{max-width:1280px;margin:0 auto;padding:0 24px}
+.tenue{color:var(--tenue)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;text-wrap:balance}
+
+/* Cabecera */
+.cabecera{border-bottom:1px solid var(--linea);background:var(--fondo)}
+.cabecera-fila{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.marca{display:flex;align-items:center;gap:10px}.marca>span{display:flex;flex-direction:column;line-height:1.1}
+.marca-nombre{font-family:var(--serif);font-size:24px;font-weight:700}.marca-lema{font-size:12px;color:var(--tenue)}
+.logo-picos{fill:none;stroke:var(--azul);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.logo-ojo{fill:none;stroke:var(--tinta);stroke-width:2.6;stroke-linejoin:round}
+.menu{display:flex;flex-wrap:wrap;gap:2px;flex:1 1 520px}
+.nav{padding:10px 12px;border-radius:8px;font-size:15px;color:var(--tinta2)}.nav:hover{background:var(--suave)}
+.nav.activa{color:var(--azul);font-weight:600}
+.botones{display:flex;gap:8px}
+.boton-icono{width:44px;height:44px;border-radius:10px;border:1px solid var(--linea);background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer}
+
+/* Rejilla principal */
+.rejilla{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start;padding-top:28px;padding-bottom:48px}
+.principal{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:36px}
+.lateral{flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.solo{padding-top:28px;padding-bottom:48px}
+.cab-seccion{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}
+.titulo-seccion{margin:0;font-size:26px}.ver,.mas{font-size:14px;color:var(--azul)}
+.intro{margin:-4px 0 18px;color:var(--tinta2)}
+
+/* Destacado */
+.destacado{display:flex;flex-wrap:wrap;border-radius:16px;overflow:hidden;background:var(--tarjeta);border:1px solid var(--linea);transition:transform .15s,box-shadow .15s}
+.destacado-imagen{flex:1 1 320px;min-height:260px;display:grid;place-items:center;padding:24px}
+.destacado-imagen img{max-width:100%;max-height:300px}
+.destacado-texto{flex:1 1 340px;padding:28px 32px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.destacado-texto p{margin:0;color:var(--tinta2)}
+.sobretitulo{font-size:13px;color:var(--tenue)}.marca-destacado{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--azul)}
+.titulo-destacado{margin:0;font-size:34px;line-height:1.15}
+.meta{font-size:13px;color:var(--tenue)}
+
+/* Noticias, incidentes */
+.lista-noticias,.lista-incidentes{border:1px solid var(--linea);border-radius:14px;background:var(--tarjeta)}
+.noticia,.incidente{display:flex;gap:16px;padding:14px 18px;align-items:baseline}
+.noticia+.noticia,.incidente+.incidente{border-top:1px solid var(--linea)}
+.noticia-fecha{flex:0 0 72px;font-size:13px;font-weight:600;color:var(--azul)}
+.noticia-texto{flex:1 1 auto;min-width:0}
+.bloque-texto{display:block;font-size:14px;margin-top:4px}
+.etiqueta{display:inline-block;padding:5px 10px;border-radius:999px;font-size:13px;background:var(--suave);color:var(--tinta2);white-space:nowrap}
+
+/* Tarjetas */
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.tarjeta{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:var(--tarjeta);border:1px solid var(--linea);transition:transform .15s,box-shadow .15s}
+.tarjeta:hover,.destacado:hover{transform:translateY(-2px);box-shadow:0 8px 24px light-dark(rgba(0,0,0,.08),rgba(0,0,0,.4))}
+.tarjeta-imagen{height:120px;display:grid;place-items:center}
+.tarjeta-cuerpo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px}
+.tarjeta-cuerpo h3{margin:0;font-size:19px}.tarjeta-cuerpo p{margin:0;font-size:14px;color:var(--tenue)}
+.categoria{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:none!important}
+.c-azul{background:var(--azul-suave);color:var(--azul)}.c-oro{background:var(--oro-suave);color:var(--oro-texto)}
+.c-verde{background:var(--verde-suave);color:var(--verde)}.c-violeta{background:var(--violeta-suave);color:var(--violeta)}
+
+/* Predicciones */
+.predicciones{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.prediccion{padding:18px;border-radius:14px;border:1px solid var(--linea);background:var(--suave);display:flex;flex-direction:column;gap:10px}
+.prediccion p{margin:0}.prediccion-cab{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--tenue)}
+.plazo{font-weight:700;color:var(--violeta)}
+.estado{align-self:flex-start;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--violeta);color:var(--violeta)}
+
+/* Banda del visor */
+.banda-visor{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding:26px 28px;border-radius:16px;background:light-dark(#17191e,#e9e7e2);color:light-dark(#fdfcfa,#111214)}
+.banda-visor:hover{color:light-dark(#fdfcfa,#111214)}
+.banda-visor>div{flex:1 1 360px;display:flex;flex-direction:column;gap:6px}
+.titulo-serif{font-family:var(--serif);font-weight:600;margin:0}.grande{font-size:24px}
+.boton{display:inline-block;padding:12px 20px;border-radius:10px;background:var(--azul);color:light-dark(#fff,#0b1626);font-weight:600;font-size:15px;text-align:center}
+.boton:hover{color:light-dark(#fff,#0b1626)}.boton.oro{background:var(--oro);color:#1a1500}
+
+/* Lateral */
+.titulo-lateral{margin:0 0 12px;font-family:var(--sans);font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--tenue);font-weight:700}
+.recientes{display:flex;flex-direction:column;gap:12px}.recientes a{font-size:15px;line-height:1.4;padding-left:12px;border-left:2px solid var(--linea)}
+.caja{padding:18px;border-radius:14px;border:1px solid var(--linea);background:var(--tarjeta)}
+.caja.suave{background:var(--azul-suave);border:0;display:flex;flex-direction:column;gap:10px}.caja.suave p{margin:0;font-size:14px}
+.nube{display:flex;flex-wrap:wrap;gap:8px}.nube+.mas{display:inline-block;margin-top:10px}
+.archivo-lista a{display:flex;justify-content:space-between;font-size:15px;padding:6px 0;border-bottom:1px solid var(--linea)}
+.cal-cab{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.cal-cab h2{margin:0;font-size:17px}.cal-cab button{width:36px;height:36px;border:0;background:transparent;color:inherit;cursor:pointer;font-size:18px;border-radius:8px}
+.cal-cab button:hover{background:var(--suave)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:13px}
+.cal .dia-sem{font-size:11px;font-weight:700;color:var(--tenue)}
+.cal .dia{aspect-ratio:1;display:grid;place-items:center;border-radius:8px}
+.cal a.dia{background:var(--azul-suave);color:var(--azul);font-weight:700}
+.cal .hoy{outline:2px solid var(--azul)}
+.cal-nota{margin:12px 0 0;font-size:12px;color:var(--tenue)}
+
+/* Entrada */
+.entrada{max-width:760px}
+.miga{font-size:14px;color:var(--azul);margin-bottom:8px}
+.titulo-entrada{font-size:40px;margin:0 0 12px;line-height:1.12}
+.entradilla{font-size:19px;color:var(--tinta2);margin:0 0 12px}
+.prosa{font-size:18px;line-height:1.7;margin-top:28px}
+.prosa h2{font-size:28px;margin:40px 0 12px}.prosa h3{font-size:22px;margin:32px 0 8px}
+.prosa a{color:var(--azul);text-decoration:underline;text-underline-offset:3px}
+.prosa figure{margin:28px 0}.prosa figure img{max-width:100%;height:auto;display:block;margin:0 auto;background:#fff;border-radius:10px;padding:8px}
+.prosa figcaption{font-size:14px;color:var(--tenue);text-align:center;margin-top:8px}
+.prosa blockquote{margin:24px 0;padding:4px 20px;border-left:4px solid var(--oro);color:var(--tinta2)}
+.tabla{overflow-x:auto;margin:24px 0}.prosa table{border-collapse:collapse;font-size:15px;width:100%}
+.prosa th,.prosa td{border-bottom:1px solid var(--linea);padding:8px 10px;text-align:left;vertical-align:top}
+.prosa th{background:var(--suave)}
+.cita{font-size:.85em;color:var(--tenue)}
+.pie-entrada{margin-top:32px}
+
+/* Buscador */
+.etiqueta-campo{display:block;font-weight:600;margin:16px 0 6px}
+.campo{width:100%;height:48px;padding:0 14px;border-radius:10px;border:1px solid var(--linea);background:var(--tarjeta);color:inherit;font-size:16px;margin-bottom:18px}
+#resultados:empty{display:none}
+
+/* Pie */
+.pie{border-top:1px solid var(--linea)}
+.pie-fila{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:24px;font-size:14px;color:var(--tenue)}
+
+@media (max-width:760px){.cabecera-fila{gap:10px 8px}.marca-nombre{font-size:21px}.marca-lema{font-size:11px}.marca{gap:8px}.boton-icono{width:40px;height:40px}.botones{gap:6px}.botones{margin-left:auto}
+.menu{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;margin:0 -24px;padding:0 18px;scrollbar-width:none}
+.nav{white-space:nowrap}.destacado-imagen{min-height:0;padding:20px}.destacado-imagen svg{width:140px;height:140px}
+.destacado-imagen img{max-height:160px}.destacado-texto{padding:22px}}
+@media (max-width:640px){.titulo-destacado{font-size:27px}.titulo-entrada{font-size:31px}.prosa{font-size:17px}
+.noticia,.incidente{flex-wrap:wrap;gap:6px 12px}.noticia-fecha{flex-basis:auto}}
+@media (prefers-reduced-motion:reduce){.tarjeta,.destacado{transition:none}.tarjeta:hover,.destacado:hover{transform:none}}

@@ -1,0 +1,15 @@
+# Configuración general de L'Allindiaor
+titulo: "L'Allindiaor"
+lema: "Allindiando la intelixencia artificial"
+descripcion: "Divulgación rigurosa sobre el desarrollo y los riesgos de la inteligencia artificial."
+url: "https://allindiaor.github.io"
+autor: "L'Allindiaor"
+licencia: "CC BY 4.0"
+menu:
+  - {nombre: Inicio, url: /}
+  - {nombre: Artículos, url: /articulos/}
+  - {nombre: Noticias, url: /noticias/}
+  - {nombre: Incidentes, url: /incidentes/}
+  - {nombre: Predicciones, url: /predicciones/}
+  - {nombre: Explorar la base, url: /visor/}
+  - {nombre: Acerca de, url: /acerca/}
