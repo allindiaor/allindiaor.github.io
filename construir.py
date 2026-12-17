@@ -200,7 +200,7 @@ def pagina(titulo, cuerpo, activa="/", descripcion=None, con_lateral=True, later
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera"><div class="contenedor cabecera-fila">
-<a class="marca" href="/">{LOGO}<span><span class="marca-nombre">{esc(CFG['titulo'])}</span><span class="marca-lema">{esc(CFG['lema'])}</span></span></a>
+<a class="marca" href="/">{LOGO}<span><span class="marca-fila"><span class="marca-nombre">{esc(CFG['titulo'])}</span><span class="marca-origen">Fechu n'Asturies</span></span><span class="marca-lema">{esc(CFG['lema'])}</span></span></a>
 <nav class="menu" aria-label="Secciones">{menu}</nav>
 <div class="botones"><a class="boton-icono" href="/buscar/" aria-label="Buscar">{ICONO_BUSCAR}</a>
 <button class="boton-icono" id="cambiar-tema" type="button" aria-label="Cambiar entre modo claro y oscuro">{ICONO_LUNA}</button></div>
@@ -290,7 +290,7 @@ def main():
     destacado = next((a for a in articulos if a.get("destacado")), articulos[0] if articulos else None)
     partes = []
     if destacado:
-        figura = (LOGO.replace('width="40" height="40"', 'width="220" height="220"') + '<span class="hecho-en">Made in Asturies</span>' if destacado.get("imagen") == "/logo.svg" else
+        figura = (LOGO.replace('width="40" height="40"', 'width="140" height="140"') + '<span class="hecho-en">Fechu n&#39;Asturies</span>' if destacado.get("imagen") == "/logo.svg" else
                   f'<img src="{esc(destacado["imagen"])}" alt="">' if destacado.get("imagen") else
                   f'<svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="{destacado["icono"]}"/></svg>')
         partes.append(f"""<a class="destacado" href="{destacado['url']}">
