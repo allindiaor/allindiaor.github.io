@@ -49,3 +49,7 @@ python -m http.server 8000
 ```
 
 y abre http://localhost:8000
+
+## Seguimiento de predicciones
+
+`datos/seguimiento.yaml` da a cada predicción un título corto y, si se puede medir, un indicador de progreso (valor actual, objetivo, fecha y fuente). La portada y /predicciones/ muestran con eso el marcador, la línea de tiempo y las barras de progreso. El estado (pendiente, cumplida, fallida, en-duda, parcial) viene de la base. El sitio se reconstruye cada día para que las cuentas atrás estén al día.

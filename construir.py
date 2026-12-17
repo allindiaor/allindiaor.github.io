@@ -26,7 +26,8 @@ import unicodedata
 import markdown
 import yaml
 
-from base import Base, tarjeta_pred
+import base as _b
+from base import Base, tarjeta_pred, panel_predicciones
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 SALIDA = RAIZ / "_sitio"
@@ -256,6 +257,7 @@ def main():
     paginas = {p.stem: leer_md(p) for p in (RAIZ / "contenido" / "paginas").glob("*.md")}
     global RESOLVER
     base = Base(RAIZ / "datos" / "base.json", md_a_html)
+    _b.SEG = _b.seguimiento(RAIZ)
     if base.ok:
         RESOLVER = base.resolver_hash
     articulos = cargar_entradas("articulos")  # otra vez, ya con los enlaces resueltos
@@ -300,9 +302,11 @@ def main():
                       + '<div class="tarjetas">' + "".join(tarjeta(a) for a in resto) + "</div></section>")
     pend = sorted([p for p in predicciones if p.get("situacion", "pendiente") == "pendiente"],
                   key=lambda p: str(p.get("horizonte") or "9999"))[:3]
-    if pend:
-        partes.append("<section>" + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
+    if predicciones:
+        partes.append('<section class="seccion-pred">' + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
+                      + panel_predicciones(base, predicciones)
                       + '<div class="predicciones">' + "".join(tarjeta_pred(base, p) for p in pend) + "</div></section>")
+        partes.insert(1 if destacado else 0, partes.pop())  # justo debajo del destacado
     escribir("index.html", pagina(None, "".join(partes), "/", lateral=lat))
 
     # Entradas individuales

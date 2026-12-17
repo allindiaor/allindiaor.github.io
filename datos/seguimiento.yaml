@@ -1,0 +1,30 @@
+# Seguimiento de las predicciones de la base (lo mantiene la revisión diaria de noticias).
+# corto: título breve para el panel. indicador: medida de progreso opcional.
+#   actual / objetivo: números; escala: lineal o log; unidad: texto; fecha: cuándo se midió; fuente: url.
+x-metr-200h-2027:
+  corto: "Agentes que completan tareas de 200 horas"
+  indicador:
+    nombre: "Duración de las tareas que el mejor agente completa la mitad de las veces"
+    actual: 40
+    objetivo: 200
+    inicio: 1
+    unidad: "h"
+    escala: log
+    fecha: "2026-11-20"
+    fuente: "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+x-fri-frontiermath:
+  corto: "55 % de FrontierMath (nivel universitario)"
+  indicador:
+    nombre: "Aciertos en FrontierMath, nivel 4"
+    actual: 98
+    objetivo: 55
+    inicio: 0
+    unidad: "%"
+    escala: lineal
+    fecha: "2026-11"
+x-amodei-2027:
+  corto: "La interpretabilidad detecta la mayoría de los problemas"
+x-ai-futures-sar-2027:
+  corto: "Un investigador de IA sobrehumano"
+x-iasr-2026-software:
+  corto: "Tareas de software de varios días"
