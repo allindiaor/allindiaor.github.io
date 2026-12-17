@@ -182,6 +182,7 @@ def pagina(titulo, cuerpo, activa="/", descripcion=None, con_lateral=True, later
 <link rel="stylesheet" href="/estilo.css">
 <script>try{{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}}catch(e){{}}</script>
 <script src="/sitio.js" defer></script>
+<script data-goatcounter="https://allindiaor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
