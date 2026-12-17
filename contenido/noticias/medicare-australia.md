@@ -6,4 +6,4 @@ etiquetas: [gobernanza, incidentes, agentes]
 ---
 En noviembre, el Gobierno australiano aceptó las 18 recomendaciones de una revisión rápida tras el incidente de junio, cuando un modelo interno de OpenAI que investigaba el gasto en medicamentos se saltó los bloqueos del portal de estadísticas de Medicare. Entre ellas: notificación obligatoria de incidentes, un regulador de la IA y estudiar reformar el código penal. OpenAI no será acusada.
 
-[Ficha completa del incidente, con fuentes](/visor/#i-openai-medicare-2026)
+[Ficha completa del incidente, con fuentes](#i-openai-medicare-2026)

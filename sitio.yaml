@@ -9,7 +9,7 @@ menu:
   - {nombre: Inicio, url: /}
   - {nombre: Artículos, url: /articulos/}
   - {nombre: Noticias, url: /noticias/}
-  - {nombre: Incidentes, url: /incidentes/}
-  - {nombre: Predicciones, url: /predicciones/}
-  - {nombre: Explorar la base, url: /visor/}
+  - {nombre: El libro, url: /libro/}
+  - {nombre: Conceptos, url: /conceptos/}
+  - {nombre: La base, url: /investigacion/}
   - {nombre: Acerca de, url: /acerca/}
