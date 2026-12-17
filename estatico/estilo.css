@@ -134,3 +134,4 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;text-wrap:bala
 @media (max-width:640px){.titulo-destacado{font-size:27px}.titulo-entrada{font-size:31px}.prosa{font-size:17px}
 .noticia,.incidente{flex-wrap:wrap;gap:6px 12px}.noticia-fecha{flex-basis:auto}}
 @media (prefers-reduced-motion:reduce){.tarjeta,.destacado{transition:none}.tarjeta:hover,.destacado:hover{transform:none}}
+.caja .titulo-serif{font-size:19px;margin-bottom:8px}.texto-caja{margin:0 0 14px;font-size:14px;color:var(--tinta2)}
