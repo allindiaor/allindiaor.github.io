@@ -231,6 +231,7 @@ def lateral(entradas, etiquetas, meses):
 <section class="bloque caja" id="calendario" aria-label="Calendario de entradas"><noscript>Activa JavaScript para ver el calendario.</noscript></section>
 <section class="bloque"><h2 class="titulo-lateral">Etiquetas</h2><div class="nube">{nubes}</div><a class="mas" href="/etiquetas/">Todas las etiquetas →</a></section>
 <section class="bloque"><h2 class="titulo-lateral">Archivo</h2><div class="archivo-lista">{archivo}</div></section>
+<section class="bloque caja"><h2 class="titulo-serif">Explorar la base de conocimiento</h2><p class="texto-caja">Conceptos, experimentos, autores, normas y fuentes, enlazados entre sí, con el libro completo por capítulos.</p><a class="boton oro" href="/visor/">Abrir el visor →</a></section>
 <section class="bloque caja suave"><h2 class="titulo-serif">Sigue a L'Allindiaor</h2><p>Recibe cada entrada nueva en tu lector de noticias. El boletín por correo llegará pronto.</p><a class="boton" href="/feed.xml">Suscribirse por RSS</a></section>"""
 
 
@@ -294,9 +295,6 @@ def main():
     if pend:
         partes.append("<section>" + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
                       + '<div class="predicciones">' + "".join(tarjeta_prediccion(p) for p in pend) + "</div></section>")
-    partes.append("""<a class="banda-visor" href="/visor/"><div><span class="titulo-serif grande">Explorar la base de conocimiento</span>
-<span>Conceptos, experimentos, autores, normas y fuentes, enlazados entre sí, con el libro completo por capítulos.</span></div>
-<span class="boton oro">Abrir el visor →</span></a>""")
     escribir("index.html", pagina(None, "".join(partes), "/", lateral=lat))
 
     # Entradas individuales
