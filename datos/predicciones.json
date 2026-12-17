@@ -1,0 +1,47 @@
+[
+ {
+  "id": "x-ai-futures-sar-2027",
+  "enunciado": "En 2027 habrá un «investigador de IA sobrehumano»: un sistema que hace investigación en IA mejor que los mejores investigadores humanos (mediana de Daniel Kokotajlo: mayo de 2027).",
+  "quien": "Daniel Kokotajlo y AI Futures Project",
+  "fecha": "2026-11",
+  "horizonte": "2027",
+  "horizonte_texto": "2027",
+  "situacion": "pendiente"
+ },
+ {
+  "id": "x-amodei-2027",
+  "enunciado": "Para 2027, la interpretabilidad podrá detectar con fiabilidad la mayoría de los problemas de un modelo (objetivo declarado de Anthropic).",
+  "quien": "Dario Amodei (Anthropic)",
+  "fecha": "2025-04",
+  "horizonte": "2027",
+  "horizonte_texto": "2027",
+  "situacion": "pendiente"
+ },
+ {
+  "id": "x-fri-frontiermath",
+  "enunciado": "Los expertos dan un 50 % de probabilidad a que los modelos de IA acierten el 55 % de los problemas de FrontierMath de nivel universitario en 2027, y el 75 % en 2030.",
+  "quien": "Forecasting Research Institute (encuesta a expertos)",
+  "fecha": "2025",
+  "horizonte": "2027",
+  "horizonte_texto": "2027",
+  "situacion": "cumplida"
+ },
+ {
+  "id": "x-metr-200h-2027",
+  "enunciado": "Si la tendencia sigue, hacia julio de 2027 los mejores agentes completarán la mitad de las veces tareas que a un experto humano le llevan 200 horas (unas cinco semanas de trabajo).",
+  "quien": "METR",
+  "fecha": "2026-11-20",
+  "horizonte": "2027-07",
+  "horizonte_texto": "julio 2027",
+  "situacion": "pendiente"
+ },
+ {
+  "id": "x-iasr-2026-software",
+  "enunciado": "Si las capacidades siguen mejorando al ritmo actual, en 2030 los sistemas de IA completarán tareas acotadas de ingeniería de software que a un ingeniero humano le llevan varios días.",
+  "quien": "International AI Safety Report 2026",
+  "fecha": "2026-02-03",
+  "horizonte": "2030",
+  "horizonte_texto": "2030",
+  "situacion": "pendiente"
+ }
+]
