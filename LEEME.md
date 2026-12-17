@@ -53,3 +53,7 @@ y abre http://localhost:8000
 ## Seguimiento de predicciones
 
 `datos/seguimiento.yaml` da a cada predicción un título corto y, si se puede medir, un indicador de progreso (valor actual, objetivo, fecha y fuente). La portada y /predicciones/ muestran con eso el marcador, la línea de tiempo y las barras de progreso. El estado (pendiente, cumplida, fallida, en-duda, parcial) viene de la base. El sitio se reconstruye cada día para que las cuentas atrás estén al día.
+
+## Entradas programadas
+
+Una entrada con `fecha` futura no se publica hasta ese día: el sitio se reconstruye cada mañana (hacia las 5:17, hora peninsular) y la saca sola. El texto ya está en el repositorio público, así que quien mire el código puede leerlo antes.

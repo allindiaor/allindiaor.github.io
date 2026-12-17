@@ -32,6 +32,7 @@ from base import Base, tarjeta_pred, panel_predicciones
 RAIZ = pathlib.Path(__file__).resolve().parent
 SALIDA = RAIZ / "_sitio"
 BORRADORES = "--borradores" in sys.argv
+HOY = dt.date.today()
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -139,6 +140,8 @@ def cargar_entradas(tipo):
         e["tipo"] = tipo
         e["slug"] = meta.get("slug") or ruta.stem
         e["fecha"] = a_fecha(meta["fecha"], ruta)
+        if e["fecha"] > HOY and not BORRADORES:
+            continue  # programada: sale sola el día de su fecha (el sitio se reconstruye cada mañana)
         e["etiquetas"] = meta.get("etiquetas") or []
         e["html"] = md_a_html(cuerpo)
         e["minutos"] = minutos_lectura(cuerpo)
