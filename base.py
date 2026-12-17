@@ -329,7 +329,8 @@ class Base:
                   f'Situación: {esc(x.get("situacion", "pendiente"))}</p>'
                   + (f'<p><a href="{esc(x["url"])}">Fuente original ↗</a></p>' if x.get("url") else ""), "Predicciones")
         escribir("predicciones/index.html", pagina("Predicciones", cabecera_seccion("Predicciones", nivel="h1")
-                 + '<p class="intro">Qué se ha predicho sobre la IA, quién y para cuándo. Las revisamos cuando vence el plazo.</p>'
+                 + '<p class="intro">Qué se ha predicho sobre la IA, quién y para cuándo. Seguimos cada una con datos y las revisamos cuando vence el plazo.</p>'
+                 + panel_predicciones(self, pre)
                  + '<div class="predicciones">' + "".join(tarjeta_pred(self, x) for x in pre) + "</div>", "/predicciones/", lateral=lat))
 
         nor = sorted(self.tipos("norma"), key=lambda e: str(e.get("fecha", "")), reverse=True)
@@ -415,7 +416,130 @@ def texto_fecha(f, largo=False):
     return f
 
 
-def tarjeta_pred(base, x):
-    return f"""<a class="prediccion" href="{base.url(x['id'])}">
-<div class="prediccion-cab"><span class="plazo">Plazo: {esc(texto_fecha(x.get('horizonte'), True) or 'sin fecha')}</span><span>{esc(x.get('quien', ''))}</span></div>
-<p>{esc(x['enunciado'])}</p><span class="estado">{esc(str(x.get('situacion', 'pendiente')).capitalize())}</span></a>"""
+import datetime as _dt
+import math as _math
+
+ESTADOS = {"pendiente": ("En curso", "pend"), "cumplida": ("Cumplida", "ok"), "fallida": ("Fallida", "ko"),
+           "en-duda": ("En duda", "duda"), "parcial": ("Cumplida en parte", "duda")}
+
+
+def _fecha(f, fin):
+    """'2027' -> 31-12-2027 si fin, 1-1 si no; '2027-07' -> fin o principio de mes."""
+    f = str(f or "")
+    m = re.match(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", f)
+    if not m:
+        return None
+    a, me, d = int(m[1]), m[2], m[3]
+    if d:
+        return _dt.date(a, int(me), int(d))
+    if me:
+        me = int(me)
+        if fin:
+            sig = _dt.date(a + (me == 12), me % 12 + 1, 1)
+            return sig - _dt.timedelta(days=1)
+        return _dt.date(a, me, 1)
+    return _dt.date(a, 12, 31) if fin else _dt.date(a, 1, 1)
+
+
+def _cuenta(dias):
+    if dias < 0:
+        return "plazo vencido"
+    if dias < 60:
+        return f"faltan {dias} días"
+    meses = round(dias / 30.44)
+    if meses < 24:
+        return f"faltan {meses} meses"
+    return f"faltan {meses // 12} años y {meses % 12} meses" if meses % 12 else f"faltan {meses // 12} años"
+
+
+def _progreso(ind):
+    if not ind:
+        return ""
+    ini, act, obj = float(ind.get("inicio", 0)), float(ind["actual"]), float(ind["objetivo"])
+    if ind.get("escala") == "log":
+        f = lambda v: _math.log(max(v, 1e-9))
+        frac = (f(act) - f(ini)) / (f(obj) - f(ini))
+    else:
+        frac = (act - ini) / (obj - ini)
+    pct = max(0, min(1, frac)) * 100
+    u = esc(ind.get("unidad", ""))
+    num = lambda v: (f"{v:g}")
+    nota = " (escala logarítmica)" if ind.get("escala") == "log" else ""
+    return (f'<div class="progreso" title="{esc(ind.get("nombre", ""))}{nota}">'
+            f'<div class="progreso-cab"><span>{esc(ind.get("nombre", "Progreso"))}</span>'
+            f'<strong>{num(act)}{u} / {num(obj)}{u}</strong></div>'
+            f'<div class="barra"><span style="width:{pct:.1f}%"></span></div>'
+            f'<div class="progreso-pie">{round(pct)} % del camino{nota}'
+            + (f' · medido en {esc(texto_fecha(ind.get("fecha"), True))}' if ind.get("fecha") else "") + "</div></div>")
+
+
+def seguimiento(raiz):
+    p = raiz / "datos" / "seguimiento.yaml"
+    if not p.exists():
+        return {}
+    import yaml
+    return yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+
+
+SEG = {}
+
+
+def tarjeta_pred(base, x, hoy=None):
+    hoy = hoy or _dt.date.today()
+    s = SEG.get(x["id"], {})
+    est, cls = ESTADOS.get(str(x.get("situacion", "pendiente")), ("En curso", "pend"))
+    fin = _fecha(x.get("horizonte"), True)
+    cuenta = _cuenta((fin - hoy).days) if fin and cls == "pend" else ""
+    titulo = s.get("corto") or x["enunciado"]
+    return f"""<a class="prediccion p-{cls}" href="{base.url(x['id'])}">
+<div class="prediccion-cab"><span class="sello s-{cls}">{esc(est)}</span><span class="plazo">{esc(texto_fecha(x.get('horizonte'), True) or 'sin fecha')}</span></div>
+<h3>{esc(titulo)}</h3>
+<p class="tenue">{esc(x['enunciado']) if s.get('corto') else ''}</p>
+{_progreso(s.get('indicador'))}
+<div class="prediccion-pie"><span>{esc(x.get('quien', ''))}</span>{f'<strong>{cuenta}</strong>' if cuenta else ''}</div></a>"""
+
+
+def panel_predicciones(base, preds, hoy=None, completo=True):
+    """Marcador y línea de tiempo de las predicciones."""
+    hoy = hoy or _dt.date.today()
+    filas = []
+    for x in preds:
+        ini, fin = _fecha(x.get("fecha"), False), _fecha(x.get("horizonte"), True)
+        if ini and fin:
+            filas.append((x, ini, fin))
+    if not filas:
+        return ""
+    cuenta = {}
+    for x in preds:
+        c = ESTADOS.get(str(x.get("situacion", "pendiente")), ("", "pend"))[1]
+        cuenta[c] = cuenta.get(c, 0) + 1
+    marcador = "".join(f'<div class="marca m-{c}"><strong>{cuenta.get(c, 0)}</strong><span>{t}</span></div>'
+                       for c, t in (("ok", "cumplidas"), ("pend", "en curso"), ("duda", "en duda"), ("ko", "fallidas")))
+    a0 = min(i for _, i, _ in filas).year
+    a1 = max(f for _, _, f in filas).year + 1
+    t0, t1 = _dt.date(a0, 1, 1), _dt.date(a1, 1, 1)
+    pos = lambda d: (d - t0).days / (t1 - t0).days * 100
+    ejes = "".join(f'<span class="anio{" a-ini" if a == a0 else " a-fin" if a == a1 else ""}" style="left:{pos(_dt.date(a, 1, 1)):.2f}%">{a}</span>' for a in range(a0, a1 + 1))
+    lineas = "".join(f'<span class="guia" style="left:{pos(_dt.date(a, 1, 1)):.2f}%"></span>' for a in range(a0, a1 + 1))
+    hoy_p = pos(hoy)
+    cuerpo = []
+    for x, ini, fin in sorted(filas, key=lambda r: r[2]):
+        s = SEG.get(x["id"], {})
+        est, cls = ESTADOS.get(str(x.get("situacion", "pendiente")), ("En curso", "pend"))
+        l, r = pos(ini), pos(fin)
+        hecho = min(max(hoy_p, l), r)
+        extra = ""
+        if cls == "pend":
+            extra = f'<span class="tramo-hecho" style="left:{l:.2f}%;width:{hecho - l:.2f}%"></span>'
+        cuerpo.append(
+            f'<a class="fila-pred" href="{base.url(x["id"])}">'
+            f'<span class="fila-titulo"><span class="sello s-{cls}">{esc(est)}</span> {esc(s.get("corto") or x["enunciado"][:70])}</span>'
+            f'<span class="pista">{lineas}<span class="tramo t-{cls}" style="left:{l:.2f}%;width:{max(r - l, 1):.2f}%"></span>{extra}'
+            f'<span class="tick-hoy" style="left:{hoy_p:.2f}%"></span>'
+            f'<span class="meta-pred t-{cls}" style="left:{r:.2f}%" title="Plazo: {esc(texto_fecha(x.get("horizonte"), True))}"></span></span></a>')
+    return (f'<div class="panel-pred">'
+            f'<div class="marcador">{marcador}</div>'
+            f'<div class="cronologia"><div class="fila-ejes"><span class="fila-titulo"></span><span class="pista ejes">{ejes}'
+            f'<span class="hoy" style="left:{hoy_p:.2f}%">hoy</span></span></div>'
+            + "".join(cuerpo)
+            + '</div><p class="leyenda">Cada barra va de cuándo se hizo la predicción a su plazo. La parte rellena es el tiempo ya transcurrido, la línea discontinua marca hoy y el punto, la fecha límite.</p></div>')

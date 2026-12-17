@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"   # cada día, para que cuentas atrás y calendario estén al día
 permissions:
   contents: read
   pages: write
