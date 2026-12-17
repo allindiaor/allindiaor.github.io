@@ -28,7 +28,7 @@ borrador: true                   # opcional: no se publica hasta quitarlo
 Texto en Markdown...
 ```
 
-Los enlaces a la base se escriben como en la base (`[transformer](#c-transformer)`) y llevan al visor;
+Los enlaces a la base se escriben como en la base (`[transformer](#c-transformer)`) y llevan a la página de esa ficha en el blog;
 las figuras, como `![Pie de figura](figuras/nombre.svg)`; las citas, `[@Autor 2024]`.
 
 ## Traer cambios de la base de conocimiento
@@ -37,7 +37,7 @@ las figuras, como `![Pie de figura](figuras/nombre.svg)`; las citas, `[@Autor 20
 python herramientas/importar_base.py "G:\Mi unidad\EN MARCHA\IA_WARNING"
 ```
 
-Copia los incidentes, las predicciones, las figuras y `visor.html`. Nada más de la base se sube.
+Genera `datos/base.json` (fichas, capítulos y preguntas, sin notas internas ni campos `falta`) y copia las figuras. Con eso `construir.py` crea las páginas de «La base»: libro, conceptos, incidentes, experimentos, predicciones, normas, preguntas, autores y fuentes. Nada más de la base se sube.
 
 ## Ver el sitio en tu ordenador
 
