@@ -174,6 +174,11 @@ ICONO_LUNA = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
               'stroke-width="2" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>')
 
 
+VERIFICACION = "".join(f'\n<meta name="{n}" content="{esc(CFG[k])}">' for k, n in
+                       (("verificacion_google", "google-site-verification"), ("verificacion_bing", "msvalidate.01"))
+                       if CFG.get(k))
+
+
 def pagina(titulo, cuerpo, activa="/", descripcion=None, con_lateral=True, lateral=""):
     titulo_doc = CFG["titulo"] if titulo is None else f"{titulo} · {CFG['titulo']}"
     menu = "".join(
@@ -190,7 +195,7 @@ def pagina(titulo, cuerpo, activa="/", descripcion=None, con_lateral=True, later
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titulo_doc)}</title>
 <meta name="description" content="{esc(descripcion or CFG['descripcion'])}">
-<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">{VERIFICACION}
 <link rel="alternate" type="application/rss+xml" title="{esc(CFG['titulo'])}" href="/feed.xml">
 <link rel="stylesheet" href="/estilo.css">
 <script>try{{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}}catch(e){{}}</script>
@@ -250,7 +255,55 @@ def cabecera_seccion(titulo, ver_url=None, ver_texto="Ver todos →", nivel="h2"
 
 # ---------------------------------------------------------------- construcción
 
+PAGINAS = {}  # ruta del sitemap -> fecha de última modificación (o None)
+NO_INDEXAR = {"404.html", "buscar/index.html"}
+
+
+def seo(ruta_rel, contenido):
+    """Añade URL canónica, etiquetas para compartir (Open Graph y Twitter) y registra la página para el sitemap."""
+    base = CFG["url"].rstrip("/")
+    ruta = "/" + ruta_rel.removesuffix("index.html")
+    url = base + ruta
+    t = re.search(r"<title>(.*?)</title>", contenido, re.S)
+    d = re.search(r'<meta name="description" content="(.*?)">', contenido, re.S)
+    titulo, desc = (t.group(1) if t else CFG["titulo"]), (d.group(1) if d else "")
+    if d and ruta != "/" and html.unescape(desc) == CFG["descripcion"]:
+        # Sin descripción propia: se toma el primer párrafo con texto de la página.
+        m = re.search(r'<main[^>]*>(.*?)</main>', contenido, re.S)
+        for par in re.findall(r"<p[^>]*>(.*?)</p>", m.group(1) if m else "", re.S):
+            texto = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", par))).strip()
+            if len(texto) > 60:
+                desc = esc(texto)
+                break
+        else:
+            desc = esc(f"{html.unescape(titulo).split(' · ')[0]}, en L'Allindiaor: {CFG['descripcion'][0].lower()}{CFG['descripcion'][1:]}")
+    plano = html.unescape(desc)
+    if len(plano) > 160:
+        plano = plano[:157].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
+    desc = esc(plano)
+    if d:
+        contenido = contenido.replace(d.group(0), f'<meta name="description" content="{desc}">', 1)
+    es_entrada = re.fullmatch(r"/(articulos|noticias)/[^/]+/", ruta) is not None
+    extra = [f'<link rel="canonical" href="{url}">',
+             '<meta property="og:site_name" content="' + esc(CFG["titulo"]) + '">',
+             '<meta property="og:locale" content="es_ES">',
+             f'<meta property="og:type" content="{"article" if es_entrada else "website"}">',
+             f'<meta property="og:url" content="{url}">',
+             f'<meta property="og:title" content="{titulo}">',
+             f'<meta property="og:description" content="{desc}">',
+             f'<meta property="og:image" content="{base}/compartir.png">',
+             '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
+             '<meta name="twitter:card" content="summary_large_image">']
+    if ruta_rel in NO_INDEXAR:
+        extra = ['<meta name="robots" content="noindex">']
+    else:
+        PAGINAS.setdefault(url, None)
+    return contenido.replace("</head>", "\n".join(extra) + "\n</head>", 1)
+
+
 def escribir(ruta_rel, contenido):
+    if ruta_rel.endswith(".html") and "</head>" in contenido:
+        contenido = seo(ruta_rel, contenido)
     destino = SALIDA / ruta_rel
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(contenido, encoding="utf-8")
@@ -326,8 +379,20 @@ def main():
 <div class="meta">Por {esc(CFG['autor'])} · <time datetime="{e['fecha'].isoformat()}">{fecha_larga(e['fecha'])}</time> · {e['minutos']} min de lectura</div>
 <div class="prosa">{e['html']}</div>
 <div class="nube pie-entrada">{etq}</div></article>"""
-        escribir(f"{e['tipo']}/{e['slug']}/index.html",
-                 pagina(e["titulo"], cuerpo, f"/{e['tipo']}/", e["resumen"], lateral=lat))
+        url_e = CFG["url"].rstrip("/") + e["url"]
+        ld = {"@context": "https://schema.org", "@type": "NewsArticle" if e["tipo"] == "noticias" else "Article",
+              "headline": e["titulo"], "description": e["resumen"], "datePublished": e["fecha"].isoformat(),
+              "dateModified": e["fecha"].isoformat(), "inLanguage": "es", "mainEntityOfPage": url_e,
+              "image": CFG["url"].rstrip("/") + "/compartir.png",
+              "author": {"@type": "Organization", "name": CFG["autor"], "url": CFG["url"]},
+              "publisher": {"@type": "Organization", "name": CFG["titulo"],
+                            "logo": {"@type": "ImageObject", "url": CFG["url"].rstrip("/") + "/compartir.png"}},
+              "keywords": ", ".join(e["etiquetas"])}
+        html_e = pagina(e["titulo"], cuerpo, f"/{e['tipo']}/", e["resumen"], lateral=lat)
+        html_e = html_e.replace("</head>", '<script type="application/ld+json">'
+                                + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n</head>", 1)
+        escribir(f"{e['tipo']}/{e['slug']}/index.html", html_e)
+        PAGINAS[url_e] = e["fecha"].isoformat()
 
     # Listados
     escribir("articulos/index.html", pagina("Artículos",
@@ -377,6 +442,12 @@ def main():
 """)
     escribir("404.html", pagina("Página no encontrada", '<h1 class="titulo-seccion">Esta página no existe</h1><p>Vuelve a la <a href="/">portada</a> o usa el <a href="/buscar/">buscador</a>.</p>', "", lateral=lat))
 
+    hoy = HOY.isoformat()
+    filas = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{f or hoy}</lastmod></url>\n" for u, f in sorted(PAGINAS.items()))
+    escribir("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + filas + "</urlset>\n")
+    escribir("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {CFG['url'].rstrip('/')}/sitemap.xml\n")
+    print(f"{len(PAGINAS)} páginas en el sitemap.")
     print(f"Correcto. {len(articulos)} artículos, {len(noticias)} noticias, {len(indice_base)} páginas de la base → {SALIDA.relative_to(RAIZ)}/")
 
 

@@ -57,3 +57,7 @@ y abre http://localhost:8000
 ## Entradas programadas
 
 Una entrada con `fecha` futura no se publica hasta ese día: el sitio se reconstruye cada mañana (hacia las 5:17, hora peninsular) y la saca sola. El texto ya está en el repositorio público, así que quien mire el código puede leerlo antes.
+
+## Buscadores
+
+`construir.py` genera `sitemap.xml` y `robots.txt` y pone en cada página la URL canónica, la descripción y las etiquetas para compartir (la imagen es `estatico/compartir.png`). Los artículos y noticias llevan además datos estructurados de artículo. Para dar de alta el sitio en Google Search Console o Bing Webmaster Tools, pon el código de verificación que te den en `verificacion_google` o `verificacion_bing` de `sitio.yaml`.

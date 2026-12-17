@@ -43,7 +43,7 @@ def limpiar(t):
     t = str(t or "")
     for r in INTERNO:
         t = r.sub("", t)
-    return t
+    return t.replace("Este visor reúne", "Este libro reúne").replace("este visor", "este libro")
 
 
 class Base:
@@ -281,7 +281,7 @@ class Base:
                 partes_html += (f'<section><h2 class="titulo-seccion">{esc(p["titulo"])}</h2>'
                                 f'<p class="intro">{esc(p.get("intro", ""))}</p><div class="lista-noticias">{filas}</div></section>')
         escribir("libro/index.html", pagina("El libro", cabecera_seccion("El libro", nivel="h1")
-                 + f'<p class="intro grande-intro">{esc(self.d["guia"].get("intro", ""))}</p>'
+                 + f'<p class="intro grande-intro">{esc(limpiar(self.d["guia"].get("intro", "")))}</p>'
                  + f'<p><a class="boton" href="/libro/{con_texto[0]["id"]}/">Empezar por el capítulo 1 →</a></p>'
                  + partes_html, "/libro/", lateral=lat))
 
