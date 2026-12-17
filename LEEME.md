@@ -1,7 +1,7 @@
 # L'Allindiaor
 
 Blog de divulgación sobre el desarrollo y los riesgos de la inteligencia artificial.
-Se publica en https://allindiaor.github.io
+Se publica en https://allindiaor.es
 
 ## Cómo está hecho
 
