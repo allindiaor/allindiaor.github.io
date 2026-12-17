@@ -25,6 +25,8 @@ CAMBIOS_VISOR = [
     ('<h1 id="dtit">IA Warning</h1>', '<h1 id="dtit">La base de L&#39;Allindiaor</h1>'),
     ("<footer>Proyecto IA WARNING · carpeta EN MARCHA/IA_WARNING · visor generado con visor/construir.py</footer>",
      '<footer>L&#39;Allindiaor · <a href="/">Volver al blog</a> · Contenido bajo licencia CC BY 4.0</footer>'),
+    # Estadísticas de visitas sin cookies (GoatCounter), como en el resto del blog.
+    ("</head>", '<script data-goatcounter="https://allindiaor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>'),
 ]
 
 def front(ruta):

@@ -18,6 +18,10 @@ Cada afirmación lleva su fuente, y distinguimos entre lo que está comprobado c
 
 Para que todo se entienda sin ser especialista, muchos textos empiezan con un ejemplo: **Pericles**, una IA imaginaria que asesora al Gobierno de un país inventado.
 
+## Privacidad
+
+Contamos las visitas con [GoatCounter](https://www.goatcounter.com/), un servicio de estadísticas de código abierto que no usa cookies ni sigue a nadie entre sitios: solo sabemos qué páginas se leen, cuántas veces y desde qué tipo de dispositivo y país, de forma agregada. No guardamos datos personales.
+
 ## Licencia
 
 Los textos y las figuras se publican bajo licencia [Creative Commons Reconocimiento 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): puedes copiarlos y adaptarlos citando a L'Allindiaor.
