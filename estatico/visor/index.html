@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IA Warning · Visor</title>
+<title>Base de conocimiento · L'Allindiaor</title>
 <meta name="claude:search" content="Visor de una base de conocimiento en castellano sobre el desarrollo de la inteligencia artificial, su seguridad y el riesgo de pérdida de control. Se lee como un libro por capítulos, se explora como un mapa de conceptos con la evidencia de cada uno (empírica, teórica o especulativa) y se investiga por preguntas abiertas, experimentos, incidentes, predicciones, normas y fuentes. Sobrio, claro y oscuro, con acento ámbar.">
 <style>
 /* VOZ: sobria, de informe serio; aire y detalle fino; nada de alarmismo visual
@@ -266,7 +266,7 @@ article.doc h1.largo{font-size:clamp(24px,3.2vw,32px);line-height:1.2}
 @media(max-width:600px){article.doc table.stack td{padding-inline-start:7em}article.doc table.stack td::before{width:6.5em;margin-inline-start:-7em}article.doc table.stack tr{border-bottom:1px solid var(--line)}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <header class="topbar"><div class="hbar">
-<button class="brand" data-portada="1">IA Warning</button>
+<button class="brand" data-portada="1">L&#39;Allindiaor</button>
 <nav class="tabs" role="tablist" aria-label="Secciones">
 <button role="tab" data-tab="leer" aria-selected="true">Leer</button><button role="tab" data-tab="explorar" aria-selected="false">Explorar</button><button role="tab" data-tab="investigar" aria-selected="false">Investigar</button>
 </nav>
@@ -329,7 +329,7 @@ article.doc h1.largo{font-size:clamp(24px,3.2vw,32px);line-height:1.2}
 <table class="stack"><thead><tr><th>Nº</th><th>Autor</th><th>Obra</th><th>Clase</th><th>Leída</th></tr></thead><tbody id="tfuentes"></tbody></table>
 </div></div>
 <div class="band" id="sec-cambios"><div class="wrap"><h2>Registro de cambios</h2><ul class="log" id="lcambios"></ul>
-<footer>Proyecto IA WARNING · carpeta EN MARCHA/IA_WARNING · visor generado con visor/construir.py</footer></div></div>
+<footer>L&#39;Allindiaor · <a href="/">Volver al blog</a> · Contenido bajo licencia CC BY 4.0</footer></div></div>
 </section>
 </main>
 
@@ -836,7 +836,7 @@ const evLey=()=>`<div class="evley">${Object.keys(EVN).map(k=>`<div>${ev(k)}<br>
 const portada=()=>{const n=ORDEN.filter(id=>LE.has(id)).length,sg=sigC(),nd=ORDEN.filter(id=>DES[id]).length;actC='';
   const cuenta=[[EXP.length,'experimentos','#sec-experimentos'],[INC.length,'incidentes','#sec-incidentes'],[PRE.length,'predicciones','#sec-predicciones'],[NOR.length,'normas','#sec-normas'],[PQ.length,'preguntas abiertas','#sec-preguntas'],[FU.length,FU.length===1?'fuente':'fuentes','#sec-fuentes']].filter(x=>x[0]);
   pintar('',`<p class="dmeta">Guía de lectura · ${PARTES.filter(p=>p.titulo).length?PARTES.filter(p=>p.titulo).length+' partes · ':''}${ETAPAS.length} ${ETAPAS.length===1?'capítulo':'capítulos'} · ${nd} de ${ORDEN.length} conceptos con explicación completa</p>
-   <h1 id="dtit">IA Warning</h1>${G.intro?`<p class="intro">${esc(G.intro)}</p>`:''}
+   <h1 id="dtit">La base de L&#39;Allindiaor</h1>${G.intro?`<p class="intro">${esc(G.intro)}</p>`:''}
    <div class="prog">${barra(n,ORDEN.length)}<span>${n} de ${ORDEN.length} conceptos leídos</span>${sg?`<button class="sig2" data-etapa-c="${esc(sg)}">${n?'Continuar':'Empezar por el capítulo 1'}${n?': '+esc(byId(sg).nombre):''}</button>`:ORDEN.length?'<b>Has completado la guía.</b>':''}${n?'<button class="chip" data-reinicia="1">Reiniciar progreso</button>':''}</div>
    <h2>Lo observado y lo argumentado</h2><p>Cada concepto y cada postura lleva una etiqueta que dice qué respaldo tiene:</p>${evLey()}
    ${PARTES.map(p=>`<h2${p.titulo?' class="parte"':''}>${esc(p.titulo||'Capítulos')}</h2>${p.intro?`<p class="pintro">${esc(p.intro)}</p>`:''}${p.et.length?`<div class="caps">${p.et.map(e=>{const l=e.conceptos.filter(id=>LE.has(id)).length,dd=e.conceptos.filter(id=>DES[id]).length;
