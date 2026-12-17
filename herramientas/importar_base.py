@@ -17,6 +17,16 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
          "septiembre", "octubre", "noviembre", "diciembre"]
 MES_CORTO = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
+# El visor se genera en la base con el nombre interno del proyecto; en el blog lleva el nombre público
+# y no muestra rutas internas.
+CAMBIOS_VISOR = [
+    ("<title>IA Warning · Visor</title>", "<title>Base de conocimiento · L'Allindiaor</title>"),
+    ('<button class="brand" data-portada="1">IA Warning</button>', '<button class="brand" data-portada="1">L&#39;Allindiaor</button>'),
+    ('<h1 id="dtit">IA Warning</h1>', '<h1 id="dtit">La base de L&#39;Allindiaor</h1>'),
+    ("<footer>Proyecto IA WARNING · carpeta EN MARCHA/IA_WARNING · visor generado con visor/construir.py</footer>",
+     '<footer>L&#39;Allindiaor · <a href="/">Volver al blog</a> · Contenido bajo licencia CC BY 4.0</footer>'),
+]
+
 def front(ruta):
     m = re.match(r"^---\s*\n(.*?)\n---", ruta.read_text(encoding="utf-8"), re.S)
     return yaml.safe_load(m.group(1)) if m else {}
@@ -53,7 +63,10 @@ def main():
     visor = base / "visor.html"
     if visor.exists():
         (blog / "estatico" / "visor").mkdir(parents=True, exist_ok=True)
-        shutil.copy2(visor, blog / "estatico" / "visor" / "index.html")
+        html = visor.read_text(encoding="utf-8")
+        for viejo, nuevo in CAMBIOS_VISOR:
+            html = html.replace(viejo, nuevo)
+        (blog / "estatico" / "visor" / "index.html").write_text(html, encoding="utf-8")
     figs = blog / "estatico" / "figuras"
     figs.mkdir(parents=True, exist_ok=True)
     n = 0
