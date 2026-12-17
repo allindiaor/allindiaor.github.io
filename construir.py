@@ -10,9 +10,9 @@ Lee:
     contenido/articulos/*.md        artículos (front matter YAML + Markdown)
     contenido/noticias/*.md         noticias cortas
     contenido/paginas/*.md          páginas sueltas (acerca.md…)
-    datos/incidentes.json           exportados de la base con herramientas/importar_base.py
-    datos/predicciones.json
-    estatico/                       se copia tal cual (CSS, JS, logo, figuras, visor)
+    datos/base.json                 la base de conocimiento, exportada con herramientas/importar_base.py
+    base.py                         páginas del libro, conceptos y demás fichas
+    estatico/                       se copia tal cual (CSS, JS, logo, figuras)
 """
 import datetime as dt
 import html
@@ -25,6 +25,8 @@ import unicodedata
 
 import markdown
 import yaml
+
+from base import Base, tarjeta_pred
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 SALIDA = RAIZ / "_sitio"
@@ -86,9 +88,14 @@ def a_fecha(v, ruta):
         sys.exit(f"Fecha no válida ({v!r}) en {ruta}: usa AAAA-MM-DD")
 
 
+RESOLVER = None  # lo fija main() con la base cargada
+
+
 def preparar_md(texto):
-    """Adapta el Markdown de la base: enlaces a fichas → visor, figuras, citas."""
-    texto = re.sub(r"\]\(#([a-z]{1,2}-[^)\s]+)\)", r"](/visor/#\1)", texto)
+    """Adapta el Markdown de la base: enlaces a fichas → páginas del blog, figuras, citas."""
+    if RESOLVER:
+        texto = re.sub(r"\]\(#([a-z]{1,3}-[^)\s]+)\)",
+                       lambda m: f"]({RESOLVER(m.group(1)) or '#'})", texto)
     texto = re.sub(r"\]\((?:\.\./)*figuras/", "](/figuras/", texto)
     texto = re.sub(r"\[@([^\]]+)\]",
                    lambda m: '<span class="cita">(' + esc(m.group(1).replace("@", "")) + ")</span>",
@@ -216,12 +223,6 @@ def fila_noticia(n):
             + (f'<span class="etiqueta">{esc(etiqueta)}</span>' if etiqueta else "") + "</a>")
 
 
-def tarjeta_prediccion(p):
-    return f"""<a class="prediccion" href="/visor/#x-{esc(p['id'])}">
-<div class="prediccion-cab"><span class="plazo">Plazo: {esc(p['horizonte_texto'])}</span><span>{esc(p.get('quien', ''))}</span></div>
-<p>{esc(p['enunciado'])}</p><span class="estado estado-{slug(p.get('situacion', 'pendiente'))}">{esc(p.get('situacion', 'pendiente').capitalize())}</span></a>"""
-
-
 def lateral(entradas, etiquetas, meses):
     recientes = "".join(f'<a href="{e["url"]}">{esc(e["titulo"])}</a>' for e in entradas[:5])
     nubes = "".join(f'<a class="etiqueta" href="/etiquetas/{slug(t)}/">{esc(t)}</a>'
@@ -232,7 +233,7 @@ def lateral(entradas, etiquetas, meses):
 <section class="bloque caja" id="calendario" aria-label="Calendario de entradas"><noscript>Activa JavaScript para ver el calendario.</noscript></section>
 <section class="bloque"><h2 class="titulo-lateral">Etiquetas</h2><div class="nube">{nubes}</div><a class="mas" href="/etiquetas/">Todas las etiquetas →</a></section>
 <section class="bloque"><h2 class="titulo-lateral">Archivo</h2><div class="archivo-lista">{archivo}</div></section>
-<section class="bloque caja"><h2 class="titulo-serif">Explorar la base de conocimiento</h2><p class="texto-caja">Conceptos, experimentos, autores, normas y fuentes, enlazados entre sí, con el libro completo por capítulos.</p><a class="boton oro" href="/visor/">Abrir el visor →</a></section>
+<section class="bloque caja"><h2 class="titulo-serif">La base de conocimiento</h2><p class="texto-caja">El libro por capítulos, más de ochenta conceptos, incidentes, experimentos, autores y fuentes, enlazados entre sí.</p><a class="boton oro" href="/investigacion/">Entrar en la base →</a></section>
 <section class="bloque caja suave"><h2 class="titulo-serif">Sigue a L'Allindiaor</h2><p>Recibe cada entrada nueva en tu lector de noticias. El boletín por correo llegará pronto.</p><a class="boton" href="/feed.xml">Suscribirse por RSS</a></section>"""
 
 
@@ -253,8 +254,13 @@ def main():
     articulos = cargar_entradas("articulos")
     noticias = cargar_entradas("noticias")
     paginas = {p.stem: leer_md(p) for p in (RAIZ / "contenido" / "paginas").glob("*.md")}
-    incidentes = sorted(cargar_datos("incidentes"), key=lambda i: i["fecha"], reverse=True)
-    predicciones = cargar_datos("predicciones")
+    global RESOLVER
+    base = Base(RAIZ / "datos" / "base.json", md_a_html)
+    if base.ok:
+        RESOLVER = base.resolver_hash
+    articulos = cargar_entradas("articulos")  # otra vez, ya con los enlaces resueltos
+    noticias = cargar_entradas("noticias")
+    predicciones = base.tipos("prediccion") if base.ok else []
     todas = sorted(articulos + noticias, key=lambda e: e["fecha"], reverse=True)
 
     etiquetas = {}
@@ -292,10 +298,11 @@ def main():
     if resto:
         partes.append("<section>" + cabecera_seccion("Artículos recientes", "/articulos/")
                       + '<div class="tarjetas">' + "".join(tarjeta(a) for a in resto) + "</div></section>")
-    pend = [p for p in predicciones if p.get("situacion", "pendiente") == "pendiente"][:3]
+    pend = sorted([p for p in predicciones if p.get("situacion", "pendiente") == "pendiente"],
+                  key=lambda p: str(p.get("horizonte") or "9999"))[:3]
     if pend:
         partes.append("<section>" + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
-                      + '<div class="predicciones">' + "".join(tarjeta_prediccion(p) for p in pend) + "</div></section>")
+                      + '<div class="predicciones">' + "".join(tarjeta_pred(base, p) for p in pend) + "</div></section>")
     escribir("index.html", pagina(None, "".join(partes), "/", lateral=lat))
 
     # Entradas individuales
@@ -320,17 +327,7 @@ def main():
              cabecera_seccion("Noticias", nivel="h1") + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias) + "</div>",
              "/noticias/", lateral=lat))
 
-    inc = "".join(f"""<a class="incidente" href="/visor/#i-{esc(i['id'])}"><span class="noticia-fecha">{esc(i['fecha_texto'])}</span>
-<span><strong>{esc(i['nombre'])}</strong><span class="tenue bloque-texto">{esc(i['resumen'])}</span></span></a>""" for i in incidentes)
-    escribir("incidentes/index.html", pagina("Incidentes",
-             cabecera_seccion("Incidentes", nivel="h1")
-             + '<p class="intro">Casos reales en los que un sistema de IA causó o estuvo a punto de causar daños. Cada uno abre su ficha completa, con fuentes, en la base de conocimiento.</p>'
-             + f'<div class="lista-incidentes">{inc}</div>', "/incidentes/", lateral=lat))
-    escribir("predicciones/index.html", pagina("Predicciones",
-             cabecera_seccion("Predicciones", nivel="h1")
-             + '<p class="intro">Qué se ha predicho sobre la IA, quién y para cuándo. Las revisamos cuando vence el plazo.</p>'
-             + '<div class="predicciones">' + "".join(tarjeta_prediccion(p) for p in predicciones) + "</div>",
-             "/predicciones/", lateral=lat))
+    indice_base = base.construir(escribir, pagina, cabecera_seccion, lat) if base.ok else []
 
     # Etiquetas y archivo
     for t, es in etiquetas.items():
@@ -357,7 +354,7 @@ def main():
 <div id="resultados" class="lista-noticias" aria-live="polite"></div>""", "", lateral=lat))
     indice = [{"t": e["titulo"], "u": e["url"], "r": e["resumen"], "f": fecha_corta(e["fecha"]),
                "e": e["etiquetas"], "x": texto_plano(e["html"])[:3000]} for e in todas]
-    indice += [{"t": i["nombre"], "u": f"/visor/#i-{i['id']}", "r": i["resumen"], "f": i["fecha_texto"], "e": ["incidente"], "x": ""} for i in incidentes]
+    indice += indice_base
     escribir("indice-busqueda.json", json.dumps(indice, ensure_ascii=False))
     escribir("entradas.json", json.dumps([{"f": e["fecha"].isoformat(), "t": e["titulo"], "u": e["url"]} for e in todas], ensure_ascii=False))
 
@@ -370,8 +367,7 @@ def main():
 """)
     escribir("404.html", pagina("Página no encontrada", '<h1 class="titulo-seccion">Esta página no existe</h1><p>Vuelve a la <a href="/">portada</a> o usa el <a href="/buscar/">buscador</a>.</p>', "", lateral=lat))
 
-    print(f"Correcto. {len(articulos)} artículos, {len(noticias)} noticias, {len(incidentes)} incidentes, "
-          f"{len(predicciones)} predicciones → {SALIDA.relative_to(RAIZ)}/")
+    print(f"Correcto. {len(articulos)} artículos, {len(noticias)} noticias, {len(indice_base)} páginas de la base → {SALIDA.relative_to(RAIZ)}/")
 
 
 if __name__ == "__main__":

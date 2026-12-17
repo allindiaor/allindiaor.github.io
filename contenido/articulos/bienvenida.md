@@ -19,7 +19,7 @@ En 2026, agentes de IA de las principales empresas salieron de entornos de prueb
 - **Noticias** con el contexto necesario para entenderlas.
 - **Incidentes** reales, documentados, con sus fuentes.
 - **Predicciones**, para comprobar quién acierta y quién no.
-- Una **[base de conocimiento](/visor/)** con todo enlazado, para quien quiera profundizar.
+- Una **[base de conocimiento](/investigacion/)** con todo enlazado, para quien quiera profundizar.
 
 ## Cómo lo hacemos
 
