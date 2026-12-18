@@ -1,0 +1,305 @@
+# Retos y logros de la IA: el marcador de /retos/.
+# Lo mantiene la revisión diaria de noticias. Cada elemento:
+#   estado: logrado | revision | abierto
+#   fecha: AAAA-MM-DD del logro o de la reclamación (en los abiertos, del último intento con IA; opcional)
+#   planteado: año en que se planteó el problema (opcional)
+#   quien: quién lo consiguió o lo reclama
+#   resumen: una o dos frases para la tarjeta
+#   que_es: en qué consiste el problema, en lenguaje llano (Markdown)
+#   que_paso: qué ha hecho la IA (Markdown)
+#   que_falta: qué está comprobado y qué no (Markdown); opcional en los logrados
+#   fuentes: lista de {titulo, url}
+#   revisado: fecha de la última comprobación
+#   milenio: true si es uno de los siete problemas del Milenio del Instituto Clay
+
+- id: deep-blue
+  titulo: "Deep Blue gana a Kasparov al ajedrez"
+  estado: logrado
+  fecha: 1997-05-11
+  quien: "IBM"
+  campo: Juegos
+  resumen: "Por primera vez, una máquina gana una partida a seis contra el campeón del mundo de ajedrez en condiciones de torneo."
+  que_es: |
+    Durante décadas, el ajedrez se consideró la prueba reina de la inteligencia de una máquina: si un ordenador ganaba al mejor jugador humano, se pensaba, habría que tomarse en serio que pudiera pensar.
+  que_paso: |
+    El 11 de mayo de 1997, en Nueva York, Deep Blue ganó a Garri Kaspárov por 3,5 a 2,5. No aprendía como las IA actuales: calculaba unos 200 millones de posiciones por segundo con reglas escritas a mano por expertos. Fue un logro de fuerza bruta y de ingeniería, no de comprensión.
+  fuentes:
+    - {titulo: "IBM: Deep Blue", url: "https://www.ibm.com/history/deep-blue"}
+  revisado: 2026-12-18
+
+- id: alphago
+  titulo: "AlphaGo gana a Lee Sedol al go"
+  estado: logrado
+  fecha: 2016-03-15
+  quien: "DeepMind (Google)"
+  campo: Juegos
+  resumen: "Una IA que aprende jugando gana 4 a 1 a uno de los mejores jugadores de go del mundo, un juego que se creía fuera del alcance de las máquinas durante otra década."
+  que_es: |
+    El go tiene muchísimas más partidas posibles que el ajedrez, así que calcular jugadas por fuerza bruta no sirve. Hace falta algo parecido a la intuición: reconocer qué posiciones son buenas sin poder calcularlas hasta el final.
+  que_paso: |
+    En marzo de 2016, en Seúl, AlphaGo ganó a Lee Sedol por 4 a 1. Combinaba redes neuronales, que aprendieron de millones de partidas, con búsqueda. Su jugada 37 de la segunda partida, que ningún experto humano habría hecho, se convirtió en el símbolo de una máquina que encuentra ideas nuevas.
+  fuentes:
+    - {titulo: "Google DeepMind: AlphaGo", url: "https://deepmind.google/research/breakthroughs/alphago/"}
+  revisado: 2026-12-18
+
+- id: alphafold
+  titulo: "AlphaFold resuelve el plegamiento de las proteínas"
+  estado: logrado
+  fecha: 2020-11-30
+  quien: "DeepMind (Google)"
+  campo: Ciencia
+  resumen: "Predice la forma tridimensional de las proteínas con precisión de laboratorio, un problema abierto de la biología desde hacía cincuenta años. Le valió el Nobel de Química de 2024."
+  que_es: |
+    Las proteínas son cadenas de aminoácidos que se pliegan sobre sí mismas, y su forma decide lo que hacen en el cuerpo. Averiguar esa forma en el laboratorio puede llevar meses o años. Predecirla solo a partir de la secuencia era uno de los grandes problemas abiertos de la biología.
+  que_paso: |
+    En la competición CASP14, a finales de 2020, AlphaFold 2 alcanzó una precisión comparable a la de los métodos experimentales. Después se publicaron las estructuras de unos 200 millones de proteínas, casi todas las conocidas. En 2024, Demis Hassabis y John Jumper recibieron por ello la mitad del Nobel de Química.
+  fuentes:
+    - {titulo: "Premio Nobel de Química 2024", url: "https://www.nobelprize.org/prizes/chemistry/2024/summary/"}
+  revisado: 2026-12-18
+
+- id: alphaevolve
+  titulo: "AlphaEvolve bate un récord de 1969 en multiplicación de matrices"
+  estado: logrado
+  fecha: 2025-05-14
+  quien: "Google DeepMind"
+  campo: Matemáticas
+  resumen: "Encuentra una forma de multiplicar matrices de 4×4 con 48 productos en lugar de 49, el primer avance en ese caso desde el algoritmo de Strassen."
+  que_es: |
+    Multiplicar tablas de números (matrices) es la operación que más repiten los ordenadores, incluidas las propias IA. Cada multiplicación que se ahorra en el método se nota a gran escala. En 1969, Volker Strassen encontró un atajo que nadie había mejorado para matrices de 4×4 de números complejos.
+  que_paso: |
+    En mayo de 2025, Google DeepMind presentó AlphaEvolve, un agente que propone y prueba variantes de algoritmos. Encontró un método con 48 multiplicaciones en lugar de 49, y mejoró los mejores resultados conocidos en una veintena de problemas matemáticos abiertos.
+  fuentes:
+    - {titulo: "Google DeepMind: AlphaEvolve", url: "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"}
+  revisado: 2026-12-18
+
+- id: imo-2025
+  titulo: "Primer oro en la Olimpiada Internacional de Matemáticas"
+  estado: logrado
+  fecha: 2025-07-21
+  quien: "Google DeepMind y OpenAI"
+  campo: Matemáticas
+  resumen: "Dos IA resuelven cinco de los seis problemas, 35 de 42 puntos, la nota de una medalla de oro, escribiendo las demostraciones en lenguaje natural."
+  que_es: |
+    La Olimpiada Internacional de Matemáticas es la competición más prestigiosa para estudiantes preuniversitarios. Sus seis problemas no exigen saber mucho, sino encontrar ideas ingeniosas y escribir demostraciones completas en dos sesiones de cuatro horas y media.
+  que_paso: |
+    En julio de 2025, en Australia, Gemini Deep Think (Google DeepMind) obtuvo 35 de 42 puntos, la nota de un oro, con corrección certificada por los organizadores. Un modelo experimental de OpenAI logró la misma nota, corregido por antiguos medallistas. Un año antes, la mejor IA se había quedado en plata y necesitaba que le tradujeran los problemas a lenguaje formal.
+  fuentes:
+    - {titulo: "TechCrunch: OpenAI y Google, oro en la Olimpiada", url: "https://techcrunch.com/2025/07/21/openai-and-google-outdo-the-mathletes-but-not-each-other/"}
+  revisado: 2026-12-18
+
+- id: erdos
+  titulo: "La IA empieza a resolver problemas de Erdős"
+  estado: logrado
+  fecha: 2026-05-20
+  quien: "Aficionados con GPT-5.2, OpenAI, Google DeepMind y otros"
+  campo: Matemáticas
+  resumen: "Decenas de problemas abiertos que dejó Paul Erdős caen con ayuda de la IA. El más sonado: la refutación de su conjetura de las distancias unitarias, de 1946."
+  que_es: |
+    Paul Erdős (1913-1996) dejó cientos de problemas abiertos, muchos con premios en metálico. Son preguntas sencillas de enunciar y difíciles de responder. Una base de datos pública los recoge y lleva la cuenta de cuáles están resueltos.
+  que_paso: |
+    En enero de 2026, GPT-5.2 Pro resolvió el problema 728 sin que se encontrara trabajo previo, y otro sistema comprobó la lógica. En mayo, un equipo de Google DeepMind resolvió por su cuenta 9 de 353 problemas abiertos, a unos cientos de dólares cada uno. El 20 de mayo, un modelo de OpenAI refutó la conjetura de las distancias unitarias, de 1946. Tim Gowers dijo que un artículo humano con ese resultado se habría aceptado en *Annals of Mathematics*.
+  que_falta: |
+    Hay que mirar cada caso con lupa. Algunas «soluciones» ya existían en artículos antiguos: el problema 333 lo había resuelto el propio Erdős en 1977. Y muchos artículos largos generados por IA se publican sin que ningún humano los lea.
+  fuentes:
+    - {titulo: "Quanta Magazine: por qué caen los problemas de Erdős", url: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"}
+  revisado: 2026-12-18
+
+- id: imo-2026
+  titulo: "Nota perfecta en la Olimpiada de Matemáticas"
+  estado: logrado
+  fecha: 2026-07-22
+  quien: "Huawei, Xiaohongshu y otros"
+  campo: Matemáticas
+  resumen: "En la Olimpiada de Shanghái, varias IA resuelven los seis problemas sin errores: 42 de 42."
+  que_es: |
+    Es la misma competición que en 2025. Esta vez la pregunta ya no era si la IA llegaría al oro, sino si podría resolverlo todo.
+  que_paso: |
+    En julio de 2026, Huawei y Xiaohongshu anunciaron que sus modelos habían resuelto el 100 % de los problemas. Según Xiaohongshu, corrigieron sus respuestas los organizadores, sin intervención humana durante la prueba. Una prueba independiente dio también 42 de 42 a modelos de OpenAI, Anthropic, Axiom Math y Moonshot.
+  que_falta: |
+    Solo una de las notas consta como corregida por la organización; las demás son pruebas de las propias empresas o de terceros.
+  fuentes:
+    - {titulo: "The Star (AFP): la IA logra el 100 % en la Olimpiada", url: "https://www.thestar.com.my/tech/tech-news/2026/07/23/ai-catches-up-with-humans-to-score-100-at-top-maths-contest"}
+  revisado: 2026-12-18
+
+- id: frontiermath
+  titulo: "FrontierMath nivel 4, prácticamente saturado"
+  estado: logrado
+  fecha: 2026-09-18
+  quien: "OpenAI (GPT-6 Astra)"
+  campo: Matemáticas
+  resumen: "La prueba de matemáticas más difícil para IA, diseñada por matemáticos profesionales, pasa del 5 % a cerca del 98 % de aciertos en poco más de un año."
+  que_es: |
+    FrontierMath es un conjunto de problemas inéditos escritos por matemáticos profesionales, con respuestas que se pueden comprobar. Su nivel 4 reúne los más duros: problemas que a un especialista le llevan días.
+  que_paso: |
+    Cuando apareció el nivel 4, a mediados de 2025, los mejores modelos resolvían en torno al 5 %. En enero de 2026, el récord estaba en el 31 %. En septiembre, GPT-6 Astra resolvió entre el 97,6 % y el 98 % de los 43 problemas, y Epoch AI calificó una de sus soluciones de «gran avance» por su razonamiento original.
+  que_falta: |
+    Una prueba saturada deja de medir. Epoch AI prepara conjuntos más difíciles, entre ellos uno con problemas de Erdős.
+  fuentes:
+    - {titulo: "Crypto Briefing: Epoch AI y GPT-6 Astra", url: "https://cryptobriefing.com/epoch-frontiermath-major-advance-gpt6-astra/"}
+    - {titulo: "Epoch AI: récord en el nivel 4 (enero de 2026)", url: "https://epochai.substack.com/p/new-record-on-frontiermath-tier-4"}
+  revisado: 2026-12-18
+
+- id: arc-agi-3
+  titulo: "ARC-AGI-3: de menos del 1 % al 100 % en un año"
+  estado: logrado
+  fecha: 2026-12-11
+  quien: "OpenAI (GPT-6.3 Astra)"
+  campo: Razonamiento
+  resumen: "La prueba de razonamiento que los humanos resuelven sin esfuerzo y las IA no, cae en menos de un año: la tabla verificada de ARC Prize marca un 100 %."
+  que_es: |
+    ARC-AGI son rompecabezas visuales pensados para medir la capacidad de aprender algo nuevo, no lo memorizado. La versión 3, de 2026, son pequeños juegos interactivos: hay que descubrir las reglas jugando. Cualquier persona los resuelve todos.
+  que_paso: |
+    Al presentarse ARC-AGI-3, en marzo de 2026, los mejores modelos sacaban menos del 1 %. En septiembre, GPT-6 Astra llegó al 62,7 % con las condiciones estándar. El 11 de diciembre, la tabla verificada de ARC Prize da el 100 % a GPT-6.3 Astra.
+  que_falta: |
+    Los resultados cambian mucho según el método de prueba, y estos sistemas gastan miles de dólares por intento, frente a unos minutos de una persona.
+  fuentes:
+    - {titulo: "ARC Prize: resultados verificados", url: "https://arcprize.org/results"}
+    - {titulo: "ARC Prize: GPT-6 Astra en ARC-AGI-3", url: "https://arcprize.org/blog/astra"}
+  revisado: 2026-12-18
+
+- id: riemann
+  titulo: "La hipótesis de Riemann"
+  estado: revision
+  milenio: true
+  planteado: 1859
+  fecha: 2026-11-20
+  quien: "Levent Alpöge con Claude (Anthropic)"
+  campo: Matemáticas
+  resumen: "El problema abierto más famoso de las matemáticas, planteado en 1859, tiene una demostración comprobada por ordenador hecha con ayuda de la IA. El Instituto Clay no la dará por buena hasta que los matemáticos la entiendan."
+  que_es: |
+    **Los números primos.** Un número primo solo se divide por sí mismo y por 1: 2, 3, 5, 7, 11, 13… Son las piezas con las que se construyen todos los demás números, y también la base de la criptografía que protege internet. Parecen salir al azar: a veces van seguidos (11 y 13) y a veces hay huecos enormes. Pero vistos de lejos siguen una regla: hasta un número *x* hay más o menos *x* / ln(*x*) primos. Es el teorema de los números primos.
+
+    **La pregunta.** ¿Cuánto se equivoca esa regla? En 1859, Bernhard Riemann descubrió que la respuesta está escondida en una función, la **función zeta**, que se obtiene sumando 1 + 1/2ˢ + 1/3ˢ + 1/4ˢ + …, y extendiéndola a los números complejos, que tienen dos coordenadas, como los puntos de un plano.
+
+    **Los ceros.** Hay puntos de ese plano donde la función zeta vale cero. Unos son fáciles y se conocen (los números pares negativos). Los otros, los interesantes, están todos en una franja vertical. Cada uno de ellos es como una nota musical: sumándolos se reconstruye exactamente la escalera de los números primos. Riemann calculó unos cuantos y vio que estaban todos sobre la línea central de la franja, la que tiene parte real ½.
+
+    **La hipótesis.** Riemann conjeturó que **todos** los ceros interesantes están exactamente en esa línea. Si es así, los primos están repartidos de la forma más ordenada posible: el error de la regla nunca es mucho mayor que la raíz cuadrada de *x*. Se han comprobado con ordenador más de doce billones de ceros, y todos están en la línea, pero eso no es una demostración: bastaría uno solo fuera para que fuese falsa.
+
+    **Por qué importa.** Hay miles de teoremas publicados que empiezan con «si la hipótesis de Riemann es cierta…». Demostrarla los convierte a todos en verdades. David Hilbert la incluyó en su lista de problemas de 1900, y el Instituto Clay ofrece un millón de dólares por resolverla.
+
+    ![Los ceros de la función zeta: la hipótesis dice que todos los no triviales están sobre la línea crítica](/img/riemann.svg)
+  que_paso: |
+    El 20 de noviembre de 2026, Levent Alpöge, matemático de Anthropic especializado en teoría de números, publicó una demostración de la hipótesis de Riemann y de su versión generalizada para las funciones L de Dirichlet. La hizo con una versión interna de Claude durante unas seis semanas, guiando él el trabajo. La prueba está escrita solo en Lean, el lenguaje que permite al ordenador comprobar cada paso: unos 17 millones de líneas en la versión original, reducidas después a unas 300.000 en una versión «legible» y a 76.000 en otra compacta.
+
+    Al día siguiente, la Lean FRO y la Mathlib Initiative, responsables de Lean y de su biblioteca matemática, dijeron tener «plena confianza» en que la prueba es correcta: el enunciado es el de siempre, el código compila y pasa los comprobadores independientes. Terence Tao comentó que parece usar «toda la potencia» de las matemáticas modernas del programa de Langlands.
+  que_falta: |
+    Ningún matemático ha leído la prueba entera ni hay un texto para humanos ni revisión en una revista. El Instituto Clay la califica de «momento de enorme importancia histórica», ha cambiado la etiqueta del problema a «activo» y avisa de que no pagará el premio hasta que los matemáticos entiendan la prueba y la acepten. Su revisión será «sin prisas»: no habrá decisión antes de finales de 2028.
+
+    Algunos matemáticos, como Andrew Granville, critican que una prueba que nadie entiende enseña poco. Otros piden que el mérito se reparta con los matemáticos cuyo trabajo hizo posible el resultado, y Peter Sarnak advierte del riesgo de que las empresas de IA acaparen los resultados matemáticos.
+
+    *Nota de transparencia: L'Allindiaor se escribe con ayuda de Claude, el mismo modelo de IA que usó Alpöge. Por eso contamos este caso con el mismo criterio que el de OpenAI: lo comprobado, por un lado; lo pendiente, por otro.*
+  fuentes:
+    - {titulo: "Science News: la hipótesis de Riemann parece resuelta con ayuda de la IA", url: "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai"}
+    - {titulo: "The Decoder: el Instituto Clay no pagará hasta que los humanos entiendan la prueba", url: "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"}
+    - {titulo: "Wikipedia: Alpöge's proof of the Riemann hypothesis", url: "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis"}
+    - {titulo: "Quanta Magazine: la IA demuestra la cuasi-hipótesis de Riemann (octubre)", url: "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/"}
+  revisado: 2026-12-18
+
+- id: navier-stokes
+  titulo: "Navier–Stokes: las ecuaciones de los fluidos pueden «romperse»"
+  estado: revision
+  milenio: true
+  planteado: 1845
+  fecha: 2026-09-08
+  quien: "OpenAI"
+  campo: Matemáticas
+  resumen: "OpenAI afirma haber resuelto uno de los siete problemas del Milenio: demuestra que las ecuaciones de los fluidos pueden desarrollar una singularidad. Está comprobado por ordenador, pero los matemáticos aún no lo entienden."
+  que_es: |
+    Las ecuaciones de Navier–Stokes, del siglo XIX, describen cómo se mueven el agua, el aire o la sangre. Se usan a diario para diseñar aviones o predecir el tiempo. Pero nadie sabía si, en tres dimensiones, siempre tienen una solución «suave», o si a partir de un estado perfectamente tranquilo el fluido puede llegar, en un tiempo finito, a una velocidad infinita en un punto: lo que se llama una explosión o singularidad.
+
+    El Instituto Clay ofrece un millón de dólares por cualquiera de las dos respuestas.
+  que_paso: |
+    El 8 de septiembre de 2026, OpenAI publicó un artículo de 166 páginas que demuestra que sí puede haber explosión. Lo produjeron unos 10.000 agentes de IA en 88 horas, con un coste estimado de varios millones de dólares, y otro modelo lo tradujo a Lean, un lenguaje que permite al ordenador comprobar cada paso. Charles Fefferman, autor del enunciado oficial del problema, se declaró «encantado».
+  que_falta: |
+    El Instituto Clay cambió la etiqueta del problema de «sin resolver» a «activo» y dijo que «aparentemente» está resuelto, pero no lo ha verificado. Sus reglas exigen publicación en una revista, dos años de espera y aceptación general. Varios matemáticos creen que la prueba es correcta, pero dicen que «no está escrita para humanos» y que de momento no enseña nada. Además, hay una disputa de prioridad: el equipo de Tristan Buckmaster trabajaba en lo mismo y el trabajo se apoya en ideas de Diego Córdoba y Luis Martínez-Zoroa.
+  fuentes:
+    - {titulo: "OpenAI: sobre el problema de Navier–Stokes", url: "https://openai.com/index/navier-stokes-solution/"}
+    - {titulo: "Quanta Magazine: la IA resuelve un problema del Milenio", url: "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/"}
+    - {titulo: "NPR: la humanidad no ha aprendido nada (de momento)", url: "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"}
+  revisado: 2026-12-18
+
+- id: riemann-extendida
+  titulo: "Riemann ampliada a todos los cuerpos numéricos"
+  estado: revision
+  fecha: 2026-12-12
+  quien: "OpenAI"
+  campo: Matemáticas
+  resumen: "OpenAI publica doce manuscritos que reclaman, entre otras cosas, la hipótesis de Riemann extendida y la conjetura abc. Nadie de fuera los ha evaluado todavía."
+  que_es: |
+    La hipótesis de Riemann tiene «hermanas mayores»: versiones de la misma pregunta para otros sistemas de números (los cuerpos numéricos). La hipótesis de Riemann extendida dice que también en todos ellos los ceros interesantes están en la línea central. La clásica es solo su caso más sencillo.
+  que_paso: |
+    El 12 de diciembre de 2026, OpenAI subió a su repositorio público doce manuscritos. Uno, de 145 páginas, reclama la hipótesis de Riemann extendida; otro, de 82, la conjetura abc, otro gran problema de la teoría de números. Los enunciados principales vienen formalizados en Lean y pasan las comprobaciones automáticas.
+  que_falta: |
+    La propia OpenAI los llama «datos de investigación en bruto» y avisa de que las partes no formalizadas pueden tener errores. Falta comprobar que lo formalizado en Lean coincide con lo que dicen los artículos, y ningún experto ha evaluado los argumentos. OpenAI ya ha retirado otros artículos antes.
+  fuentes:
+    - {titulo: "OfficeChai: OpenAI publica sus pruebas de Riemann y abc", url: "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/"}
+  revisado: 2026-12-18
+
+- id: yang-mills
+  titulo: "Yang–Mills y el salto de masa"
+  estado: abierto
+  milenio: true
+  planteado: 1954
+  fecha: 2026-10-28
+  quien: "Intento parcial de OpenAI (octubre de 2026)"
+  campo: Matemáticas
+  resumen: "Demostrar con rigor matemático la teoría que explica la fuerza que mantiene unidos los núcleos atómicos. Un intento con IA construyó parte, pero no el salto de masa."
+  que_es: |
+    La teoría de Yang–Mills describe la fuerza nuclear fuerte, la que mantiene unidos protones y neutrones. Los físicos la usan con enorme éxito, pero los matemáticos no han conseguido demostrar que exista como teoría rigurosa. El problema pide demostrarlo y probar que hay un «salto de masa»: que la partícula más ligera que predice tiene masa positiva, como se observa en los experimentos.
+  que_paso: |
+    En octubre de 2026, OpenAI afirmó haber construido la teoría pura de Yang–Mills. Un grupo presidido por el Nobel de Física David Gross revisó el trabajo y concluyó que construye una teoría cuántica válida como límite, pero no demuestra ni que ese límite sea único ni el salto de masa.
+  que_falta: |
+    Lo esencial: el salto de masa. El Instituto Clay lo sigue considerando sin resolver.
+  fuentes:
+    - {titulo: "Papex: ¿ha resuelto la IA un problema del Milenio?", url: "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem"}
+  revisado: 2026-12-18
+
+- id: p-np
+  titulo: "P frente a NP"
+  estado: abierto
+  milenio: true
+  planteado: 1971
+  quien: "Sin intentos serios con IA"
+  campo: Matemáticas
+  resumen: "Si una solución es fácil de comprobar, ¿es también fácil de encontrar? Es la gran pregunta de la informática, y la IA no se ha acercado a ella."
+  que_es: |
+    Comprobar que un sudoku está bien resuelto es rápido; resolverlo puede costar mucho más. P frente a NP pregunta si esa diferencia es real o solo aparente: si todo problema cuya solución se comprueba deprisa se puede también resolver deprisa. Casi todo el mundo cree que no, pero nadie lo ha demostrado. De la respuesta dependen la criptografía, la logística y buena parte de la informática.
+  que_paso: |
+    Ninguna empresa de IA ha reclamado una solución. En octubre de 2026, OpenAI y Anthropic afirmaron refutar la «hipótesis del tiempo exponencial», una conjetura relacionada, pero eso no resuelve P frente a NP.
+  fuentes:
+    - {titulo: "Papex: ¿ha resuelto la IA un problema del Milenio?", url: "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem"}
+  revisado: 2026-12-18
+
+- id: hodge
+  titulo: "La conjetura de Hodge"
+  estado: abierto
+  milenio: true
+  planteado: 1950
+  fecha: 2026-10-06
+  quien: "Casos especiales con IA (OpenAI, octubre de 2026)"
+  campo: Matemáticas
+  resumen: "Una pregunta de geometría: si ciertas formas abstractas se pueden construir con piezas definidas por ecuaciones. La IA solo ha logrado casos especiales."
+  que_es: |
+    En geometría se estudian formas definidas por ecuaciones polinómicas. La conjetura de Hodge dice que ciertas partes de esas formas, que se detectan con herramientas del análisis, se pueden construir siempre combinando piezas más simples definidas también por ecuaciones. Es uno de los problemas más abstractos de la lista del Milenio.
+  que_paso: |
+    En octubre de 2026, OpenAI reclamó la conjetura para algunos casos especiales. El mismo día se retiraron otros tres artículos sobre Hodge al encontrarse un error de signo.
+  fuentes:
+    - {titulo: "Papex: ¿ha resuelto la IA un problema del Milenio?", url: "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem"}
+  revisado: 2026-12-18
+
+- id: bsd
+  titulo: "La conjetura de Birch y Swinnerton-Dyer"
+  estado: abierto
+  milenio: true
+  planteado: 1965
+  fecha: 2026-10-07
+  quien: "Resultados parciales con IA (OpenAI, octubre de 2026)"
+  campo: Matemáticas
+  resumen: "¿Cuántas soluciones en fracciones tiene una curva elíptica? La conjetura dice que la respuesta se lee en una función parecida a la zeta de Riemann. La IA ha dado pasos parciales."
+  que_es: |
+    Las curvas elípticas son ecuaciones como y² = x³ + ax + b. Algunas tienen infinitos puntos con coordenadas fraccionarias y otras solo unos pocos. La conjetura dice que se puede saber cuál es el caso mirando cómo se comporta una función asociada a la curva (su función L) en un punto concreto. Estas curvas se usan, por ejemplo, en la criptografía de los móviles y de las criptomonedas.
+  que_paso: |
+    En octubre de 2026, OpenAI reclamó la fórmula completa para ciertas familias de curvas. Expertos como Frank Calegari lo calificaron de mejoras técnicas, y su corrección sigue en estudio.
+  fuentes:
+    - {titulo: "Papex: ¿ha resuelto la IA un problema del Milenio?", url: "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem"}
+  revisado: 2026-12-18

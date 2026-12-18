@@ -216,3 +216,23 @@ section+section{margin-top:28px}
 .destacado-imagen{flex:0 1 300px;min-height:220px}
 .hecho-en{font-size:12px;letter-spacing:.16em}.hecho-en::before,.hecho-en::after{width:18px}
 @media (max-width:760px){.marca-origen{display:none}.destacado-imagen{flex-basis:auto}}
+/* Retos y logros de la IA (/retos/) */
+.marcador-3{grid-template-columns:repeat(3,1fr)}a.marca-pred{text-decoration:none}a.marca-pred:hover{filter:brightness(.97)}
+.retos{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.bloque-retos,.milenio-bloque{margin:36px 0}.bloque-retos .intro,.milenio-bloque .intro{margin:6px 0 16px}
+.reto{display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:14px;border:1px solid var(--linea);border-left:5px solid var(--azul);background:var(--tarjeta);color:inherit;transition:transform .15s,box-shadow .15s}
+.reto:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.08);color:inherit}.reto:hover h3{color:var(--azul)}
+.reto.r-ok{border-left-color:var(--ok)}.reto.r-duda{border-left-color:var(--duda)}
+.reto h3{margin:0;font-size:18px;line-height:1.3}.reto p{margin:0;font-size:14px;color:var(--tinta2)}
+.reto-cab{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.reto-pie{font-size:13px;color:var(--tenue);margin-top:auto}
+.milenio{font-size:11px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--violeta)}
+.crono-retos{list-style:none;margin:8px 0 0;padding:0 0 0 18px;border-left:2px solid var(--linea)}
+.crono-retos li{position:relative;padding:6px 0 6px 6px;font-size:14.5px;line-height:1.35}
+.crono-retos li::before{content:"";position:absolute;left:-25px;top:11px;width:10px;height:10px;border-radius:50%;background:var(--ok);border:2px solid var(--suave)}
+.crono-retos li.c-duda::before{background:var(--duda)}
+.crono-retos a{font-weight:600;margin-right:4px}.crono-fecha{display:inline-block;min-width:46px;font-weight:700;color:var(--azul);font-variant-numeric:tabular-nums}
+.milenio-rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.mil{border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;text-decoration:none}
+.mil strong{font-family:var(--serif);font-size:17px;line-height:1.2}.mil span{font-size:12.5px;font-weight:600}
+.seccion-pred .lista-noticias .sello{margin-left:auto}
+@media (max-width:760px){.marcador-3{grid-template-columns:repeat(3,1fr)}.marcador-3 .marca-pred strong{font-size:26px}}
