@@ -35,6 +35,9 @@ RAIZ = pathlib.Path(__file__).resolve().parent
 SALIDA = RAIZ / "_sitio"
 BORRADORES = "--borradores" in sys.argv
 HOY = dt.date.today()
+import hashlib
+# Versión de los estáticos: cambia cuando cambian, para que el navegador no use una copia vieja.
+VERSION = hashlib.sha1(b"".join((pathlib.Path(__file__).resolve().parent / "estatico" / n).read_bytes() for n in ("estilo.css", "sitio.js"))).hexdigest()[:8]
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -204,9 +207,9 @@ def pagina(titulo, cuerpo, activa="/", descripcion=None, con_lateral=True, later
 <meta name="description" content="{esc(descripcion or CFG['descripcion'])}">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">{VERIFICACION}
 <link rel="alternate" type="application/rss+xml" title="{esc(CFG['titulo'])}" href="/feed.xml">
-<link rel="stylesheet" href="/estilo.css">
+<link rel="stylesheet" href="/estilo.css?v={VERSION}">
 <script>try{{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}}catch(e){{}}</script>
-<script src="/sitio.js" defer></script>
+<script src="/sitio.js?v={VERSION}" defer></script>
 <script data-goatcounter="https://allindiaor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
