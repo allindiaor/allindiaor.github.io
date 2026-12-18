@@ -148,6 +148,8 @@ def cargar_entradas(tipo):
         e["tipo"] = tipo
         e["slug"] = meta.get("slug") or ruta.stem
         e["fecha"] = a_fecha(meta["fecha"], ruta)
+        # «publicada»: día en que salió en el blog (si falta, la fecha de la entrada). Manda en el orden.
+        e["publicada"] = a_fecha(meta["publicada"], ruta) if meta.get("publicada") else e["fecha"]
         if e["fecha"] > HOY and not BORRADORES:
             if not meta.get("borrador"):
                 PROXIMAS.append({"titulo": meta["titulo"], "fecha": e["fecha"], "tipo": tipo})
@@ -160,7 +162,7 @@ def cargar_entradas(tipo):
         e["color"] = COLORES.get(meta.get("color", "azul"), "c-azul")
         e["icono"] = ICONOS.get(meta.get("icono", "libro"), ICONOS["libro"])
         entradas.append(e)
-    entradas.sort(key=lambda e: e["fecha"], reverse=True)
+    entradas.sort(key=lambda e: (e["publicada"], e["fecha"]), reverse=True)
     return entradas
 
 
@@ -239,14 +241,14 @@ def tarjeta(e):
 
 def fila_noticia(n):
     etiqueta = n["etiquetas"][0] if n["etiquetas"] else ""
-    return (f'<a class="noticia" href="{n["url"]}"><span class="noticia-fecha">{n["fecha"].day} {MES_CORTO[n["fecha"].month - 1]}</span>'
+    return (f'<a class="noticia" href="{n["url"]}"><span class="noticia-fecha">{n["publicada"].day} {MES_CORTO[n["publicada"].month - 1]}</span>'
             f'<span class="noticia-texto">{esc(n["titulo"])}</span>'
             + (f'<span class="etiqueta">{esc(etiqueta)}</span>' if etiqueta else "") + "</a>")
 
 
 def cargar_novedades(noticias):
     """Une noticias y novedades de la página (datos/novedades.yaml), de más reciente a más antigua."""
-    items = [{"fecha": n["fecha"], "tipo": "Noticia", "texto": n["titulo"], "url": n["url"]} for n in noticias]
+    items = [{"fecha": n["publicada"], "tipo": "Noticia", "texto": n["titulo"], "url": n["url"]} for n in noticias]
     ruta = RAIZ / "datos" / "novedades.yaml"
     if ruta.exists():
         for x in yaml.safe_load(ruta.read_text(encoding="utf-8")) or []:
@@ -374,7 +376,7 @@ def main():
     noticias = cargar_entradas("noticias")
     predicciones = base.tipos("prediccion") if base.ok else []
     retos = _retos.cargar(RAIZ)
-    todas = sorted(articulos + noticias, key=lambda e: e["fecha"], reverse=True)
+    todas = sorted(articulos + noticias, key=lambda e: (e["publicada"], e["fecha"]), reverse=True)
 
     etiquetas = {}
     for e in todas:
@@ -499,7 +501,7 @@ def main():
 
     # RSS
     items = "".join(f"""<item><title>{esc(e['titulo'])}</title><link>{CFG['url']}{e['url']}</link><guid>{CFG['url']}{e['url']}</guid>
-<pubDate>{dt.datetime.combine(e['fecha'], dt.time(8)).strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate><description>{esc(e['resumen'])}</description></item>""" for e in todas[:30])
+<pubDate>{dt.datetime.combine(e['publicada'], dt.time(8)).strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate><description>{esc(e['resumen'])}</description></item>""" for e in todas[:30])
     escribir("feed.xml", f"""<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>{esc(CFG['titulo'])}</title><link>{CFG['url']}/</link>
 <description>{esc(CFG['descripcion'])}</description><language>es</language>{items}</channel></rss>

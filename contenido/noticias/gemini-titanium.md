@@ -1,6 +1,7 @@
 ---
 titulo: "Google lanza Gemini Titanium, un modelo para atacar y defender sistemas, solo para clientes verificados"
 fecha: 2026-12-16
+publicada: 2026-12-18
 resumen: "Encontró 140 fallos desconocidos en Chrome y, en una prueba, en 15 minutos una vía que más de 370 horas de otros agentes no habían encontrado."
 etiquetas: [ciberseguridad, capacidades]
 icono: escudo
