@@ -235,6 +235,26 @@
     - {titulo: "OfficeChai: OpenAI publica sus pruebas de Riemann y abc", url: "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/"}
   revisado: 2026-12-18
 
+- id: beal
+  titulo: "La conjetura de Beal, el «Fermat generalizado»"
+  estado: revision
+  planteado: 1993
+  fecha: 2026-12-14
+  quien: "OpenAI"
+  campo: Matemáticas
+  resumen: "OpenAI dice que un modelo interno ha demostrado la conjetura de Beal, con premio de un millón de dólares. La prueba en Lean pasa las comprobaciones; el artículo para humanos aún no lo ha revisado nadie."
+  que_es: |
+    El último teorema de Fermat dice que no hay números enteros positivos que cumplan Aⁿ + Bⁿ = Cⁿ con n mayor que 2. La conjetura de Beal va más allá: permite que cada término tenga su propio exponente (Aˣ + Bʸ = Cᶻ, todos mayores que 2) y afirma que, si hay solución, A, B y C comparten siempre un factor primo. Por ejemplo, 3³ + 6³ = 3⁵ funciona, y los tres números son múltiplos de 3.
+
+    La planteó en 1993 el banquero y aficionado a las matemáticas Andrew Beal, que ofrece un millón de dólares por la prueba o por un contraejemplo. El premio lo custodia la Sociedad Americana de Matemáticas.
+  que_paso: |
+    El 14 de diciembre de 2026, OpenAI publicó cuatro artículos de matemáticas; uno afirma que un modelo interno ha demostrado la conjetura. Al día siguiente, el matemático del MIT Andrew Sutherland revisó la versión en Lean, el lenguaje que permite a un ordenador comprobar cada paso: más de 176 000 líneas que pasan todas las comprobaciones, con el enunciado que ya figuraba en la biblioteca matemática de referencia.
+  que_falta: |
+    La prueba en Lean sigue un razonamiento distinto del artículo escrito, y ese artículo aún no lo han revisado matemáticos. Las reglas del premio exigen publicarlo en una revista y esperar al menos dos años antes de decidir. Es el mismo patrón que Riemann y Navier–Stokes: un ordenador lo da por bueno antes de que un humano lo entienda.
+  fuentes:
+    - {titulo: "The Neuron: OpenAI y la conjetura de Beal, con enlaces a los archivos y a la revisión de Sutherland", url: "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/"}
+  revisado: 2026-12-18
+
 - id: yang-mills
   titulo: "Yang–Mills y el salto de masa"
   estado: abierto
