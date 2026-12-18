@@ -22,7 +22,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requisitos.txt
+      - name: Guardar las huellas publicadas (para avisar luego solo de lo nuevo)
+        run: curl -sfL --max-time 30 "$(python -c "import yaml;print(yaml.safe_load(open('sitio.yaml'))['url'].rstrip('/'))")/huellas.json" -o /tmp/anterior.json || true
       - run: python construir.py
+      - name: Páginas nuevas o cambiadas
+        run: python herramientas/indexnow.py /tmp/anterior.json _sitio/huellas.json > indexnow.txt && wc -l indexnow.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: indexnow
+          path: indexnow.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _sitio
@@ -35,3 +43,17 @@ jobs:
     steps:
       - id: despliegue
         uses: actions/deploy-pages@v4
+  avisar:
+    needs: publicar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - uses: actions/download-artifact@v4
+        with:
+          name: indexnow
+      - name: Avisar a Bing y otros buscadores (IndexNow)
+        run: python herramientas/indexnow.py --enviar indexnow.txt
