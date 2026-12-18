@@ -129,6 +129,9 @@ def minutos_lectura(texto):
 
 # ---------------------------------------------------------------- contenido
 
+PROXIMAS = []  # entradas programadas (fecha futura): solo título y fecha, para «Próximamente»
+
+
 def cargar_entradas(tipo):
     entradas = []
     for ruta in sorted((RAIZ / "contenido" / tipo).glob("*.md")):
@@ -143,6 +146,8 @@ def cargar_entradas(tipo):
         e["slug"] = meta.get("slug") or ruta.stem
         e["fecha"] = a_fecha(meta["fecha"], ruta)
         if e["fecha"] > HOY and not BORRADORES:
+            if not meta.get("borrador"):
+                PROXIMAS.append({"titulo": meta["titulo"], "fecha": e["fecha"], "tipo": tipo})
             continue  # programada: sale sola el día de su fecha (el sitio se reconstruye cada mañana)
         e["etiquetas"] = meta.get("etiquetas") or []
         e["html"] = md_a_html(cuerpo)
@@ -255,13 +260,28 @@ def fila_novedad(i):
             f'<span class="etiqueta tipo-{slug(i["tipo"])}">{esc(i["tipo"])}</span></a>')
 
 
+DIAS_SEMANA = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
+EMPIEZA_AQUI = [
+    ("Por qué allindiar la inteligencia artificial", "/articulos/bienvenida/"),
+    ("¿Qué es la pérdida de control sobre la IA?", "/articulos/que-es-la-perdida-de-control/"),
+    ("¿Cuándo llegará la IA general?", "/articulos/cuando-llegara-la-ia-general/"),
+    ("Las predicciones que seguimos", "/predicciones/"),
+    ("El libro, capítulo a capítulo", "/libro/"),
+]
+
+
 def lateral(entradas, etiquetas, meses):
-    recientes = "".join(f'<a href="{e["url"]}">{esc(e["titulo"])}</a>' for e in entradas[:5])
     nubes = "".join(f'<a class="etiqueta" href="/etiquetas/{slug(t)}/">{esc(t)}</a>'
                     for t, _ in sorted(etiquetas.items(), key=lambda x: (-len(x[1]), x[0]))[:14])
     archivo = "".join(f'<a href="/archivo/#{k}"><span>{esc(nombre)}</span><span class="tenue">{n}</span></a>'
                       for k, nombre, n in meses[:6])
-    return f"""<section class="bloque"><h2 class="titulo-lateral">Actualizado recientemente</h2><div class="recientes">{recientes}</div></section>
+    prox = sorted({p["titulo"]: p for p in PROXIMAS}.values(), key=lambda p: p["fecha"])[:4]
+    bloque_prox = ("" if not prox else '<section class="bloque"><h2 class="titulo-lateral">Próximamente</h2><div class="proximas">'
+                   + "".join(f'<div class="proxima"><span class="proxima-fecha">{DIAS_SEMANA[p["fecha"].weekday()]} {p["fecha"].day} {MES_CORTO[p["fecha"].month - 1]}</span>'
+                             f'<span>{esc(p["titulo"])}</span></div>' for p in prox)
+                   + '<a class="mas" href="/feed.xml">Avísame cuando salgan (RSS) →</a></div></section>')
+    empieza = "".join(f'<a href="{u}">{esc(t)}</a>' for t, u in EMPIEZA_AQUI)
+    return f"""{bloque_prox}<section class="bloque"><h2 class="titulo-lateral">Empieza aquí</h2><div class="recientes">{empieza}</div></section>
 <section class="bloque caja" id="calendario" aria-label="Calendario de entradas"><noscript>Activa JavaScript para ver el calendario.</noscript></section>
 <section class="bloque"><h2 class="titulo-lateral">Etiquetas</h2><div class="nube">{nubes}</div><a class="mas" href="/etiquetas/">Todas las etiquetas →</a></section>
 <section class="bloque"><h2 class="titulo-lateral">Archivo</h2><div class="archivo-lista">{archivo}</div></section>
