@@ -345,9 +345,16 @@ def seo(ruta_rel, contenido):
     return contenido.replace("</head>", "\n".join(extra) + "\n</head>", 1)
 
 
+HUELLAS = {}  # URL -> huella del contenido principal, para avisar a IndexNow solo de lo que cambia
+
+
 def escribir(ruta_rel, contenido):
     if ruta_rel.endswith(".html") and "</head>" in contenido:
         contenido = seo(ruta_rel, contenido)
+        if ruta_rel not in NO_INDEXAR and "<main" in contenido:
+            principal = contenido[contenido.index("<main"):contenido.find("</main>") + 7]
+            url = CFG["url"].rstrip("/") + "/" + ruta_rel.removesuffix("index.html")
+            HUELLAS[url] = hashlib.sha1(principal.encode()).hexdigest()[:12]
     destino = SALIDA / ruta_rel
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(contenido, encoding="utf-8")
@@ -503,6 +510,7 @@ def main():
     filas = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{f or hoy}</lastmod></url>\n" for u, f in sorted(PAGINAS.items()))
     escribir("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + filas + "</urlset>\n")
+    (SALIDA / "huellas.json").write_text(json.dumps(HUELLAS, sort_keys=True, indent=0), encoding="utf-8")
     escribir("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {CFG['url'].rstrip('/')}/sitemap.xml\n")
     print(f"{len(PAGINAS)} páginas en el sitemap.")
     print(f"Correcto. {len(articulos)} artículos, {len(noticias)} noticias, {len(indice_base)} páginas de la base → {SALIDA.relative_to(RAIZ)}/")
