@@ -10,6 +10,7 @@ Lee:
     contenido/articulos/*.md        artículos (front matter YAML + Markdown)
     contenido/noticias/*.md         noticias cortas
     contenido/paginas/*.md          páginas sueltas (acerca.md…)
+    datos/retos.yaml                retos y logros de la IA (/retos/)
     datos/base.json                 la base de conocimiento, exportada con herramientas/importar_base.py
     base.py                         páginas del libro, conceptos y demás fichas
     estatico/                       se copia tal cual (CSS, JS, logo, figuras)
@@ -28,6 +29,7 @@ import yaml
 
 import base as _b
 from base import Base, tarjeta_pred, panel_predicciones
+import retos as _retos
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 SALIDA = RAIZ / "_sitio"
@@ -322,6 +324,7 @@ def main():
     articulos = cargar_entradas("articulos")  # otra vez, ya con los enlaces resueltos
     noticias = cargar_entradas("noticias")
     predicciones = base.tipos("prediccion") if base.ok else []
+    retos = _retos.cargar(RAIZ)
     todas = sorted(articulos + noticias, key=lambda e: e["fecha"], reverse=True)
 
     etiquetas = {}
@@ -366,6 +369,9 @@ def main():
         partes.append('<section class="seccion-pred">' + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
                       + panel_predicciones(base, predicciones) + "</section>")
         partes.insert(1 if destacado else 0, partes.pop())  # justo debajo del destacado
+    if retos:
+        partes.insert(2 if destacado else 1, '<section class="seccion-pred">' + cabecera_seccion("Retos y logros de la IA", "/retos/", "Ver el marcador →")
+                      + _retos.resumen_portada(retos) + "</section>")
     escribir("index.html", pagina(None, "".join(partes), "/", lateral=lat))
 
     # Entradas individuales
@@ -403,6 +409,7 @@ def main():
              "/noticias/", lateral=lat))
 
     indice_base = base.construir(escribir, pagina, cabecera_seccion, lat) if base.ok else []
+    indice_base += _retos.construir(retos, escribir, pagina, cabecera_seccion, md_a_html, lat)
 
     # Etiquetas y archivo
     for t, es in etiquetas.items():

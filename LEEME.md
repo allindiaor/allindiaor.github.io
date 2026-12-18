@@ -61,3 +61,7 @@ Una entrada con `fecha` futura no se publica hasta ese día: el sitio se reconst
 ## Buscadores
 
 `construir.py` genera `sitemap.xml` y `robots.txt` y pone en cada página la URL canónica, la descripción y las etiquetas para compartir (la imagen es `estatico/compartir.png`). Los artículos y noticias llevan además datos estructurados de artículo. Para dar de alta el sitio en Google Search Console o Bing Webmaster Tools, pon el código de verificación que te den en `verificacion_google` o `verificacion_bing` de `sitio.yaml`.
+
+## Retos y logros de la IA
+
+`datos/retos.yaml` alimenta la página /retos/: el marcador (logros, en revisión, retos abiertos), la cronología, la tabla de los siete problemas del Milenio y una página por elemento con «En qué consiste», «Qué ha hecho la IA», «Qué falta» y las fuentes. Para añadir uno, copia un bloque del archivo y cambia sus campos; el estado puede ser `logrado`, `revision` o `abierto`. Las figuras propias del blog van en `estatico/img/` (no en `estatico/figuras/`, que `importar_base.py` vacía al importar).
