@@ -385,7 +385,10 @@ def main():
     shutil.copytree(RAIZ / "estatico", SALIDA)
 
     # Portada
-    destacado = next((a for a in articulos if a.get("destacado")), articulos[0] if articulos else None)
+    # Destacado: el artículo más reciente (la presentación no, que está en «Empieza aquí»); a igual fecha, el fijado.
+    candidatos = [a for a in articulos if a["slug"] != "bienvenida"] or articulos
+    destacado = next((a for a in candidatos if a.get("destacado")), None) or (
+        max(candidatos, key=lambda a: (a["fecha"], bool(a.get("fijado")))) if candidatos else None)
     partes = []
     if destacado:
         figura = (LOGO.replace('width="40" height="40"', 'width="140" height="140"') + '<span class="hecho-en">Fechu n&#39;Asturies</span>' if destacado.get("imagen") == "/logo.svg" else
@@ -396,11 +399,10 @@ def main():
 <div class="destacado-texto"><div class="sobretitulo"><span class="marca-destacado">Destacado</span>{(' · ' + esc(destacado.get('categoria'))) if destacado.get('categoria') else ''}</div>
 <h1 class="titulo-destacado">{esc(destacado['titulo'])}</h1><p>{esc(destacado['resumen'])}</p>
 <div class="meta">Por {esc(CFG['autor'])} · {fecha_corta(destacado['fecha'])} · {destacado['minutos']} min de lectura</div></div></a>""")
-    novedades = cargar_novedades(noticias)
-    if novedades:
+    if noticias:
         partes.append('<section aria-labelledby="h-noticias">'
-                      + cabecera_seccion("Novedades", "/novedades/", "Todas las novedades →").replace('class="titulo-seccion"', 'class="titulo-seccion" id="h-noticias"')
-                      + '<div class="lista-noticias">' + "".join(fila_novedad(i) for i in novedades[:8]) + "</div></section>")
+                      + cabecera_seccion("Últimas noticias", "/noticias/", "Todas las noticias →").replace('class="titulo-seccion"', 'class="titulo-seccion" id="h-noticias"')
+                      + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias[:6]) + "</div></section>")
     resto = [a for a in articulos if a is not destacado]
     resto = ([a for a in resto if a.get("fijado")] + [a for a in resto if not a.get("fijado")])[:6]  # fijados siempre primero
     if resto:
@@ -411,9 +413,9 @@ def main():
     if predicciones:
         partes.append('<section class="seccion-pred">' + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
                       + panel_predicciones(base, predicciones) + "</section>")
-        partes.insert(1 if destacado else 0, partes.pop())  # justo debajo del destacado
+        partes.insert((1 if destacado else 0) + bool(noticias), partes.pop())  # debajo de las noticias
     if retos:
-        partes.insert(2 if destacado else 1, '<section class="seccion-pred">' + cabecera_seccion("Retos y logros de la IA", "/retos/", "Ver el marcador →")
+        partes.insert((2 if destacado else 1) + bool(noticias), '<section class="seccion-pred">' + cabecera_seccion("Retos y logros de la IA", "/retos/", "Ver el marcador →")
                       + _retos.resumen_portada(retos) + "</section>")
     escribir("index.html", pagina(None, "".join(partes), "/", lateral=lat))
 
@@ -453,7 +455,7 @@ def main():
              + '<div class="lista-noticias">' + "".join(fila_novedad(i) for i in cargar_novedades(noticias)) + "</div>",
              "/novedades/", lateral=lat))
     escribir("noticias/index.html", pagina("Noticias",
-             cabecera_seccion("Noticias", nivel="h1") + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias) + "</div>",
+             cabecera_seccion("Noticias", "/novedades/", "Novedades de la página →", nivel="h1") + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias) + "</div>",
              "/noticias/", lateral=lat))
 
     indice_base = base.construir(escribir, pagina, cabecera_seccion, lat) if base.ok else []
