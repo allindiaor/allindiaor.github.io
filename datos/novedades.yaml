@@ -1,0 +1,19 @@
+# Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
+# tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
+# Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2026-12-18
+  tipo: Base
+  texto: "Base actualizada: la ola de ataques ARTEX, el capítulo «Agentes» y la automatización de la I+D"
+  enlace: /incidentes/artex-2026/
+- fecha: 2026-12-18
+  tipo: Sección
+  texto: "Nueva sección: Retos y logros de la IA"
+  enlace: /retos/
+- fecha: 2026-12-17
+  tipo: Sección
+  texto: "Toda la base de conocimiento ya se puede leer en la web: libro, conceptos, incidentes y fuentes"
+  enlace: /investigacion/
+- fecha: 2026-12-17
+  tipo: Predicción
+  texto: "Panel de seguimiento de predicciones, con plazo y progreso de cada una"
+  enlace: /predicciones/

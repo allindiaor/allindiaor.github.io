@@ -236,6 +236,25 @@ def fila_noticia(n):
             + (f'<span class="etiqueta">{esc(etiqueta)}</span>' if etiqueta else "") + "</a>")
 
 
+def cargar_novedades(noticias):
+    """Une noticias y novedades de la página (datos/novedades.yaml), de más reciente a más antigua."""
+    items = [{"fecha": n["fecha"], "tipo": "Noticia", "texto": n["titulo"], "url": n["url"]} for n in noticias]
+    ruta = RAIZ / "datos" / "novedades.yaml"
+    if ruta.exists():
+        for x in yaml.safe_load(ruta.read_text(encoding="utf-8")) or []:
+            f = x["fecha"] if isinstance(x["fecha"], dt.date) else dt.date.fromisoformat(str(x["fecha"]))
+            if f <= HOY:
+                items.append({"fecha": f, "tipo": x.get("tipo", "Base"), "texto": x["texto"], "url": x["enlace"]})
+    orden = {"Noticia": 0, "Sección": 1, "Predicción": 2, "Base": 3}
+    return sorted(items, key=lambda i: (-i["fecha"].toordinal(), orden.get(i["tipo"], 9)))
+
+
+def fila_novedad(i):
+    return (f'<a class="noticia" href="{i["url"]}"><span class="noticia-fecha">{i["fecha"].day} {MES_CORTO[i["fecha"].month - 1]}</span>'
+            f'<span class="noticia-texto">{esc(i["texto"])}</span>'
+            f'<span class="etiqueta tipo-{slug(i["tipo"])}">{esc(i["tipo"])}</span></a>')
+
+
 def lateral(entradas, etiquetas, meses):
     recientes = "".join(f'<a href="{e["url"]}">{esc(e["titulo"])}</a>' for e in entradas[:5])
     nubes = "".join(f'<a class="etiqueta" href="/etiquetas/{slug(t)}/">{esc(t)}</a>'
@@ -354,10 +373,11 @@ def main():
 <div class="destacado-texto"><div class="sobretitulo"><span class="marca-destacado">Destacado</span>{(' · ' + esc(destacado.get('categoria'))) if destacado.get('categoria') else ''}</div>
 <h1 class="titulo-destacado">{esc(destacado['titulo'])}</h1><p>{esc(destacado['resumen'])}</p>
 <div class="meta">Por {esc(CFG['autor'])} · {fecha_corta(destacado['fecha'])} · {destacado['minutos']} min de lectura</div></div></a>""")
-    if noticias:
+    novedades = cargar_novedades(noticias)
+    if novedades:
         partes.append('<section aria-labelledby="h-noticias">'
-                      + cabecera_seccion("Últimas noticias", "/noticias/", "Todas las noticias →").replace('class="titulo-seccion"', 'class="titulo-seccion" id="h-noticias"')
-                      + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias[:5]) + "</div></section>")
+                      + cabecera_seccion("Novedades", "/novedades/", "Todas las novedades →").replace('class="titulo-seccion"', 'class="titulo-seccion" id="h-noticias"')
+                      + '<div class="lista-noticias">' + "".join(fila_novedad(i) for i in novedades[:8]) + "</div></section>")
     resto = [a for a in articulos if a is not destacado]
     resto = ([a for a in resto if a.get("fijado")] + [a for a in resto if not a.get("fijado")])[:6]  # fijados siempre primero
     if resto:
@@ -404,6 +424,11 @@ def main():
     escribir("articulos/index.html", pagina("Artículos",
              cabecera_seccion("Artículos", nivel="h1") + '<div class="tarjetas">' + "".join(tarjeta(a) for a in articulos) + "</div>",
              "/articulos/", lateral=lat))
+    escribir("novedades/index.html", pagina("Novedades",
+             cabecera_seccion("Novedades", "/noticias/", "Solo noticias →", nivel="h1")
+             + '<p class="leyenda">Todo lo nuevo en L\'Allindiaor que no es un artículo: noticias, fichas y capítulos actualizados de la base, predicciones y secciones nuevas.</p>'
+             + '<div class="lista-noticias">' + "".join(fila_novedad(i) for i in cargar_novedades(noticias)) + "</div>",
+             "/novedades/", lateral=lat))
     escribir("noticias/index.html", pagina("Noticias",
              cabecera_seccion("Noticias", nivel="h1") + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias) + "</div>",
              "/noticias/", lateral=lat))

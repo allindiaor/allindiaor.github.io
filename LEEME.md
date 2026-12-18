@@ -65,3 +65,7 @@ Una entrada con `fecha` futura no se publica hasta ese día: el sitio se reconst
 ## Retos y logros de la IA
 
 `datos/retos.yaml` alimenta la página /retos/: el marcador (logros, en revisión, retos abiertos), la cronología, la tabla de los siete problemas del Milenio y una página por elemento con «En qué consiste», «Qué ha hecho la IA», «Qué falta» y las fuentes. Para añadir uno, copia un bloque del archivo y cambia sus campos; el estado puede ser `logrado`, `revision` o `abierto`. Las figuras propias del blog van en `estatico/img/` (no en `estatico/figuras/`, que `importar_base.py` vacía al importar).
+
+## Novedades
+
+La portada y /novedades/ mezclan las noticias (se añaden solas) con las novedades de la página que no son artículos: fichas o capítulos de la base actualizados, predicciones y secciones nuevas. Esas se escriben a mano en `datos/novedades.yaml` (fecha, tipo Base/Sección/Predicción, texto breve para el público y enlace). Después de cada cambio en la base, añade allí una línea.
