@@ -16,5 +16,5 @@ menu:
   - {nombre: Acerca de, url: /acerca/}
 # Códigos para demostrar a Google y Bing que el sitio es tuyo (los da cada buscador al dar de alta el sitio).
 verificacion_google: ""
-verificacion_bing: ""
+verificacion_bing: "9CAA2D72EB9EBE1269A9645C3DD9A0BC"
 indexnow_clave: "641c132953973992fbe2af16013d8633"
