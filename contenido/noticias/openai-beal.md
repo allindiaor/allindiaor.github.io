@@ -13,7 +13,7 @@ El 15 de diciembre, el matemático del MIT **Andrew Sutherland** revisó la vers
 
 Lo que falta: la prueba en Lean sigue un razonamiento distinto del artículo escrito, y ese artículo aún no lo han revisado matemáticos. El premio exige publicarlo en una revista y esperar al menos dos años antes de decidir.
 
-Por qué importa: es el tercer gran problema abierto que una IA dice resolver en dos meses, tras [Riemann](/retos/riemann/) y [Navier–Stokes](/retos/navier-stokes/), y siempre con el mismo patrón: un ordenador lo da por bueno antes de que un humano lo entienda.
+Por qué importa: es el tercer gran problema abierto que una IA dice resolver en poco más de tres meses, tras [Riemann](/retos/riemann/) y [Navier–Stokes](/retos/navier-stokes/), y siempre con el mismo patrón: un ordenador lo da por bueno antes de que un humano lo entienda.
 
 [La conjetura de Beal en Retos y logros de la IA](/retos/beal/)
 
