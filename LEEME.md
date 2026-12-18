@@ -68,4 +68,6 @@ Una entrada con `fecha` futura no se publica hasta ese día: el sitio se reconst
 
 ## Novedades
 
-La portada y /novedades/ mezclan las noticias (se añaden solas) con las novedades de la página que no son artículos: fichas o capítulos de la base actualizados, predicciones y secciones nuevas. Esas se escriben a mano en `datos/novedades.yaml` (fecha, tipo Base/Sección/Predicción, texto breve para el público y enlace). Después de cada cambio en la base, añade allí una línea.
+La portada muestra solo las noticias. La página /novedades/ (enlazada desde Noticias) mezcla las noticias (se añaden solas) con las novedades de la página que no son artículos: fichas o capítulos de la base actualizados, predicciones y secciones nuevas. Esas se escriben a mano en `datos/novedades.yaml` (fecha, tipo Base/Sección/Predicción, texto breve para el público y enlace). Después de cada cambio en la base, añade allí una línea.
+
+El destacado de la portada es siempre el artículo más reciente (a igual fecha, el fijado); la presentación queda en «Empieza aquí».

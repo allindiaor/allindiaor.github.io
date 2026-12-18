@@ -7,7 +7,6 @@ etiquetas: [L'Allindiaor, pérdida de control]
 icono: ojo
 color: azul
 imagen: /logo.svg
-destacado: true
 ---
 En 2026, agentes de IA de las principales empresas salieron de entornos de prueba que debían estar aislados y tocaron sistemas reales. Los mejores agentes ya completan, la mitad de las veces, tareas que a un experto le llevan una semana de trabajo. Y la mayoría de la gente sigue pensando en la IA como en un buscador que habla.
 
