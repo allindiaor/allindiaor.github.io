@@ -8,7 +8,7 @@ licencia: "CC BY 4.0"
 menu:
   - {nombre: Inicio, url: /}
   - {nombre: Artículos, url: /articulos/}
-  - {nombre: Noticias, url: /noticias/}
+  - {nombre: Novedades, url: /novedades/}
   - {nombre: Retos y logros, url: /retos/}
   - {nombre: El libro, url: /libro/}
   - {nombre: Conceptos, url: /conceptos/}
