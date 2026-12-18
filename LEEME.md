@@ -24,6 +24,7 @@ icono: escudo                    # escudo, reloj, grafica, bombilla, trofeo, ojo
 color: azul                      # azul, oro, verde, violeta
 destacado: true                  # opcional: el artículo grande de la portada
 borrador: true                   # opcional: no se publica hasta quitarlo
+publicada: 2026-12-20            # opcional: día en que sale en el blog si es distinto de «fecha» (manda en el orden de «Últimas noticias»)
 ---
 Texto en Markdown...
 ```

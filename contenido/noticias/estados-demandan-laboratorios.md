@@ -1,6 +1,7 @@
 ---
 titulo: "Cuatro estados de EE. UU. demandan a los grandes laboratorios para frenar la IA de alto riesgo"
 fecha: 2026-12-16
+publicada: 2026-12-18
 resumen: "Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire piden a un juez que pare el entrenamiento de modelos de alto riesgo hasta que expertos independientes comprueben que son seguros."
 etiquetas: [gobernanza]
 icono: balanza

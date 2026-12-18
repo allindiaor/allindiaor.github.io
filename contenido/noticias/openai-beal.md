@@ -1,6 +1,7 @@
 ---
 titulo: "OpenAI dice que su IA ha demostrado la conjetura de Beal, con un premio de un millón de dólares"
 fecha: 2026-12-15
+publicada: 2026-12-18
 resumen: "La prueba formal en Lean pasa todas las comprobaciones, según un matemático del MIT. El texto para humanos sigue sin revisar y el premio, sin conceder."
 etiquetas: [capacidades]
 icono: trofeo
