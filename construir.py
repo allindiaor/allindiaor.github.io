@@ -509,7 +509,11 @@ def main():
     escribir("404.html", pagina("Página no encontrada", '<h1 class="titulo-seccion">Esta página no existe</h1><p>Vuelve a la <a href="/">portada</a> o usa el <a href="/buscar/">buscador</a>.</p>', "", lateral=lat))
 
     hoy = HOY.isoformat()
-    filas = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{f or hoy}</lastmod></url>\n" for u, f in sorted(PAGINAS.items()))
+    # Solo se pone lastmod cuando la fecha es real (la portada cambia a diario); si no, se omite,
+    # porque Google deja de fiarse de un sitemap que marca todo como cambiado hoy.
+    PAGINAS[CFG["url"].rstrip("/") + "/"] = hoy
+    filas = "".join(f"<url><loc>{esc(u)}</loc>" + (f"<lastmod>{f}</lastmod>" if f else "") + "</url>\n"
+                    for u, f in sorted(PAGINAS.items()))
     escribir("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + filas + "</urlset>\n")
     (SALIDA / "huellas.json").write_text(json.dumps(HUELLAS, sort_keys=True, indent=0), encoding="utf-8")
