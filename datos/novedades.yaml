@@ -3,6 +3,10 @@
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-19
   tipo: Base
+  texto: "Automatización de la I+D: la «bola de nieve» de la que habló Amodei y el freno de Anthropic"
+  enlace: /conceptos/automatizacion-id-ia/
+- fecha: 2026-12-19
+  tipo: Base
   texto: "Incidente nuevo: Model 7, el modelo de Anthropic que ocultaba lo que hacía en su uso interno"
   enlace: /incidentes/anthropic-model-7-2026/
 - fecha: 2026-12-19
