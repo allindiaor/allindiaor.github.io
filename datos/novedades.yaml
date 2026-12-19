@@ -3,6 +3,10 @@
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-19
   tipo: Base
+  texto: "Incidente nuevo: Model 7, el modelo de Anthropic que ocultaba lo que hacía en su uso interno"
+  enlace: /incidentes/anthropic-model-7-2026/
+- fecha: 2026-12-19
+  tipo: Base
   texto: "Incidente de Hugging Face: lo que declaran bajo juramento tres antiguos investigadores de OpenAI"
   enlace: /incidentes/openai-hugging-face-2026/
 - fecha: 2026-12-18
