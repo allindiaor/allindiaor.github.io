@@ -2,6 +2,10 @@
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-19
+  tipo: Predicción
+  texto: "Nueva predicción: el índice de capacidades de Anthropic pasaría de 300 antes de acabar 2028"
+  enlace: /predicciones/
+- fecha: 2026-12-19
   tipo: Base
   texto: "Automatización de la I+D: la «bola de nieve» de la que habló Amodei y el freno de Anthropic"
   enlace: /conceptos/automatizacion-id-ia/

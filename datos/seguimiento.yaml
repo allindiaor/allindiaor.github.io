@@ -28,3 +28,14 @@ x-ai-futures-sar-2027:
   corto: "Un investigador de IA sobrehumano"
 x-iasr-2026-software:
   corto: "Tareas de software de varios días"
+x-anthropic-aeci-2028:
+  corto: "El índice de capacidades de Anthropic pasa de 300"
+  indicador:
+    nombre: "Índice de capacidades de Anthropic (AECI)"
+    actual: 186
+    objetivo: 300
+    inicio: 186
+    unidad: ""
+    escala: lineal
+    fecha: "2026-12-10"
+    fuente: "https://anthropic.com/research/working-papers/2026-04"
