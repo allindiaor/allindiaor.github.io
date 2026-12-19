@@ -421,7 +421,7 @@ def main():
                   key=lambda p: str(p.get("horizonte") or "9999"))[:3]
     if predicciones:
         partes.append('<section class="seccion-pred">' + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
-                      + panel_predicciones(base, predicciones) + "</section>")
+                      + panel_predicciones(base, predicciones, sin_cumplidas=True) + "</section>")
         partes.insert((1 if destacado else 0) + bool(noticias), partes.pop())  # debajo de las noticias
     if retos:
         partes.insert((2 if destacado else 1) + bool(noticias), '<section class="seccion-pred">' + cabecera_seccion("Retos y logros de la IA", "/retos/", "Ver el marcador →")

@@ -499,12 +499,14 @@ def tarjeta_pred(base, x, hoy=None):
 <div class="prediccion-pie"><span>{esc(x.get('quien', ''))}</span>{f'<strong>{cuenta}</strong>' if cuenta else ''}</div></a>"""
 
 
-def panel_predicciones(base, preds, hoy=None, completo=True):
-    """Marcador y línea de tiempo de las predicciones."""
+def panel_predicciones(base, preds, hoy=None, completo=True, sin_cumplidas=False):
+    """Marcador y línea de tiempo de las predicciones. sin_cumplidas: la línea de tiempo omite las cumplidas (el marcador las sigue contando)."""
     hoy = hoy or _dt.date.today()
     filas = []
     for x in preds:
         ini, fin = _fecha(x.get("fecha"), False), _fecha(x.get("horizonte"), True)
+        if sin_cumplidas and ESTADOS.get(str(x.get("situacion", "pendiente")), ("", "pend"))[1] == "ok":
+            continue
         if ini and fin:
             filas.append((x, ini, fin))
     if not filas:
