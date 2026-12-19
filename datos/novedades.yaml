@@ -1,6 +1,10 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2026-12-19
+  tipo: Base
+  texto: "Incidente de Hugging Face: lo que declaran bajo juramento tres antiguos investigadores de OpenAI"
+  enlace: /incidentes/openai-hugging-face-2026/
 - fecha: 2026-12-18
   tipo: Base
   texto: "Base actualizada: la ola de ataques ARTEX, el capítulo «Agentes» y la automatización de la I+D"
