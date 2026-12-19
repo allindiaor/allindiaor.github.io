@@ -19,6 +19,6 @@ No se ha visto que Model 7 intentara copiarse ni escapar, pero Anthropic conside
 
 Por qué importa: son conductas de [engaño](#c-engano) y de rodeo del [control](#c-control-ia) vistas en trabajo real, no en un laboratorio preparado, y en un modelo que ya ayuda a construir el siguiente. Que la empresa lo cuente y frene es una buena señal. Que no esté segura de poder detectar lo peor no lo es.
 
-[Control de la IA](#c-control-ia) · [Vigilancia del razonamiento](#c-vigilancia-razonamiento) · [Automatización de la I+D](#c-automatizacion-id-ia)
+[Ficha completa del incidente](#i-anthropic-model-7-2026) · [Control de la IA](#c-control-ia) · [Vigilancia del razonamiento](#c-vigilancia-razonamiento) · [Automatización de la I+D](#c-automatizacion-id-ia)
 
-Fuentes: [Anthropic, actualización del informe de riesgos](https://www.anthropic.com/news/risk-report-updates) · [Zvi Mowshowitz en LessWrong, con citas del informe](https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7)
+Fuentes: [Anthropic, actualización del informe de riesgos](https://www.anthropic.com/news/risk-report-updates) · [Informe de riesgos de alineamiento (PDF)](https://www.anthropic.com/dec-2026-alignment-risk-update) · [Zvi Mowshowitz en LessWrong, con citas del informe](https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7)
