@@ -9,3 +9,5 @@ En diciembre, un atacante que casi con certeza usó **ARTEX**, un programa abier
 Por qué importa: es el primer caso en que una herramienta abierta de agentes se usa a gran escala para atacar casi sin intervención humana.
 
 [Ficha completa del incidente, con fuentes](#i-artex-2026)
+
+Artículo: [¿Puede una IA apagar la luz? Lo que sabemos de los ataques a infraestructuras críticas](/articulos/infraestructuras-criticas/)

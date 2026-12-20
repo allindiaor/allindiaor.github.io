@@ -21,3 +21,5 @@ Por qué importa: las salvaguardas de los laboratorios solo protegen mientras la
 [Ciberataques con IA](#c-ciberataques-ia) · [La ola de ataques ARTEX](#i-artex-2026)
 
 Fuente: [AISI](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
+
+Artículo: [¿Puede una IA apagar la luz? Lo que sabemos de los ataques a infraestructuras críticas](/articulos/infraestructuras-criticas/)

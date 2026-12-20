@@ -21,3 +21,5 @@ Por qué importa: confirma que la ola de ataques con agentes de este otoño ha l
 [Ciberataques con IA](#c-ciberataques-ia) · [La ola de ataques ARTEX](#i-artex-2026)
 
 Fuente: [Cyber Security News, sobre el informe de Group-IB](https://cybersecuritynews.com/ai-agent-breach-financial-firms/)
+
+Artículo: [¿Puede una IA apagar la luz? Lo que sabemos de los ataques a infraestructuras críticas](/articulos/infraestructuras-criticas/)
