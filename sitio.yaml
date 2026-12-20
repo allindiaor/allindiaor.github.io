@@ -10,6 +10,7 @@ menu:
   - {nombre: Artículos, url: /articulos/}
   - {nombre: Noticias, url: /noticias/}
   - {nombre: Retos y logros, url: /retos/}
+  - {nombre: Infraestructuras, url: /infraestructuras/}
   - {nombre: El libro, url: /libro/}
   - {nombre: Conceptos, url: /conceptos/}
   - {nombre: La base, url: /investigacion/}

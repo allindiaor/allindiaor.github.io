@@ -76,3 +76,7 @@ El destacado de la portada es siempre el artículo más reciente (a igual fecha,
 ## Aviso a buscadores (IndexNow)
 
 Cada publicación compara las huellas del contenido (`huellas.json`) con las de la versión anterior y avisa a Bing, Yandex y otros buscadores, mediante IndexNow, de las páginas nuevas o cambiadas (`herramientas/indexnow.py`, paso «avisar» del flujo). La clave está en `sitio.yaml` (`indexnow_clave`) y en el archivo `estatico/<clave>.txt`. Es pública por diseño.
+
+## Ataques a infraestructuras (/infraestructuras/)
+
+Registro en `datos/infraestructuras.yaml`, generado por `infraestructuras.py`. Cada caso: id, titulo, estado (`ia`, `laboratorio`, `sin-ia`, `aviso`), sectores (agua, energia, finanzas, sanidad, transporte, telecomunicaciones, alimentacion, administracion, industria), fecha (con `solo_mes: true` si solo se sabe el mes), pais, quien, resumen, que_paso, por_que_importa y fuentes. La revisión diaria añade aquí cada caso nuevo.

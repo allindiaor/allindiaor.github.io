@@ -86,3 +86,23 @@
     q.addEventListener('input', buscar);
   }
 })();
+
+// Filtro por sector en /infraestructuras/
+(function () {
+  var botones = document.querySelectorAll('.chip-filtro');
+  if (!botones.length) return;
+  botones.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var s = b.getAttribute('data-sector');
+      botones.forEach(function (x) { x.classList.toggle('activo', x === b); });
+      document.querySelectorAll('.bloque-infra').forEach(function (bloque) {
+        var visibles = 0;
+        bloque.querySelectorAll('.reto').forEach(function (t) {
+          var ok = !s || (' ' + t.getAttribute('data-sectores') + ' ').indexOf(' ' + s + ' ') >= 0;
+          t.hidden = !ok; if (ok) visibles++;
+        });
+        bloque.hidden = !visibles;
+      });
+    });
+  });
+})();
