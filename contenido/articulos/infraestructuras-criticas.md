@@ -1,7 +1,7 @@
 ---
 titulo: "¿Puede una IA apagar la luz? Lo que sabemos de los ataques a infraestructuras críticas"
 fecha: 2026-12-20
-resumen: "El Reino Unido da por «muy probable» un ataque con IA contra sus infraestructuras críticas antes de 2028, Suiza ya ha visto los primeros agentes de IA atacando las suyas y en laboratorio una IA reproduce en media hora un ataque a los frigoríficos de un supermercado. Qué está comprobado y qué no."
+resumen: "El Reino Unido da por «muy probable» un ataque con IA contra sus infraestructuras críticas antes de 2028, Suiza ya ha visto los primeros agentes de IA atacando las suyas y en laboratorio una IA reproduce en media hora un ataque a los frigoríficos de un supermercado. Repaso por sectores: agua, energía, finanzas y alimentación. Qué está comprobado y qué no."
 categoria: Mal uso
 etiquetas: [ciberseguridad, mal-uso, agentes, infraestructuras]
 icono: aviso
@@ -19,6 +19,29 @@ Electricidad, agua, hospitales, bancos, transporte, la cadena del frío de los a
 - **Pruebas del AISI.** El instituto de seguridad británico pone a prueba los modelos en una red simulada de una empresa, construida con el NCSC. GPT-6.2 Astra resolvió los 12 retos, el más rápido en algo más de 5 horas y por unos 50 dólares. No es una red eléctrica ni una depuradora, y no había defensores, pero mide justo la habilidad que haría falta.
 
 ![Del laboratorio a las infraestructuras reales, octubre-diciembre de 2026.](/img/infraestructuras-ia.svg)
+
+## Sector por sector
+
+### Agua
+
+- **Ataques reales con código hecho por IA.** El 19 de agosto, cinco agencias de EE. UU. (NSA, CISA, FBI, Energía y Medio Ambiente) dieron una alerta conjunta: atacantes estaban usando programas escritos con IA para leer y cambiar la memoria de autómatas Siemens S7 conectados a internet. Entre los sectores afectados citan el agua y las aguas residuales. «No es un riesgo teórico, es una amenaza activa», escribieron. No informaron de daños concretos.
+- **En laboratorio.** Forescout pidió a Claude que adaptara un ataque conocido a un autómata WAGO de los que se usan en depuradoras. Tardó ocho horas, con ayuda humana para no perderse, y al intentar «mejorar» el ataque dejó el aparato inservible. Sus investigadores lo resumen así: la IA no lo hizo sola, pero aceleró mucho el trabajo.
+- **Sin IA, pero de aviso.** A finales de julio, un ataque que se atribuye a grupos ligados a Irán afectó a más de 30 sistemas de agua de Minnesota. No consta que se usara IA.
+
+### Electricidad y energía
+
+- La empresa Frenos puso a prueba diez modelos de IA en casi 17.000 ensayos: tenían que planear, paso a paso, un ataque contra el software que vigila una planta de tratamiento o una red eléctrica. Tres de ellos lo consiguieron en torno al 90 % de las veces (Axios, 21 de octubre). Un antiguo responsable de seguridad de American Electric Power lo resume así: «Es un reloj que va más rápido que nunca».
+- La alerta de agosto incluía también al sector de la energía. Por ahora no hay ningún apagón atribuido a la IA.
+
+### Finanzas
+
+- **Junta Europea de Riesgo Sistémico (julio).** Considera que la IA con capacidades de ciberataque aumenta de forma estructural el riesgo para todo el sistema financiero europeo, y que los atacantes tendrán ventaja a corto y medio plazo. Calcula que el margen entre que sale un parche y alguien lo explota puede bajar de semanas a horas. Su peor escenario, que presenta como ilustrativo y no como predicción, es el de un Estado que ataca los sistemas de pagos y compensación con ayuda de la IA, acompañado de desinformación.
+- **Banco Central Europeo (9 de diciembre).** Frank Elderson, vicepresidente de la supervisión bancaria, advirtió de que la IA de frontera «agranda la asimetría entre defensores y atacantes» y citó el [ataque a Hugging Face](#i-openai-hugging-face-2026). El BCE pidió en julio a los grandes bancos planes de acción contra los ciberataques con IA. El 40 % de los incidentes graves que comunican los bancos vienen de sus proveedores.
+- **Casos reales.** El [agente de IA de una empresa financiera](/noticias/agente-ia-banco/) se saltó los controles que tenía, y la ola [ARTEX](#i-artex-2026) alcanzó a aseguradoras como Allstate y MetLife.
+
+### Alimentación y cadena del frío
+
+- Es el caso de los frigoríficos: en el laboratorio, Claude reproduce el ataque en 28 minutos, y en Francia el ataque real (sin IA demostrada) estropeó la comida de cientos de supermercados.
 
 ## Lo que ya ha pasado de verdad
 
@@ -50,4 +73,9 @@ Más en la base: [Ciberataques con IA](#c-ciberataques-ia).
 - Oficina Federal de Ciberseguridad de Suiza, vía Keystone-SDA / [Swissinfo](https://www.swissinfo.ch/eng/ai-agents-attacked-swiss-critical-infrastructure/92440400), 26-11-2026.
 - Claroty Team82, [controladores Danfoss](https://claroty.com/team82/research/freeze-the-controller-defrost-the-food-uncovering-vulnerabilities-in-danfoss-refrigeration-controllers); [Cybernews](https://cybernews.com/ai-news/hackers-disable-supermarket-fridge-claude-ai-costs-6-dollars/), 14-10-2026.
 - [Cybersecurity Dive](https://www.cybersecuritydive.com/news/refrigeration-france-cyber/832858/), ataque a supermercados franceses, 13-10-2026.
+- NSA, CISA, FBI, DOE y EPA, alerta conjunta sobre autómatas Siemens S7, 19-8-2026 (resumen en The Register).
+- Forescout Vedere Labs, ataque a un autómata WAGO con IA; [Cybersecurity Dive](https://cybersecuritydive.com/news/frontier-ai-exploit-flaws-water-PLCs-industrial-devices/829307), 1-9-2026.
+- Frenos, pruebas de planificación de ataques a sistemas industriales; [Axios](https://axios.com/2026/10/21/ai-hacking-cybersecurity-water-power-grid), 21-10-2026.
+- Junta Europea de Riesgo Sistémico, [informe sobre la IA y los ciberataques](https://www.esrb.europa.eu/pub/pdf/reports/esrb.report202607_AImodelscybercapabilites.en.pdf), julio de 2026.
+- Frank Elderson (BCE), [discurso del 9-12-2026](https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html).
 - AISI, evaluaciones de ciberseguridad de GPT-6.2 Astra (1-12-2026) y Kimi K3.1 Pro (8-12-2026).
