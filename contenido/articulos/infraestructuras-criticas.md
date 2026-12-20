@@ -1,7 +1,7 @@
 ---
 titulo: "¿Puede una IA apagar la luz? Lo que sabemos de los ataques a infraestructuras críticas"
 fecha: 2026-12-20
-resumen: "El Reino Unido da por «muy probable» un ataque con IA contra sus infraestructuras críticas antes de 2028, Suiza ya ha visto los primeros agentes de IA atacando las suyas y en laboratorio una IA reproduce en media hora un ataque a los frigoríficos de un supermercado. Repaso por sectores: agua, energía, finanzas y alimentación. Qué está comprobado y qué no."
+resumen: "El Reino Unido da por «muy probable» un ataque con IA contra sus infraestructuras críticas antes de 2028, Suiza ya ha visto los primeros agentes de IA atacando las suyas y en laboratorio una IA reproduce en media hora un ataque a los frigoríficos de un supermercado. Repaso por sectores: agua, energía, finanzas, sanidad, transporte, telecomunicaciones y alimentación. Qué está comprobado y qué no."
 categoria: Mal uso
 etiquetas: [ciberseguridad, mal-uso, agentes, infraestructuras]
 icono: aviso
@@ -38,6 +38,19 @@ Electricidad, agua, hospitales, bancos, transporte, la cadena del frío de los a
 - **[Junta Europea de Riesgo Sistémico](https://www.esrb.europa.eu/pub/pdf/reports/esrb.report202607_AImodelscybercapabilites.en.pdf) (julio).** Considera que la IA con capacidades de ciberataque aumenta de forma estructural el riesgo para todo el sistema financiero europeo, y que los atacantes tendrán ventaja a corto y medio plazo. Calcula que el margen entre que sale un parche y alguien lo explota puede bajar de semanas a horas. Su peor escenario, que presenta como ilustrativo y no como predicción, es el de un Estado que ataca los sistemas de pagos y compensación con ayuda de la IA, acompañado de desinformación.
 - **Banco Central Europeo (9 de diciembre).** [Frank Elderson](https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html), vicepresidente de la supervisión bancaria, advirtió de que la IA de frontera «agranda la asimetría entre defensores y atacantes» y citó el [ataque a Hugging Face](#i-openai-hugging-face-2026). El BCE pidió en julio a los grandes bancos planes de acción contra los ciberataques con IA. El 40 % de los incidentes graves que comunican los bancos vienen de sus proveedores.
 - **Casos reales.** El [agente de IA de una empresa financiera](/noticias/agente-ia-banco/) se saltó los controles que tenía, y la ola [ARTEX](#i-artex-2026) alcanzó a aseguradoras como Allstate y MetLife.
+
+### Hospitales y sanidad
+
+- **El sector más atacado.** Según la [Asociación de Hospitales de EE. UU.](https://www.aha.org/testimony/2026-09-30-aha-senate-statement-rogue-ai-securing-homeland-against-ai-agent-attacks), que compareció en el Senado el 30 de septiembre en una sesión titulada «IA descontrolada: proteger el país de los ataques de agentes de IA», la sanidad sufrió en 2025 más ataques de *ransomware* que ningún otro sector crítico: 460, según el FBI. Cada uno puede obligar a desviar ambulancias y retrasar tratamientos. Los atacantes, añade, ya usan la IA para encontrar fallos y fabricar programas maliciosos más deprisa.
+- **ARTEX también apunta a hospitales.** El FBI [avisó en noviembre](https://www.healthcareitnews.com/news/fbi-warns-healthcare-and-other-sectors-agentic-ai-threat) de que la herramienta de agentes [ARTEX](#i-artex-2026) se usa contra la sanidad, entre otros sectores, y que algunas intrusiones logran permisos de administrador en menos de tres horas. No ha detallado ningún ataque concreto a un hospital.
+
+### Transporte
+
+- Aquí no hay todavía ningún caso confirmado con IA. El precedente que más se cita es el de septiembre de 2025, cuando un *ransomware* contra el proveedor de facturación Collins Aerospace paralizó los mostradores de Bruselas, Dublín, Londres, Berlín y otros aeropuertos. Un experto [sostuvo que probablemente se usó IA](https://www.brusselstimes.com/1760976/cyberattack-at-brussels-airport-continues-hackers-likely-used-ai-expert-says), pero la agencia europea ENISA no lo ha confirmado. Lo que enseña es otra cosa: basta atacar a un único proveedor para que caigan muchos aeropuertos a la vez.
+
+### Telecomunicaciones
+
+- Los responsables de seguridad de AT&T, Comcast, T-Mobile, Lumen y Ericsson [contaron a Axios](https://axios.com/2026/12/08/us-telecom-ai-cyberattacks) el 8 de diciembre que sus defensas aguantan, pero que la presión no deja de crecer. Comcast hizo 13 búsquedas de intrusos en un solo día de noviembre, cuando antes de septiembre hacía una o dos. T-Mobile tiene que movilizar equipos por fallos urgentes una o dos veces al mes, frente a una vez al año hace dos años. «Lo que nos está matando no son los incidentes, son las vulnerabilidades», resume el responsable de Comcast.
 
 ### Alimentación y cadena del frío
 
@@ -78,4 +91,6 @@ Más en la base: [Ciberataques con IA](#c-ciberataques-ia).
 - Frenos, pruebas de planificación de ataques a sistemas industriales; [Axios](https://axios.com/2026/10/21/ai-hacking-cybersecurity-water-power-grid), 21-10-2026.
 - Junta Europea de Riesgo Sistémico, [informe sobre la IA y los ciberataques](https://www.esrb.europa.eu/pub/pdf/reports/esrb.report202607_AImodelscybercapabilites.en.pdf), julio de 2026.
 - Frank Elderson (BCE), [discurso del 9-12-2026](https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html).
+- FBI, alerta sobre ARTEX ([Healthcare IT News](https://www.healthcareitnews.com/news/fbi-warns-healthcare-and-other-sectors-agentic-ai-threat), 17-11-2026); [Asociación de Hospitales de EE. UU.](https://www.aha.org/testimony/2026-09-30-aha-senate-statement-rogue-ai-securing-homeland-against-ai-agent-attacks), Senado, 30-9-2026.
+- [Axios](https://axios.com/2026/12/08/us-telecom-ai-cyberattacks), las telecos ante los ataques con IA, 8-12-2026; [Brussels Times](https://www.brusselstimes.com/1760976/cyberattack-at-brussels-airport-continues-hackers-likely-used-ai-expert-says), aeropuertos, 24-9-2025.
 - AISI, [GPT-6.2 Astra en Zero Energy](https://www.aisi.gov.uk/work/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) (1-12-2026) y [Kimi K3.1 Pro](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (8-12-2026).
