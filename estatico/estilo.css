@@ -239,3 +239,13 @@ section+section{margin-top:28px}
 .tipo-noticia{background:#e6eefa;color:var(--azul)}.tipo-base{background:#fdf3cf;color:#6b5400}.tipo-seccion{background:#e3f3e8;color:#1d6b38}.tipo-prediccion{background:#efe7fa;color:#5b3a8c}
 [data-tema="oscuro"] .tipo-noticia{background:#1c2c45;color:#9cc4ff}[data-tema="oscuro"] .tipo-base{background:#3a3214;color:#f6d55c}[data-tema="oscuro"] .tipo-seccion{background:#16321f;color:#8fd6a5}[data-tema="oscuro"] .tipo-prediccion{background:#2c2240;color:#c9b3ef}
 .proximas{display:flex;flex-direction:column;gap:10px}.proxima{display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.4;padding-left:12px;border-left:2px solid var(--oro)}.proxima-fecha{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--azul)}
+/* Ataques a infraestructuras */
+.marcador-4{grid-template-columns:repeat(4,1fr)}.reto.r-ko{border-left-color:var(--ko)}.reto.r-pend{border-left-color:var(--azul)}
+.chip-sector{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--linea);color:var(--tinta2)}
+.filtro-sectores{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.chip-filtro{font:inherit;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;border:1px solid var(--linea);background:var(--tarjeta);color:inherit;cursor:pointer}
+.chip-filtro:hover{border-color:var(--azul)}.chip-filtro.activo{background:var(--azul);border-color:var(--azul);color:#fff}
+@media (max-width:760px){.marcador-4{grid-template-columns:repeat(2,1fr)}}
+.reto[hidden],.bloque-infra[hidden]{display:none}
+@media (min-width:761px) and (max-width:1700px){.menu a{padding-left:6px;padding-right:6px;font-size:14.5px}}
+.m-gris{background:color-mix(in srgb,var(--tinta2) 12%,transparent);color:var(--tinta2)}.s-gris{background:color-mix(in srgb,var(--tinta2) 14%,transparent);color:var(--tinta2)}.reto.r-gris{border-left-color:var(--tinta2)}

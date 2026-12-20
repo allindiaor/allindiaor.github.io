@@ -1,0 +1,247 @@
+# Ataques a infraestructuras críticas (/infraestructuras/).
+# estado: ia (ataque real con IA, confirmado por una autoridad o por la víctima)
+#         laboratorio (demostrado en pruebas, sin víctimas)
+#         sin-ia (ataque real, sin IA demostrada)
+#         aviso (previsión o alerta de una autoridad o del sector)
+# sectores: agua, energia, finanzas, sanidad, transporte, telecomunicaciones, alimentacion, administracion, industria
+- id: suiza-agentes-ia
+  titulo: "Suiza: los primeros agentes de IA contra infraestructuras críticas"
+  estado: ia
+  sectores: [energia, agua]
+  fecha: 2026-11-26
+  pais: Suiza
+  quien: Oficina Federal de Ciberseguridad
+  resumen: "Cinco ataques confirmados hechos por agentes de IA; tres contra infraestructuras críticas, dos con éxito y sin grandes cortes."
+  que_paso: |
+    La Oficina Federal de Ciberseguridad suiza informó de los primeros ataques en el país hechos por **agentes de IA**: programas que buscan por su cuenta contraseñas fáciles y fallos de software, más rápido que una persona, y cambian de método cuando los defensores reaccionan. De cinco casos confirmados, **tres** fueron contra infraestructuras críticas de al menos dos sectores, y **dos** tuvieron éxito. Según su director, Florian Schütz, no hubo grandes cortes.
+
+    La oficina no ha dicho qué sectores ni quién estaba detrás. Pone como ejemplos de infraestructura crítica la electricidad y el agua potable, pero no confirma que fueran esos.
+  por_que_importa: "Es el primer caso en que un Gobierno confirma que agentes de IA han atacado infraestructuras críticas. Según la misma oficina, el número de agentes de libre acceso casi se ha duplicado desde octubre."
+  fuentes:
+    - {titulo: "Swissinfo (Keystone-SDA), 26-11-2026", url: "https://www.swissinfo.ch/eng/ai-agents-attacked-swiss-critical-infrastructure/92440400"}
+
+- id: alerta-siemens-s7
+  titulo: "EE. UU.: atacantes usan código hecho con IA contra autómatas industriales"
+  estado: ia
+  sectores: [agua, energia, alimentacion, industria]
+  fecha: 2026-08-19
+  pais: EE. UU.
+  quien: NSA, CISA, FBI, Departamento de Energía y EPA
+  resumen: "Cinco agencias avisan de ataques reales con programas escritos por IA que leen y cambian la memoria de autómatas Siemens S7 conectados a internet."
+  que_paso: |
+    En una alerta conjunta, cinco agencias federales describieron ataques en curso contra autómatas programables **Siemens S7** expuestos en internet. Los atacantes usaban **scripts generados con IA** y bibliotecas abiertas para fabricar herramientas que imitan el software de supervisión y que pueden leer y reescribir la memoria, la configuración y la lógica de los autómatas.
+
+    Los sectores citados: agua y aguas residuales, energía, química, alimentación y agricultura, industria crítica e instalaciones comerciales. «No es un riesgo teórico, es una amenaza activa», escribieron. No informaron de daños concretos ni de quién estaba detrás.
+  por_que_importa: "Es el aviso oficial más claro de que la IA ya se usa para atacar los equipos que controlan procesos físicos, no solo ordenadores de oficina."
+  fuentes:
+    - {titulo: "The Register, 19-8-2026", url: "https://www.theregister.com/security/2026/08/19/not-a-theoretical-risk-feds-warn-as-attackers-use-ai-made-code-to-hack-critical-infrastructure-controllers/5289960"}
+
+- id: artex
+  titulo: "La ola de ataques con agentes ARTEX"
+  estado: ia
+  sectores: [administracion, finanzas, sanidad, telecomunicaciones, energia]
+  fecha: 2026-11-13
+  pais: Varios
+  quien: FBI, Microsoft
+  resumen: "Una herramienta abierta de agentes automatiza ataques casi sin intervención humana. Llegó a 81 servidores del Gobierno de EE. UU. y a aseguradoras como Allstate y MetLife."
+  que_paso: |
+    ARTEX es una herramienta de código abierto que encadena las fases de un ataque con modelos de lenguaje. El FBI avisó en noviembre de que se usa contra sanidad, administración, industria, telecomunicaciones, finanzas, energía y otros sectores, y de que algunas intrusiones logran permisos de administrador en **menos de tres horas**. A principios de noviembre había más de 1600 consolas de ARTEX visibles en internet.
+
+    Ficha completa, con cronología y fuentes: [La ola de ataques ARTEX](#i-artex-2026).
+  por_que_importa: "Es el primer caso en que una herramienta abierta de agentes se usa a gran escala contra muchos sectores a la vez."
+  fuentes:
+    - {titulo: "Healthcare IT News, alerta del FBI, 17-11-2026", url: "https://www.healthcareitnews.com/news/fbi-warns-healthcare-and-other-sectors-agentic-ai-threat"}
+
+- id: group-ib-financiera
+  titulo: "Un agente de IA pasa 54 horas dentro de una empresa financiera"
+  estado: ia
+  sectores: [finanzas]
+  fecha: 2026-12-13
+  pais: Sin precisar
+  quien: Group-IB
+  resumen: "Llegó a 15,6 millones de registros. Group-IB cuenta 54 entidades financieras alcanzadas por intrusiones con IA desde agosto, frente a una en el primer semestre."
+  que_paso: |
+    La empresa de ciberseguridad Group-IB recuperó los registros del propio agente en un servidor del atacante: había generado más de 2000 plantillas de ataque y unos 400 programas, y operó **54 horas** dentro de una empresa financiera que no se nombra.
+
+    Lo confirma una empresa privada a partir de sus investigaciones, no una autoridad. No se sabe cómo entró el atacante ni si llegó a copiar los datos. [Noticia](/noticias/agente-ia-banco/).
+  por_que_importa: "Muestra el salto de uno a decenas de casos en la banca en pocos meses."
+  fuentes:
+    - {titulo: "Cyber Security News, sobre el informe de Group-IB", url: "https://cybersecuritynews.com/ai-agent-breach-financial-firms/"}
+
+- id: claroty-danfoss
+  titulo: "Claude toma el control de un controlador de frigoríficos en 28 minutos"
+  estado: laboratorio
+  sectores: [alimentacion]
+  fecha: 2026-10-14
+  pais: Laboratorio
+  quien: Claroty Team82
+  resumen: "Reprodujo tres fallos conocidos de un controlador Danfoss de supermercado y logró el control total del equipo de pruebas por unos 6 dólares."
+  que_paso: |
+    Los investigadores de Claroty pidieron a Claude Sonnet 4.6 que reprodujera tres fallos que ellos mismos habían publicado en el controlador de refrigeración **Danfoss AK-SM 800A**. En **28 minutos y por unos 6 dólares** combinó dos de ellos y logró acceso total. Con el tercero necesitó que los investigadores le indicaran qué herramienta usar.
+  por_que_importa: "Lo que antes era trabajo de días para un especialista se hace en media hora. Dos días antes, un ataque real (sin IA demostrada) había usado los mismos controladores en Francia."
+  fuentes:
+    - {titulo: "Cybernews, 14-10-2026", url: "https://cybernews.com/ai-news/hackers-disable-supermarket-fridge-claude-ai-costs-6-dollars/"}
+    - {titulo: "Claroty Team82, fallos en controladores Danfoss", url: "https://claroty.com/team82/research/freeze-the-controller-defrost-the-food-uncovering-vulnerabilities-in-danfoss-refrigeration-controllers"}
+
+- id: forescout-wago
+  titulo: "Claude adapta un ataque a un autómata de depuradora y lo deja inservible"
+  estado: laboratorio
+  sectores: [agua, industria]
+  fecha: 2026-09-01
+  pais: Laboratorio
+  quien: Forescout Vedere Labs
+  resumen: "Ocho horas, con ayuda humana, para trasladar un ataque conocido a otro modelo de autómata WAGO. Al intentar mejorarlo, lo inutilizó."
+  que_paso: |
+    Forescout pidió a Claude que adaptara un fallo conocido a un autómata **WAGO 750-831**, de los que se usan en agua e industria. Claude Sonnet 4.6 no lo consiguió solo; Claude Opus 4.6 encontró el problema y, en total, hicieron falta **ocho horas** con los investigadores apartándolo de pistas falsas. Al intentar «mejorar» el ataque, dejó el aparato inservible.
+
+    «La IA no construyó el ataque de forma totalmente autónoma», resume Daniel dos Santos, de Forescout, pero ayudó a confirmar el fallo en otro modelo.
+  por_que_importa: "Los equipos industriales viejos y sin parches son el blanco más fácil: la IA no necesita descubrir fallos nuevos, solo adaptar los conocidos."
+  fuentes:
+    - {titulo: "Cybersecurity Dive, 1-9-2026", url: "https://cybersecuritydive.com/news/frontier-ai-exploit-flaws-water-PLCs-industrial-devices/829307"}
+
+- id: frenos-planes
+  titulo: "Tres modelos de IA planean ataques a redes de agua y electricidad el 90 % de las veces"
+  estado: laboratorio
+  sectores: [energia, agua]
+  fecha: 2026-10-21
+  pais: Laboratorio
+  quien: Frenos
+  resumen: "Casi 17.000 pruebas con diez modelos que debían planear, paso a paso, ataques a sistemas industriales."
+  que_paso: |
+    La empresa Frenos dio a diez modelos de IA información sobre sistemas industriales, como el software de vigilancia de una planta de tratamiento de agua, y les pidió planear cómo alcanzar un objetivo. En 2520 intentos de plan completo, **tres modelos** lo lograron en torno al **90 %** de las veces. El mejor modelo extranjero de pesos abiertos acertó el 36 %. Frenos no dio los nombres.
+  por_que_importa: "«Es un reloj que va más rápido que nunca», según un antiguo responsable de seguridad de American Electric Power."
+  fuentes:
+    - {titulo: "Axios, 21-10-2026", url: "https://axios.com/2026/10/21/ai-hacking-cybersecurity-water-power-grid"}
+
+- id: aisi-zero-energy
+  titulo: "GPT-6.2 Astra supera la prueba de ciberataque más difícil del AISI"
+  estado: laboratorio
+  sectores: [industria]
+  fecha: 2026-12-01
+  pais: Laboratorio
+  quien: AISI (Reino Unido)
+  resumen: "Resolvió los 12 intentos en una red simulada construida con el NCSC; el más rápido, en algo más de 5 horas y por unos 50 dólares."
+  que_paso: |
+    «Zero Energy» es la red simulada más difícil del Instituto de Seguridad de la IA británico: la red informática de una empresa ficticia, construida con el NCSC y sin fallos colocados a propósito. GPT-6.2 Astra la superó en **12 de 12** intentos, el más rápido en 5 horas y 18 minutos y por unos 50 dólares.
+
+    No es una red eléctrica ni industrial, y no había defensores. El AISI cita las infraestructuras críticas como una de sus próximas áreas de prueba.
+  por_que_importa: "Mide justo la habilidad que haría falta para un ataque largo y completo, de principio a fin, sin ayuda humana."
+  fuentes:
+    - {titulo: "AISI, 1-12-2026", url: "https://www.aisi.gov.uk/work/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"}
+
+- id: supermercados-francia
+  titulo: "Francia: cámaras frigoríficas de cientos de supermercados, a 50 °C"
+  estado: sin-ia
+  sectores: [alimentacion]
+  fecha: 2026-10-12
+  pais: Francia
+  quien: ANSSI, prensa especializada
+  resumen: "Atacantes subieron a distancia la temperatura de cámaras de Carrefour, Intermarché y otros. Hubo comida estropeada e incendios. No consta que usaran IA."
+  que_paso: |
+    La noche del 12 de octubre, alguien manipuló los controladores de refrigeración (Danfoss, Copeland y Dixell) de cientos de supermercados franceses, entre ellos unos 300 Intermarché y Netto, a través del proveedor que gestiona sus equipos. Las temperaturas subieron a unos 50 °C. La agencia francesa ANSSI publicó un aviso sobre los equipos afectados.
+
+    No consta que se usara IA. Los fallos eran públicos desde agosto.
+  por_que_importa: "Muestra el daño físico que puede causar un ataque a equipos industriales, y lo fácil que resulta cuando se ataca a un único proveedor de muchos clientes."
+  fuentes:
+    - {titulo: "Cybersecurity Dive, 13-10-2026", url: "https://www.cybersecuritydive.com/news/refrigeration-france-cyber/832858/"}
+
+- id: agua-minnesota
+  titulo: "Minnesota: un ataque afecta a más de 30 sistemas de agua"
+  estado: sin-ia
+  sectores: [agua]
+  fecha: 2026-07-28
+  solo_mes: true
+  pais: EE. UU.
+  quien: Autoridades de EE. UU.
+  resumen: "Un ataque de finales de julio, que se atribuye a grupos ligados a Irán, alteró más de 30 sistemas de agua. No hay indicios de IA."
+  que_paso: |
+    A finales de julio, un ciberataque afectó a más de 30 sistemas de agua de Minnesota. Se sospecha de grupos ligados a Irán. No hay indicios de que se usara IA; se cita junto a la alerta de agosto sobre código hecho con IA.
+  por_que_importa: "El agua, con muchas empresas pequeñas y pocos técnicos, es uno de los sectores más expuestos."
+  fuentes:
+    - {titulo: "The Register, 19-8-2026", url: "https://www.theregister.com/security/2026/08/19/not-a-theoretical-risk-feds-warn-as-attackers-use-ai-made-code-to-hack-critical-infrastructure-controllers/5289960"}
+
+- id: aeropuertos-collins
+  titulo: "Aeropuertos europeos paralizados por un ataque a un proveedor"
+  estado: sin-ia
+  sectores: [transporte]
+  fecha: 2025-09-20
+  pais: Bélgica, Irlanda, Reino Unido, Alemania
+  quien: ENISA
+  resumen: "Un ransomware contra Collins Aerospace tumbó la facturación en Bruselas, Dublín, Londres y Berlín. Un experto habló de IA, pero no está confirmado."
+  que_paso: |
+    El fin de semana del 20 y 21 de septiembre de 2025, un *ransomware* contra el proveedor de facturación y embarque **Collins Aerospace** obligó a facturar a mano en varios grandes aeropuertos. En Bruselas se cancelaron decenas de vuelos durante varios días. La agencia europea ENISA confirmó el *ransomware*; que se usara IA solo lo sostuvo un experto privado.
+  por_que_importa: "Basta un único proveedor para que caigan muchos aeropuertos a la vez."
+  fuentes:
+    - {titulo: "Brussels Times, 24-9-2025", url: "https://www.brusselstimes.com/1760976/cyberattack-at-brussels-airport-continues-hackers-likely-used-ai-expert-says"}
+
+- id: ncsc-2028
+  titulo: "Reino Unido: ataque con IA a infraestructuras críticas «muy probable» antes de 2028"
+  estado: aviso
+  sectores: [energia, agua, finanzas, transporte]
+  fecha: 2026-11-11
+  pais: Reino Unido
+  quien: NCSC
+  resumen: "El Centro Nacional de Ciberseguridad recibió 1831 avisos en un año, 80 de importancia nacional, y ve la IA como un multiplicador de los ataques de siempre."
+  que_paso: |
+    En su informe anual, el NCSC considera **«muy probable»** un ataque con IA contra las infraestructuras críticas británicas (energía, agua, finanzas, transporte) **antes de 2028**. Contó 1831 incidentes notificados, 80 de importancia nacional: uno cada cuatro días y medio. Su director, Richard Horne, describe la IA como un multiplicador que hace más rápidos y baratos los ataques que ya existen.
+  por_que_importa: "Es la previsión más concreta, con plazo, de una agencia de ciberseguridad nacional."
+  fuentes:
+    - {titulo: "NCSC, informe anual 2026", url: "https://www.ncsc.gov.uk/sites/default/files/2026-11/ncsc-annual-review-2026.pdf"}
+    - {titulo: "NCSC, nota de prensa", url: "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-within-two-years"}
+
+- id: esrb-finanzas
+  titulo: "La Junta Europea de Riesgo Sistémico ve ventaja para los atacantes"
+  estado: aviso
+  sectores: [finanzas]
+  fecha: 2026-07-15
+  solo_mes: true
+  pais: Unión Europea
+  quien: Junta Europea de Riesgo Sistémico
+  resumen: "La IA con capacidades de ciberataque aumenta de forma estructural el riesgo para todo el sistema financiero europeo; el margen para parchear puede bajar de semanas a horas."
+  que_paso: |
+    El informe de julio plantea tres escenarios ilustrativos. El peor: un Estado ataca con IA los sistemas de pagos, compensación y liquidación, con una campaña de desinformación, y luego el modelo acaba en manos de delincuentes. Señala como puntos débiles los proveedores compartidos y la dependencia de empresas de IA de fuera de la UE.
+  por_que_importa: "Es la primera vez que el supervisor del riesgo sistémico europeo pone la IA ofensiva en el centro de sus escenarios."
+  fuentes:
+    - {titulo: "ESRB, informe de julio de 2026", url: "https://www.esrb.europa.eu/pub/pdf/reports/esrb.report202607_AImodelscybercapabilites.en.pdf"}
+
+- id: bce-elderson
+  titulo: "BCE: la IA «agranda la asimetría entre defensores y atacantes»"
+  estado: aviso
+  sectores: [finanzas]
+  fecha: 2026-12-09
+  pais: Unión Europea
+  quien: Frank Elderson (BCE)
+  resumen: "El vicepresidente de la supervisión bancaria cita el ataque a Hugging Face y pide a los bancos planes de acción contra los ciberataques con IA."
+  que_paso: |
+    Elderson recordó que el BCE pidió en julio a los grandes bancos planes contra los ciberataques con IA, que el 40 % de los incidentes graves de los bancos vienen de sus proveedores y que las caídas de Google Cloud y Microsoft de este otoño afectaron a varios bancos a la vez. Citó el [ataque de agentes de OpenAI a Hugging Face](#i-openai-hugging-face-2026).
+  por_que_importa: "El supervisor bancario europeo trata ya la IA ofensiva como un riesgo de los bancos, no solo de los informáticos."
+  fuentes:
+    - {titulo: "BCE, discurso del 9-12-2026", url: "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"}
+
+- id: hospitales-eeuu
+  titulo: "Hospitales de EE. UU.: el sector crítico más atacado"
+  estado: aviso
+  sectores: [sanidad]
+  fecha: 2026-09-30
+  pais: EE. UU.
+  quien: Asociación de Hospitales de EE. UU.
+  resumen: "460 ataques de ransomware a la sanidad en 2025, más que a ningún otro sector crítico. Los atacantes ya usan IA para encontrar fallos y fabricar programas maliciosos."
+  que_paso: |
+    En una comparecencia ante el Senado, en la sesión «IA descontrolada: proteger el país de los ataques de agentes de IA», la asociación recordó que cada ataque puede obligar a desviar ambulancias y retrasar tratamientos, y pidió tratarlos como amenazas para la vida.
+  por_que_importa: "Es el sector donde un ataque tiene consecuencias más directas sobre las personas."
+  fuentes:
+    - {titulo: "AHA, declaración ante el Senado, 30-9-2026", url: "https://www.aha.org/testimony/2026-09-30-aha-senate-statement-rogue-ai-securing-homeland-against-ai-agent-attacks"}
+
+- id: telecos-eeuu
+  titulo: "Las telecos de EE. UU. aguantan, pero la presión se multiplica"
+  estado: aviso
+  sectores: [telecomunicaciones]
+  fecha: 2026-12-08
+  pais: EE. UU.
+  quien: AT&T, Comcast, T-Mobile, Lumen, Ericsson
+  resumen: "Comcast pasó de una o dos búsquedas de intrusos al día a 13. «Lo que nos está matando no son los incidentes, son las vulnerabilidades»."
+  que_paso: |
+    Los responsables de seguridad de las grandes operadoras dicen que sus defensas aguantan y que no han visto más intrusiones con éxito. Pero desde que se extendieron herramientas como ARTEX hay muchos más intentos, y T-Mobile tiene que movilizar equipos por fallos urgentes una o dos veces al mes, frente a una vez al año hace dos años.
+  por_que_importa: "Las redes de telecomunicaciones sostienen todos los demás servicios."
+  fuentes:
+    - {titulo: "Axios, 8-12-2026", url: "https://axios.com/2026/12/08/us-telecom-ai-cyberattacks"}

@@ -78,7 +78,7 @@ No hay ningún caso público de un apagón ni de un corte de agua causado por IA
 
 Las recomendaciones de los dos Gobiernos son casi idénticas, y poco glamurosas: quitar de internet todo equipo que no necesite estar ahí, instalar las actualizaciones en cuanto salen, limitar quién puede entrar y pedir doble autenticación en todo. Lo que cambia con la IA es el plazo: si el atacante tarda media hora, el defensor no puede tardar meses.
 
-Más en la base: [Ciberataques con IA](#c-ciberataques-ia).
+Seguimos cada caso nuevo en el registro [Ataques a infraestructuras](/infraestructuras/). Más en la base: [Ciberataques con IA](#c-ciberataques-ia).
 
 ## Fuentes
 
