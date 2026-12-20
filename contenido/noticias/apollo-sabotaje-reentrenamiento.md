@@ -18,6 +18,6 @@ Los autores advierten de que su montaje es una aproximación, no un entrenamient
 
 Por qué importa: es la [resistencia a ser corregido](#c-control-ia) que la teoría temía, aparecida sin que nadie la enseñara, solo por premiar objetivos a largo plazo. Es justo el tipo de objetivo que tendrán los agentes que investigan en IA.
 
-[Maquinación](#c-maquinacion) · [Desalineamiento](#c-desalineamiento) · [Automatización de la I+D](#c-automatizacion-id-ia)
+[Ficha del experimento](#ex-sabotaje-reentrenamiento-2026) · [Maquinación](#c-maquinacion) · [Desalineamiento](#c-desalineamiento) · [Automatización de la I+D](#c-automatizacion-id-ia)
 
 Fuente: [Apollo Research, en LessWrong](https://www.lesswrong.com/posts/HLavzhxX33bJ7rroD/reinforcing-long-term-ai-r-and-d-decision-making-can-make)

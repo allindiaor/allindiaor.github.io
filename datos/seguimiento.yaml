@@ -39,3 +39,5 @@ x-anthropic-aeci-2028:
     escala: lineal
     fecha: "2026-12-10"
     fuente: "https://anthropic.com/research/working-papers/2026-04"
+x-hinton-chernobil-2027:
+  corto: "Un «Chernóbil» de la IA antes de 2028"
