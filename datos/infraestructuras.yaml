@@ -279,3 +279,20 @@
   por_que_importa: "Es un ataque real que paró producción eléctrica en Europa. Los expertos advierten de que el siguiente puede tener consecuencias para la red."
   fuentes:
     - {titulo: "SecurityWeek, 24-8-2026", url: "https://www.securityweek.com/iran-linked-hackers-shut-down-uk-power-plant-for-four-days/"}
+
+- id: banca-eeuu-estados
+  titulo: "La gran banca de EE. UU. atribuye a Estados hostiles su oleada de ataques con IA"
+  estado: aviso
+  sectores: [finanzas]
+  fecha: 2026-12-21
+  pais: EE. UU.
+  quien: Grandes bancos de EE. UU., según el Wall Street Journal
+  resumen: "Evaluaciones internas de varios grandes bancos concluyen «con alta probabilidad» que Estados como China están detrás de buena parte de los ataques con IA que sufren."
+  que_paso: |
+    Según el *Wall Street Journal*, varios de los mayores bancos estadounidenses atribuyen en evaluaciones internas, «con alta probabilidad», una parte importante de la oleada de ataques con IA a actores estatales, entre ellos China. El consejero delegado de PNC se declaró «muerto de miedo»; el supervisor bancario sostiene que la banca es de los sectores mejor protegidos. China lo niega. No se han publicado cifras.
+
+    En el mismo debate, Jamie Dimon (JPMorgan) comparó pagar a los laboratorios por ciberdefensa con «comprar un extintor al pirómano», y Satya Nadella (Microsoft) respondió que los agentes ponen capacidades de ataque «de nivel estatal» al alcance de muchos más. [Noticia](/noticias/banca-ataques-ia/).
+  por_que_importa: "Es la primera vez que la propia banca de EE. UU. señala a Estados detrás de los ataques con IA, el escenario que más temía la Junta Europea de Riesgo Sistémico."
+  fuentes:
+    - {titulo: "American Greatness, sobre el Wall Street Journal, 21-12-2026", url: "https://amgreatness.com/2026/12/21/big-banks-point-to-china-other-hostile-states-in-ai-fueled-cyberattack-surge/"}
+    - {titulo: "Cyber Security News, respuesta de Nadella, 21-12-2026", url: "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/"}
