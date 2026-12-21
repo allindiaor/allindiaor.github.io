@@ -2,6 +2,10 @@
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-20
+  tipo: Sección
+  texto: "Nueva sección: Ataques a infraestructuras, un registro por sectores de lo que se sabe y lo que no"
+  enlace: /infraestructuras/
+- fecha: 2026-12-20
   tipo: Predicción
   texto: "Nueva predicción: Hinton anuncia un «Chernóbil» de la IA antes de que acabe 2027"
   enlace: /predicciones/x-hinton-chernobil-2027/

@@ -249,3 +249,5 @@ section+section{margin-top:28px}
 .reto[hidden],.bloque-infra[hidden]{display:none}
 @media (min-width:761px) and (max-width:1700px){.menu a{padding-left:6px;padding-right:6px;font-size:14.5px}}
 .m-gris{background:color-mix(in srgb,var(--tinta2) 12%,transparent);color:var(--tinta2)}.s-gris{background:color-mix(in srgb,var(--tinta2) 14%,transparent);color:var(--tinta2)}.reto.r-gris{border-left-color:var(--tinta2)}
+/* Caja «Novedades» de la barra lateral */
+.novedades-lateral{border-top:3px solid var(--oro)}.novedades-mini{display:flex;flex-direction:column;gap:12px;margin-bottom:12px}.novedades-mini a{display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.4;padding-left:12px;border-left:2px solid var(--azul)}.novedad-meta{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--azul)}
