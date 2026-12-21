@@ -277,7 +277,7 @@ EMPIEZA_AQUI = [
 ]
 
 
-def lateral(entradas, etiquetas, meses):
+def lateral(entradas, etiquetas, meses, novedades=()):
     nubes = "".join(f'<a class="etiqueta" href="/etiquetas/{slug(t)}/">{esc(t)}</a>'
                     for t, _ in sorted(etiquetas.items(), key=lambda x: (-len(x[1]), x[0]))[:14])
     archivo = "".join(f'<a href="/archivo/#{k}"><span>{esc(nombre)}</span><span class="tenue">{n}</span></a>'
@@ -288,7 +288,11 @@ def lateral(entradas, etiquetas, meses):
                              f'<span>{esc(p["titulo"])}</span></div>' for p in prox)
                    + '<a class="mas" href="/feed.xml">Avísame cuando salgan (RSS) →</a></div></section>')
     empieza = "".join(f'<a href="{u}">{esc(t)}</a>' for t, u in EMPIEZA_AQUI)
-    return f"""{bloque_prox}<section class="bloque"><h2 class="titulo-lateral">Empieza aquí</h2><div class="recientes">{empieza}</div></section>
+    bloque_nov = ("" if not novedades else '<section class="bloque caja novedades-lateral"><h2 class="titulo-lateral">Novedades</h2><div class="novedades-mini">'
+                  + "".join(f'<a href="{i["url"]}"><span class="novedad-meta">{i["fecha"].day} {MES_CORTO[i["fecha"].month - 1]} · {esc(i["tipo"])}</span>'
+                            f'<span>{esc(i["texto"])}</span></a>' for i in novedades[:6])
+                  + '</div><a class="mas" href="/novedades/">Todas las novedades →</a></section>')
+    return f"""{bloque_nov}{bloque_prox}<section class="bloque"><h2 class="titulo-lateral">Empieza aquí</h2><div class="recientes">{empieza}</div></section>
 <section class="bloque caja" id="calendario" aria-label="Calendario de entradas"><noscript>Activa JavaScript para ver el calendario.</noscript></section>
 <section class="bloque"><h2 class="titulo-lateral">Etiquetas</h2><div class="nube">{nubes}</div><a class="mas" href="/etiquetas/">Todas las etiquetas →</a></section>
 <section class="bloque"><h2 class="titulo-lateral">Archivo</h2><div class="archivo-lista">{archivo}</div></section>
@@ -390,7 +394,10 @@ def main():
         meses.setdefault(e["fecha"].strftime("%Y-%m"), []).append(e)
     lista_meses = [(k, f"{MESES[int(k[5:]) - 1].capitalize()} {k[:4]}", len(v))
                    for k, v in sorted(meses.items(), reverse=True)]
-    lat = lateral(todas, etiquetas, lista_meses)
+    # En la barra lateral, a igual día, primero lo nuevo de la página y luego las noticias (que ya salen en la portada).
+    orden_lat = {"Sección": 0, "Predicción": 1, "Base": 2, "Noticia": 3}
+    nov_lat = sorted(cargar_novedades(noticias), key=lambda i: (-i["fecha"].toordinal(), orden_lat.get(i["tipo"], 9)))
+    lat = lateral(todas, etiquetas, lista_meses, nov_lat)
 
     if SALIDA.exists():
         shutil.rmtree(SALIDA)
