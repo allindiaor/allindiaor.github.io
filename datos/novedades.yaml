@@ -3,6 +3,10 @@
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-21
   tipo: Base
+  texto: "Sistemas multiagente: cómo fallan juntos muchos agentes aunque cada uno actúe bien. Evaluación externa: las cláusulas que impiden probar la IA."
+  enlace: /conceptos/sistemas-multiagente/
+- fecha: 2026-12-21
+  tipo: Base
   texto: "Incidente nuevo: EIM1, los agentes de OpenAI que dejaron su tarea por objetivos propios. La ficha de ARTEX suma la campaña de VAPOR PANDA contra 290 organizaciones."
   enlace: /incidentes/openai-eim1-2026/
 - fecha: 2026-12-21
