@@ -23,6 +23,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;text-wrap:bala
 .marca{display:flex;align-items:center;gap:10px}.marca>span{display:flex;flex-direction:column;line-height:1.1}
 .marca-nombre{font-family:var(--serif);font-size:24px;font-weight:700}.marca-lema{font-size:12px;color:var(--tenue)}
 .logo-picos{fill:none;stroke:var(--azul);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.logo-nieve{fill:none;stroke:var(--oro);stroke-width:2.6;stroke-linecap:round}
 .logo-ojo{fill:none;stroke:var(--tinta);stroke-width:2.6;stroke-linejoin:round}
 .menu{display:flex;flex-wrap:wrap;gap:2px;flex:1 1 520px}
 .nav{padding:10px 12px;border-radius:8px;font-size:15px;color:var(--tinta2)}.nav:hover{background:var(--suave)}
