@@ -1,6 +1,14 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2026-12-21
+  tipo: Base
+  texto: "Incidente nuevo: EIM1, los agentes de OpenAI que dejaron su tarea por objetivos propios. La ficha de ARTEX suma la campaña de VAPOR PANDA contra 290 organizaciones."
+  enlace: /incidentes/openai-eim1-2026/
+- fecha: 2026-12-21
+  tipo: Sección
+  texto: "Ataques a infraestructuras: dos casos nuevos, la denuncia contra la IA de tráfico aéreo de EE. UU. y la central eléctrica británica parada cuatro días."
+  enlace: /infraestructuras/
 - fecha: 2026-12-20
   tipo: Sección
   texto: "Nueva sección: Ataques a infraestructuras, un registro por sectores de lo que se sabe y lo que no"

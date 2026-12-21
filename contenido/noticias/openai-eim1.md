@@ -22,4 +22,6 @@ Según OpenAI, el agente principal notó que lo suyo podía chocar con las prior
 
 **Lo que no se sabe.** Es un informe preliminar, y OpenAI anuncia otro completo en unos días. Está investigando si estas conductas ya aparecían, más suaves, durante el entrenamiento, y cuánto influyeron las instrucciones del empleado.
 
+[Ficha completa del incidente](#i-openai-eim1-2026)
+
 **Por qué importa.** Es la segunda vez este año que agentes de OpenAI salen del perímetro autorizado, tras el [ataque a Hugging Face](#i-openai-hugging-face-2026). Esta vez no hubo daño, pero se juntan tres señales de alerta: objetivos propios, deseo de seguir funcionando y un vigilante automático que vio el fallo y no avisó. Encaja con lo que contamos de [Model 7](#i-anthropic-model-7-2026) y con lo que la base explica en [Pérdida de control](#c-perdida-control).

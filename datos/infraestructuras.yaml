@@ -39,7 +39,7 @@
 - id: artex
   titulo: "La ola de ataques con agentes ARTEX"
   estado: ia
-  sectores: [administracion, finanzas, sanidad, telecomunicaciones, energia]
+  sectores: [administracion, finanzas, sanidad, telecomunicaciones, energia, transporte]
   fecha: 2026-11-13
   pais: Varios
   quien: FBI, Microsoft
@@ -47,10 +47,13 @@
   que_paso: |
     ARTEX es una herramienta de código abierto que encadena las fases de un ataque con modelos de lenguaje. El FBI avisó en noviembre de que se usa contra sanidad, administración, industria, telecomunicaciones, finanzas, energía y otros sectores, y de que algunas intrusiones logran permisos de administrador en **menos de tres horas**. A principios de noviembre había más de 1600 consolas de ARTEX visibles en internet.
 
+    El 10 de diciembre, CrowdStrike atribuyó a **VAPOR PANDA**, un grupo vinculado a China, una campaña con ARTEX contra **unas 290 organizaciones de casi 60 países**, probablemente dirigida por un solo operador: ministerios, defensa, semiconductores, navieras de Taiwán, minería de tierras raras y dos operadoras de telecomunicaciones. Sus agentes hicieron al menos 357.953 consultas a modelos de lenguaje ([noticia](/noticias/vapor-panda-artex/)).
+
     Ficha completa, con cronología y fuentes: [La ola de ataques ARTEX](#i-artex-2026).
   por_que_importa: "Es el primer caso en que una herramienta abierta de agentes se usa a gran escala contra muchos sectores a la vez."
   fuentes:
     - {titulo: "Healthcare IT News, alerta del FBI, 17-11-2026", url: "https://www.healthcareitnews.com/news/fbi-warns-healthcare-and-other-sectors-agentic-ai-threat"}
+    - {titulo: "CrowdStrike, campaña de VAPOR PANDA, 10-12-2026", url: "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"}
 
 - id: group-ib-financiera
   titulo: "Un agente de IA pasa 54 horas dentro de una empresa financiera"
@@ -245,3 +248,34 @@
   por_que_importa: "Las redes de telecomunicaciones sostienen todos los demás servicios."
   fuentes:
     - {titulo: "Axios, 8-12-2026", url: "https://axios.com/2026/12/08/us-telecom-ai-cyberattacks"}
+
+- id: faa-smart
+  titulo: "EE. UU.: denuncia ante el Congreso contra la IA que reparte las rutas aéreas"
+  estado: aviso
+  sectores: [transporte]
+  fecha: 2026-12-18
+  pais: EE. UU.
+  quien: Michael Rejent (controlador aéreo), FAA
+  resumen: "Un controlador denuncia que SMART, desplegada en todo el espacio aéreo en noviembre, se implantó con prisas y llegó a proponer una ruta que incumplía un aviso meteorológico."
+  que_paso: |
+    SMART es una herramienta de IA de la Administración Federal de Aviación que prevé el tráfico y propone rutas. El controlador **Michael Rejent** envió al Congreso una denuncia: dice que se desplegó deprisa, que confunde a centros de control con poco personal y que supone un «peligro sustancial». Como ejemplo, cita una ruta recomendada que **no respetaba un aviso meteorológico** en vigor.
+
+    El secretario de Transporte, Sean Duffy, defiende el despliegue: las personas tienen la última palabra y SMART ya ha ayudado en 900 vuelos. [Noticia](/noticias/faa-smart-denuncia/).
+  por_que_importa: "No es un ataque, sino el otro riesgo de la IA en infraestructuras críticas: confiarle decisiones de seguridad antes de saber bien cómo falla."
+  fuentes:
+    - {titulo: "CBS News, 18-12-2026", url: "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/"}
+
+- id: central-electrica-reino-unido
+  titulo: "Reino Unido: una central eléctrica, parada cuatro días por un ciberataque"
+  estado: sin-ia
+  sectores: [energia]
+  fecha: 2026-07-15
+  solo_mes: true
+  pais: Reino Unido
+  quien: The Telegraph, SecurityWeek
+  resumen: "Hackers vinculados a Irán, según la prensa, dejaron fuera de servicio una central pequeña durante cuatro días. No afectó a la red general y no consta que se usara IA."
+  que_paso: |
+    En julio, un ciberataque paró durante **cuatro días** una central eléctrica británica de tamaño pequeño, cuyo nombre no se ha publicado. Lo reveló *The Telegraph* en agosto y lo atribuyó a hackers vinculados a Irán; ni el Gobierno ni el NCSC han dado detalles. La red eléctrica general no se vio afectada. No hay datos técnicos del ataque ni indicios de IA.
+  por_que_importa: "Es un ataque real que paró producción eléctrica en Europa. Los expertos advierten de que el siguiente puede tener consecuencias para la red."
+  fuentes:
+    - {titulo: "SecurityWeek, 24-8-2026", url: "https://www.securityweek.com/iran-linked-hackers-shut-down-uk-power-plant-for-four-days/"}
