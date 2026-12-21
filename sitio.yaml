@@ -7,6 +7,8 @@ descripcion: "Divulgación rigurosa sobre el desarrollo y los riesgos de la inte
 url: "https://allindiaor.es"
 autor: "L'Allindiaor"
 licencia: "CC BY 4.0"
+# Horas de la revisión diaria de noticias (hora de Madrid); la barra lateral muestra la cuenta atrás.
+revisiones: ["07:00", "19:00"]
 menu:
   - {nombre: Inicio, url: /}
   - {nombre: Artículos, url: /articulos/}
