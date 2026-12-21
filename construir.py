@@ -194,7 +194,7 @@ VERIFICACION = "".join(f'\n<meta name="{n}" content="{esc(CFG[k])}">' for k, n i
 
 
 def pagina(titulo, cuerpo, activa="/", descripcion=None, con_lateral=True, lateral=""):
-    titulo_doc = CFG["titulo"] if titulo is None else f"{titulo} · {CFG['titulo']}"
+    titulo_doc = CFG.get("titulo_portada", CFG["titulo"]) if titulo is None else f"{titulo} · {CFG['titulo']}"
     menu = "".join(
         f'<a class="nav{" activa" if m["url"] == activa else ""}" href="{m["url"]}"'
         f'{" aria-current=\"page\"" if m["url"] == activa else ""}>{esc(m["nombre"])}</a>'
