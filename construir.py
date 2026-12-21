@@ -178,7 +178,8 @@ def cargar_datos(nombre):
 CFG = yaml.safe_load((RAIZ / "sitio.yaml").read_text(encoding="utf-8"))
 
 LOGO = ('<svg class="logo" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'
-        '<path class="logo-picos" d="M4 20 L13 9 L19 15 L26 5 L34 15 L38 12 L44 20"/>'
+        '<path class="logo-picos" d="M10.5 6 L10.5 20 M17 20 L26 5 L33 16 L37.5 11.5 L44 20"/>'
+        '<path class="logo-nieve" d="M24.4 14.6 L27.6 14.6"/>'
         '<path class="logo-ojo" d="M6 32 C 14 22, 34 22, 42 32 C 34 42, 14 42, 6 32 Z"/>'
         '<circle cx="24" cy="32" r="6" fill="#f6c400"/><circle cx="24" cy="32" r="2.4" fill="#17191e"/></svg>')
 
