@@ -394,9 +394,10 @@ def main():
         meses.setdefault(e["fecha"].strftime("%Y-%m"), []).append(e)
     lista_meses = [(k, f"{MESES[int(k[5:]) - 1].capitalize()} {k[:4]}", len(v))
                    for k, v in sorted(meses.items(), reverse=True)]
-    # En la barra lateral, a igual día, primero lo nuevo de la página y luego las noticias (que ya salen en la portada).
-    orden_lat = {"Sección": 0, "Predicción": 1, "Base": 2, "Noticia": 3}
-    nov_lat = sorted(cargar_novedades(noticias), key=lambda i: (-i["fecha"].toordinal(), orden_lat.get(i["tipo"], 9)))
+    # En la barra lateral, solo lo nuevo de la página: las noticias ya tienen su sección (Jose, 21-12).
+    orden_lat = {"Sección": 0, "Predicción": 1, "Base": 2}
+    nov_lat = sorted((i for i in cargar_novedades([]) if i["tipo"] != "Noticia"),
+                     key=lambda i: (-i["fecha"].toordinal(), orden_lat.get(i["tipo"], 9)))
     lat = lateral(todas, etiquetas, lista_meses, nov_lat)
 
     if SALIDA.exists():
