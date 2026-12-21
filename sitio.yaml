@@ -1,5 +1,7 @@
 # Configuración general de L'Allindiaor
 titulo: "L'Allindiaor"
+# Título de la pestaña y de Google para la portada (con las palabras que la gente busca).
+titulo_portada: "L'Allindiaor · Riesgos y seguridad de la inteligencia artificial"
 lema: "Allindiando la intelixencia artificial"
 descripcion: "Divulgación rigurosa sobre el desarrollo y los riesgos de la inteligencia artificial."
 url: "https://allindiaor.es"
