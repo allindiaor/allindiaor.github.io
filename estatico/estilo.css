@@ -253,8 +253,3 @@ section+section{margin-top:28px}
 /* Caja «Novedades» de la barra lateral */
 .novedades-lateral{border-top:3px solid var(--oro)}.novedades-mini{display:flex;flex-direction:column;gap:12px;margin-bottom:12px}.novedades-mini a{display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.4;padding-left:12px;border-left:2px solid var(--azul)}.novedad-meta{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--azul)}
 
-/* Cuenta atrás a la próxima revisión de noticias (barra lateral) */
-.cuenta-atras{border-top:3px solid var(--azul)}.cuenta-atras .titulo-lateral{margin-bottom:6px}
-.cuenta-atras .reloj{margin:0;font-family:var(--sans);font-size:34px;font-weight:700;letter-spacing:.02em;color:var(--azul);font-variant-numeric:tabular-nums;line-height:1.2}
-.cuenta-atras .reloj small{font-size:13px;font-weight:600;color:var(--tenue);margin:0 6px 0 2px;letter-spacing:0}
-.cuenta-nota{margin:6px 0 0;font-size:13px;color:var(--tinta2)}

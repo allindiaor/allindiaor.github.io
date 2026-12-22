@@ -293,12 +293,7 @@ def lateral(entradas, etiquetas, meses, novedades=()):
                   + "".join(f'<a href="{i["url"]}"><span class="novedad-meta">{i["fecha"].day} {MES_CORTO[i["fecha"].month - 1]} · {esc(i["tipo"])}</span>'
                             f'<span>{esc(i["texto"])}</span></a>' for i in novedades[:6])
                   + '</div><a class="mas" href="/novedades/">Todas las novedades →</a></section>')
-    horas = CFG.get("revisiones") or []
-    bloque_rev = ("" if not horas else '<section class="bloque caja cuenta-atras" id="cuenta-atras" data-horas="'
-                  + esc(" ".join(horas)) + '"><h2 class="titulo-lateral">Próxima revisión de noticias</h2>'
-                  '<p class="reloj" aria-live="off" hidden></p><p class="cuenta-nota">Revisamos las fuentes cada día a las '
-                  + esc(" y ".join(h.lstrip("0") if h[:2] != "00" else h for h in horas)) + ' (hora de Madrid).</p></section>')
-    return f"""{bloque_rev}{bloque_nov}{bloque_prox}<section class="bloque"><h2 class="titulo-lateral">Empieza aquí</h2><div class="recientes">{empieza}</div></section>
+    return f"""{bloque_nov}{bloque_prox}<section class="bloque"><h2 class="titulo-lateral">Empieza aquí</h2><div class="recientes">{empieza}</div></section>
 <section class="bloque caja" id="calendario" aria-label="Calendario de entradas"><noscript>Activa JavaScript para ver el calendario.</noscript></section>
 <section class="bloque"><h2 class="titulo-lateral">Etiquetas</h2><div class="nube">{nubes}</div><a class="mas" href="/etiquetas/">Todas las etiquetas →</a></section>
 <section class="bloque"><h2 class="titulo-lateral">Archivo</h2><div class="archivo-lista">{archivo}</div></section>
