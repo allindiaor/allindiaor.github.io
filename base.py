@@ -331,7 +331,7 @@ class Base:
         escribir("predicciones/index.html", pagina("Predicciones", cabecera_seccion("Predicciones", nivel="h1")
                  + '<p class="intro">Qué se ha predicho sobre la IA, quién y para cuándo. Seguimos cada una con datos y las revisamos cuando vence el plazo.</p>'
                  + panel_predicciones(self, pre)
-                 + '<div class="predicciones">' + "".join(tarjeta_pred(self, x) for x in pre) + "</div>", "/predicciones/", lateral=lat))
+                 + secciones_pred(self, pre), "/predicciones/", lateral=lat))
 
         nor = sorted(self.tipos("norma"), key=lambda e: str(e.get("fecha", "")), reverse=True)
         for x in nor:
@@ -499,6 +499,24 @@ def tarjeta_pred(base, x, hoy=None):
 <div class="prediccion-pie"><span>{esc(x.get('quien', ''))}</span>{f'<strong>{cuenta}</strong>' if cuenta else ''}</div></a>"""
 
 
+# Cajas del marcador y secciones de /predicciones/: clase, ancla, título y texto si está vacía.
+GRUPOS_PRED = (("ok", "cumplidas", "Cumplidas", "Todavía no se ha cumplido ninguna predicción."),
+               ("pend", "en-curso", "En curso", "Ahora mismo no hay ninguna predicción en curso."),
+               ("duda", "en-duda", "En duda", "Ahora mismo no hay ninguna predicción en duda."),
+               ("ko", "fallidas", "Fallidas", "Por ahora no ha fallado ninguna predicción."))
+
+
+def secciones_pred(base, preds):
+    """Las tarjetas agrupadas por estado, una sección por cada caja del marcador (también las vacías, para que el enlace lleve a algún sitio)."""
+    partes = []
+    for c, ancla, titulo, vacia in GRUPOS_PRED:
+        grupo = [x for x in preds if ESTADOS.get(str(x.get("situacion", "pendiente")), ("", "pend"))[1] == c]
+        cuerpo = ('<div class="predicciones">' + "".join(tarjeta_pred(base, x) for x in grupo) + "</div>" if grupo
+                  else f'<p class="tenue">{vacia}</p>')
+        partes.append(f'<section id="{ancla}" class="bloque-retos"><h2 class="titulo-seccion">{titulo}</h2>{cuerpo}</section>')
+    return "".join(partes)
+
+
 def panel_predicciones(base, preds, hoy=None, completo=True, sin_cumplidas=False):
     """Marcador y línea de tiempo de las predicciones. sin_cumplidas: la línea de tiempo omite las cumplidas (el marcador las sigue contando)."""
     hoy = hoy or _dt.date.today()
@@ -515,8 +533,8 @@ def panel_predicciones(base, preds, hoy=None, completo=True, sin_cumplidas=False
     for x in preds:
         c = ESTADOS.get(str(x.get("situacion", "pendiente")), ("", "pend"))[1]
         cuenta[c] = cuenta.get(c, 0) + 1
-    marcador = "".join(f'<div class="marca-pred m-{c}"><strong>{cuenta.get(c, 0)}</strong><span>{t}</span></div>'
-                       for c, t in (("ok", "cumplidas"), ("pend", "en curso"), ("duda", "en duda"), ("ko", "fallidas")))
+    marcador = "".join(f'<a class="marca-pred m-{c}" href="/predicciones/#{ancla}"><strong>{cuenta.get(c, 0)}</strong><span>{t.lower()}</span></a>'
+                       for c, ancla, t, _ in GRUPOS_PRED)
     a0 = min(i for _, i, _ in filas).year
     a1 = max(f for _, _, f in filas).year + 1
     t0, t1 = _dt.date(a0, 1, 1), _dt.date(a1, 1, 1)
