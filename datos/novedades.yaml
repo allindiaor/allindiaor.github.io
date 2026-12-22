@@ -1,6 +1,10 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2026-12-22
+  tipo: Base
+  texto: "Automatización de la I+D: la mitad de la investigación de Anthropic ya la dirigen agentes. También al día IA constitucional, La IA y el cifrado, Brecha de evaluación y Ciberataques con IA."
+  enlace: /conceptos/automatizacion-id-ia/
 - fecha: 2026-12-21
   tipo: Base
   texto: "Sistemas multiagente: cómo fallan juntos muchos agentes aunque cada uno actúe bien. Evaluación externa: las cláusulas que impiden probar la IA."
