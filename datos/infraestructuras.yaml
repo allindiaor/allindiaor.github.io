@@ -296,3 +296,19 @@
   fuentes:
     - {titulo: "American Greatness, sobre el Wall Street Journal, 21-12-2026", url: "https://amgreatness.com/2026/12/21/big-banks-point-to-china-other-hostile-states-in-ai-fueled-cyberattack-surge/"}
     - {titulo: "Cyber Security News, respuesta de Nadella, 21-12-2026", url: "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/"}
+
+- id: isp-cyberstrikeai
+  titulo: "Un proveedor de internet atacado con infraestructura de una herramienta de IA: datos de abonados en siete minutos"
+  estado: ia
+  sectores: [telecomunicaciones]
+  fecha: 2026-12-21
+  pais: Sin precisar
+  quien: Microsoft
+  resumen: "Microsoft vincula la intrusión a una consola de CyberStrikeAI controlada por el atacante, luego sustituida por una versión renombrada de ARTEX. Atribución prudente: no confirma que la IA ejecutara cada paso."
+  que_paso: |
+    Según Microsoft, el atacante entró por una aplicación web pública de un proveedor de internet y, a los **siete minutos**, ya había sacado credenciales y consultado **registros de abonados**; a los 13 minutos tenía puertas traseras en otros tres servidores. Los equipos atacados se comunicaban con una consola de **CyberStrikeAI**, una plataforma que conecta agentes de IA con herramientas de ataque, que después se cambió por **Hounded**, versión renombrada de ARTEX.
+
+    Microsoft es prudente: habla de actividad «asociada a esa infraestructura» y no de ejecución confirmada por la herramienta, y cree que la IA pudo acelerar partes del ataque sin que eso pruebe que fuera autónomo. [Noticia](/noticias/microsoft-isp-cyberstrikeai/).
+  por_que_importa: "Es un ataque real a una operadora de telecomunicaciones con la velocidad típica de los agentes: minutos desde la entrada hasta los datos."
+  fuentes:
+    - {titulo: "GBHackers, sobre el blog de Microsoft, 22-12-2026", url: "https://gbhackers.com/cyberstrikeai-powered-attack/"}
