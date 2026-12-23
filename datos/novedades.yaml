@@ -3,6 +3,10 @@
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-23
   tipo: Base
+  texto: "Carrera de la IA: las notas del índice de seguridad de invierno del FLI (nadie pasa de D- en riesgo existencial)."
+  enlace: /conceptos/carrera-ia/
+- fecha: 2026-12-23
+  tipo: Base
   texto: "Control de la IA: el vigilante de agentes de Google DeepMind. Inyección de instrucciones: 9100 habilidades falsas para agentes de programación."
   enlace: /conceptos/control-ia/
 - fecha: 2026-12-22
