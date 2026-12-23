@@ -312,6 +312,10 @@ PAGINAS = {}  # ruta del sitemap -> fecha de última modificación (o None)
 NO_INDEXAR = {"404.html", "buscar/index.html"}
 
 
+_tb = RAIZ / "datos" / "titulos-buscadores.yaml"
+TITULOS_BUSCADORES = (yaml.safe_load(_tb.read_text(encoding="utf-8")) or {}) if _tb.exists() else {}
+
+
 def seo(ruta_rel, contenido):
     """Añade URL canónica, etiquetas para compartir (Open Graph y Twitter) y registra la página para el sitemap."""
     base = CFG["url"].rstrip("/")
@@ -320,6 +324,9 @@ def seo(ruta_rel, contenido):
     t = re.search(r"<title>(.*?)</title>", contenido, re.S)
     d = re.search(r'<meta name="description" content="(.*?)">', contenido, re.S)
     titulo, desc = (t.group(1) if t else CFG["titulo"]), (d.group(1) if d else "")
+    if t and ruta in TITULOS_BUSCADORES:  # título pensado para buscadores (datos/titulos-buscadores.yaml)
+        titulo = f"{esc(TITULOS_BUSCADORES[ruta])} · {esc(CFG['titulo'])}"
+        contenido = contenido.replace(t.group(0), f"<title>{titulo}</title>", 1)
     if d and ruta != "/" and html.unescape(desc) == CFG["descripcion"]:
         # Sin descripción propia: se toma el primer párrafo con texto de la página.
         m = re.search(r'<main[^>]*>(.*?)</main>', contenido, re.S)
