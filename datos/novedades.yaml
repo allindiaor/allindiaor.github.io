@@ -1,6 +1,10 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2026-12-24
+  tipo: Base
+  texto: "Evaluación externa, Control de la IA, Vigilancia del razonamiento y el incidente Model 7: lo que vio METR dentro de Anthropic. Ciberataques con IA: el escáner de código abierto de Claude."
+  enlace: /conceptos/evaluacion-externa/
 - fecha: 2026-12-23
   tipo: Base
   texto: "Carrera de la IA: las notas del índice de seguridad de invierno del FLI (nadie pasa de D- en riesgo existencial)."
