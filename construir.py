@@ -314,6 +314,11 @@ NO_INDEXAR = {"404.html", "buscar/index.html"}
 
 _tb = RAIZ / "datos" / "titulos-buscadores.yaml"
 TITULOS_BUSCADORES = (yaml.safe_load(_tb.read_text(encoding="utf-8")) or {}) if _tb.exists() else {}
+# Fichas con título corto (Bing lo marca como error): se completa según la sección.
+PATRON_TITULO = {"autores": "{} y sus ideas sobre la IA", "organizaciones": "{} y la inteligencia artificial",
+                 "argumentos": "«{}»: un argumento sobre los riesgos de la IA",
+                 "normas": "{}: en qué consiste", "retos": "{} y la IA: estado del reto",
+                 "etiquetas": "{}: artículos y noticias sobre IA"}
 
 
 def seo(ruta_rel, contenido):
@@ -324,8 +329,14 @@ def seo(ruta_rel, contenido):
     t = re.search(r"<title>(.*?)</title>", contenido, re.S)
     d = re.search(r'<meta name="description" content="(.*?)">', contenido, re.S)
     titulo, desc = (t.group(1) if t else CFG["titulo"]), (d.group(1) if d else "")
-    if t and ruta in TITULOS_BUSCADORES:  # título pensado para buscadores (datos/titulos-buscadores.yaml)
-        titulo = f"{esc(TITULOS_BUSCADORES[ruta])} · {esc(CFG['titulo'])}"
+    nuevo = TITULOS_BUSCADORES.get(ruta)  # título pensado para buscadores (datos/titulos-buscadores.yaml)
+    seccion = ruta.strip("/").split("/")
+    if t and not nuevo and len(seccion) == 2 and seccion[0] in PATRON_TITULO:
+        nombre = html.unescape(titulo).split(" · ")[0].removeprefix("Etiqueta: ")
+        if len(nombre) < 30:
+            nuevo = PATRON_TITULO[seccion[0]].format(nombre[0].upper() + nombre[1:])
+    if t and nuevo:
+        titulo = f"{esc(nuevo)} · {esc(CFG['titulo'])}"
         contenido = contenido.replace(t.group(0), f"<title>{titulo}</title>", 1)
     if d and ruta != "/" and html.unescape(desc) == CFG["descripcion"]:
         # Sin descripción propia: se toma el primer párrafo con texto de la página.
