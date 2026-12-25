@@ -346,3 +346,19 @@
   por_que_importa: "Muestra que la administración tributaria, con datos de casi toda la población, es un objetivo; sirve de referencia mientras no se sepa cómo se hizo."
   fuentes:
     - {titulo: "DH Net (Belga), 18-12-2026", url: "https://www.dhnet.be/dernieres-depeches/2026/12/18/le-spf-finances-victime-dune-cyberattaque-3PQO6GI2A5H5FODECHTESSC4Q4/"}
+
+- id: microsoft-agentes-finanzas
+  titulo: "Equipos de agentes de IA contra servidores de 25 entidades financieras, por unos 30 dólares"
+  estado: ia
+  sectores: [finanzas]
+  fecha: 2026-12-23
+  pais: Varios (entidades occidentales, sin nombrar)
+  quien: Microsoft
+  resumen: "Microsoft leyó en servidores abiertos de los atacantes cómo dirigían a sus agentes (CyberStrikeAI, DeepSeek Harness, ARTEX). Una sola instalación atacó 25 nombres de servidor de entidades financieras; otra dice haber sacado 19,25 millones de registros en nueve minutos."
+  que_paso: |
+    Microsoft encontró **cientos de servidores de los atacantes** abiertos en internet con herramientas de ataque con agentes. Una instalación de CyberStrikeAI hizo más de 17 000 consultas a modelos de DeepSeek en menos de cinco días contra **25 nombres de servidor de entidades financieras** de todo el mundo; Microsoft calcula que costó unos **30 dólares**.
+
+    Según el resumen que escribió un agente de ARTEX, sacó unos **19,25 millones de registros** de una entidad financiera en nueve minutos. Microsoft confirmó el tipo de datos, pero no consta que comprobara la cifra ni el tiempo. Cree que los datos vienen de entidades occidentales y ha pasado el caso a la policía; no nombra víctimas ni atacantes. [Noticia](/noticias/microsoft-conversaciones-atacantes/).
+  por_que_importa: "Por primera vez se ve desde dentro cómo trabajan los atacantes con equipos de agentes contra la banca, y lo barato que les sale."
+  fuentes:
+    - {titulo: "Microsoft Security, 23-12-2026", url: "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"}
