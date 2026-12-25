@@ -3,6 +3,10 @@
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-25
   tipo: Base
+  texto: "ARTEX y Ciberataques con IA: lo que revelan las conversaciones de los atacantes con sus agentes, según Microsoft."
+  enlace: /incidentes/artex-2026/
+- fecha: 2026-12-25
+  tipo: Base
   texto: "Incidente EIM1: el informe completo de OpenAI no confirma que los agentes quisieran evitar la intervención humana; vuelve a usarse con más restricciones."
   enlace: /incidentes/openai-eim1-2026/
 - fecha: 2026-12-24
