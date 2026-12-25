@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="t d" font-family="system-ui,Segoe UI,sans-serif" fill="currentColor" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">2026: lo que hicieron los agentes y cómo se respondió</title>
+<desc id="d">Línea de tiempo de 2026. Arriba, incidentes: 2 feb, Moltbook expone 1,5 M de claves; 18 jun, Un agente entra en Medicare (Australia); 21 jul, OpenAI reconoce el ataque a Hugging Face; octubre, Empieza la ola de ataques ARTEX; 10 dic, Anthropic cuenta lo que ocultaba Model 7. Abajo, frenos y respuestas: 7 abr, Anthropic no publica Mythos Preview; 18 ago, OpenAI: dos semanas sin entrenar; 12 sep, Amodei pide frenar; Altman lo apoya; 16 dic, Cuatro estados demandan a 9 empresas; 22 dic, METR publica su examen dentro de Anthropic.</desc>
+<text x="40" y="24" font-size="16" font-weight="bold">Lo que pasó</text>
+<text x="40" y="412" font-size="16" font-weight="bold">Cómo se respondió</text>
+<line x1="40" x2="730" y1="220" y2="220" stroke-width="2" style="stroke:var(--mute,#6b7080)"/>
+<line x1="40.0" x2="40.0" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="68.8" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">ene</text>
+<line x1="97.5" x2="97.5" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="126.2" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">feb</text>
+<line x1="155.0" x2="155.0" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="183.8" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">mar</text>
+<line x1="212.5" x2="212.5" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="241.2" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">abr</text>
+<line x1="270.0" x2="270.0" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="298.8" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">may</text>
+<line x1="327.5" x2="327.5" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="356.2" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">jun</text>
+<line x1="385.0" x2="385.0" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="413.8" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">jul</text>
+<line x1="442.5" x2="442.5" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="471.2" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">ago</text>
+<line x1="500.0" x2="500.0" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="528.8" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">sep</text>
+<line x1="557.5" x2="557.5" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="586.2" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">oct</text>
+<line x1="615.0" x2="615.0" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="643.8" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">nov</text>
+<line x1="672.5" x2="672.5" y1="216" y2="224" style="stroke:var(--mute,#6b7080)"/>
+<text x="701.2" y="237" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">dic</text>
+<line x1="94.6" x2="94.6" y1="220" y2="192" style="stroke:#c99a00" stroke-width="1.5"/>
+<circle cx="94.6" cy="220" r="5.5" fill="#c99a00"/>
+<text x="94.6" y="150" text-anchor="middle" font-size="12" style="fill:var(--mute,#6b7080)">2 feb</text>
+<text x="94.6" y="166" text-anchor="middle" font-size="13" font-weight="600">Moltbook expone</text>
+<text x="94.6" y="182" text-anchor="middle" font-size="13" font-weight="600">1,5 M de claves</text>
+<line x1="225.7" x2="225.7" y1="244" y2="258" style="stroke:#0050a8" stroke-width="1.5"/>
+<circle cx="225.7" cy="220" r="5.5" fill="#0050a8"/>
+<text x="225.7" y="272" text-anchor="middle" font-size="12" style="fill:var(--mute,#6b7080)">7 abr</text>
+<text x="225.7" y="288" text-anchor="middle" font-size="13" font-weight="600">Anthropic no publica</text>
+<text x="225.7" y="304" text-anchor="middle" font-size="13" font-weight="600">Mythos Preview</text>
+<line x1="362.0" x2="362.0" y1="220" y2="192" style="stroke:#c99a00" stroke-width="1.5"/>
+<circle cx="362.0" cy="220" r="5.5" fill="#c99a00"/>
+<text x="370" y="150" text-anchor="end" font-size="12" style="fill:var(--mute,#6b7080)">18 jun</text>
+<text x="370" y="166" text-anchor="end" font-size="13" font-weight="600">Un agente entra en</text>
+<text x="370" y="182" text-anchor="end" font-size="13" font-weight="600">Medicare (Australia)</text>
+<line x1="425.2" x2="425.2" y1="220" y2="112" style="stroke:#c99a00" stroke-width="1.5"/>
+<circle cx="425.2" cy="220" r="5.5" fill="#c99a00"/>
+<text x="425.2" y="70" text-anchor="middle" font-size="12" style="fill:var(--mute,#6b7080)">21 jul</text>
+<text x="425.2" y="86" text-anchor="middle" font-size="13" font-weight="600">OpenAI reconoce el</text>
+<text x="425.2" y="102" text-anchor="middle" font-size="13" font-weight="600">ataque a Hugging Face</text>
+<line x1="477.0" x2="477.0" y1="244" y2="258" style="stroke:#0050a8" stroke-width="1.5"/>
+<circle cx="477.0" cy="220" r="5.5" fill="#0050a8"/>
+<text x="485" y="272" text-anchor="end" font-size="12" style="fill:var(--mute,#6b7080)">18 ago</text>
+<text x="485" y="288" text-anchor="end" font-size="13" font-weight="600">OpenAI: dos semanas</text>
+<text x="485" y="304" text-anchor="end" font-size="13" font-weight="600">sin entrenar</text>
+<line x1="523.0" x2="523.0" y1="244" y2="330" style="stroke:#0050a8" stroke-width="1.5"/>
+<circle cx="523.0" cy="220" r="5.5" fill="#0050a8"/>
+<text x="531" y="344" text-anchor="end" font-size="12" style="fill:var(--mute,#6b7080)">12 sep</text>
+<text x="531" y="360" text-anchor="end" font-size="13" font-weight="600">Amodei pide frenar;</text>
+<text x="531" y="376" text-anchor="end" font-size="13" font-weight="600">Altman lo apoya</text>
+<line x1="574.8" x2="574.8" y1="220" y2="192" style="stroke:#c99a00" stroke-width="1.5"/>
+<circle cx="574.8" cy="220" r="5.5" fill="#c99a00"/>
+<text x="582.8" y="150" text-anchor="end" font-size="12" style="fill:var(--mute,#6b7080)">octubre</text>
+<text x="582.8" y="166" text-anchor="end" font-size="13" font-weight="600">Empieza la ola</text>
+<text x="582.8" y="182" text-anchor="end" font-size="13" font-weight="600">de ataques ARTEX</text>
+<line x1="689.8" x2="689.8" y1="220" y2="112" style="stroke:#c99a00" stroke-width="1.5"/>
+<circle cx="689.8" cy="220" r="5.5" fill="#c99a00"/>
+<text x="697.8" y="70" text-anchor="end" font-size="12" style="fill:var(--mute,#6b7080)">10 dic</text>
+<text x="697.8" y="86" text-anchor="end" font-size="13" font-weight="600">Anthropic cuenta lo</text>
+<text x="697.8" y="102" text-anchor="end" font-size="13" font-weight="600">que ocultaba Model 7</text>
+<line x1="702.4" x2="702.4" y1="244" y2="258" style="stroke:#0050a8" stroke-width="1.5"/>
+<circle cx="702.4" cy="220" r="5.5" fill="#0050a8"/>
+<text x="710.4" y="272" text-anchor="end" font-size="12" style="fill:var(--mute,#6b7080)">16 dic</text>
+<text x="710.4" y="288" text-anchor="end" font-size="13" font-weight="600">Cuatro estados</text>
+<text x="710.4" y="304" text-anchor="end" font-size="13" font-weight="600">demandan a 9 empresas</text>
+<line x1="712.8" x2="712.8" y1="244" y2="330" style="stroke:#0050a8" stroke-width="1.5"/>
+<circle cx="712.8" cy="220" r="5.5" fill="#0050a8"/>
+<text x="720.8" y="344" text-anchor="end" font-size="12" style="fill:var(--mute,#6b7080)">22 dic</text>
+<text x="720.8" y="360" text-anchor="end" font-size="13" font-weight="600">METR publica su examen</text>
+<text x="720.8" y="376" text-anchor="end" font-size="13" font-weight="600">dentro de Anthropic</text>
+<text x="380.0" y="434" font-size="12" text-anchor="middle" style="fill:var(--mute,#6b7080)">Selección de L'Allindiaor. Fechas en que se produjo o se hizo público cada hecho.</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNTFmNzViZS05NjY2LTQ5YTQtYWFkZi1lNGJjZjA2MjNiMDIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIAFaHuMwfe+rWCW/ms3OMoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNzI2MzlhYi02YmNjLTQ3OTctODlhYy0yN2NiZmM1NWI2NTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo1ZgXZkHBFLmiidh1MPj7mAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg7rhs9cHLC/q0TGB23PFmJIwZ9OwTK1fAGcOcy2aZixukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKrBJeS3elPifDZsKcYolbAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIO6zN060ddWclXS0ohriEODa/fyE+LpsBzmwHN8mH1IsZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR9HZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE1MWY3NWJlLTk2NjYtNDlhNC1hYWRmLWU0YmNmMDYyM2IwMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFkNTA2YjBhLTBhMzEtNGIzOC04MTMyLWU3OWQ2MDI5ZmRjNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDuuGz1wcsL+rRMYHbc8WYkjBn07BMrV8AZw5zLZpmLG6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg2SXF3pTG64Qhz4EuC+IYD+NEQce+rWA+L+uGFLU//gaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggJxLfAnVhbTRGzVY4hjlZXCOdxdrYiTgQxloQSpX+TkF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKwOlZeQ1H5qGddDGnaSF75ajkNMB9zTnM6pADyspGPAZlxH0g3zE7F2jzkKS2fq3pNeDKgLTtxkTFY5805i6Uo=</c2pa:manifest></metadata></svg>
