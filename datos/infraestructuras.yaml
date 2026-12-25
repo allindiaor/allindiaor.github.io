@@ -312,3 +312,37 @@
   por_que_importa: "Es un ataque real a una operadora de telecomunicaciones con la velocidad típica de los agentes: minutos desde la entrada hasta los datos."
   fuentes:
     - {titulo: "GBHackers, sobre el blog de Microsoft, 22-12-2026", url: "https://gbhackers.com/cyberstrikeai-powered-attack/"}
+
+- id: ue-alerta-agentes
+  titulo: "La UE avisa: los ataques dirigidos por agentes de IA ya se han usado en Europa"
+  estado: aviso
+  sectores: [administracion]
+  fecha: 2026-12-18
+  pais: Unión Europea
+  quien: CERT-EU, ENISA, red de CSIRT y Europol
+  resumen: "CERT-EU dice que los atacantes ya usan la IA para llevar las intrusiones casi solos y pide decidir de antemano qué sistemas apagar. La declaración conjunta del 18-12 confirma su uso en la UE, sin dar países ni casos."
+  que_paso: |
+    El 16 de diciembre, CERT-EU, el equipo que protege a las instituciones europeas, avisó de que los ataques dirigidos por IA contra las instituciones y su entorno seguirán creciendo en las próximas semanas, aprovechando que en las fiestas hay menos personal. Pidió parchear en un día o menos, apagar lo que no haga falta y que los directivos acuerden de antemano cuándo desconectar sistemas.
+
+    El 18 de diciembre, ENISA, la red de equipos nacionales de respuesta y Europol publicaron una declaración conjunta: estas herramientas de ataque con agentes «ya se han usado en la UE», y varios Estados han respondido a incidentes con ellas. No dan países, víctimas ni cifras. [Noticia](/noticias/europa-alerta-ataques-ia/).
+  por_que_importa: "Es el primer aviso oficial de la UE que da por hecho el uso de agentes de ataque en su territorio y pide preparar desconexiones."
+  fuentes:
+    - {titulo: "CERT-EU, «Close the doors before the break», 16-12-2026", url: "https://www.cert.europa.eu/blog/close-the-doors-before-the-break"}
+    - {titulo: "ENISA, CSIRTs Network y Europol, declaración conjunta, 18-12-2026", url: "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union"}
+    - {titulo: "GRC Report, 19-12-2026", url: "https://www.grcreport.com/post/eu-cybersecurity-authorities-warn-of-rising-cyber-threats-and-ai-driven-attacks"}
+
+- id: hacienda-belgica
+  titulo: "Roban datos de 600 000 contribuyentes a la Hacienda belga"
+  estado: sin-ia
+  sectores: [administracion, finanzas]
+  fecha: 2026-12-18
+  pais: Bélgica
+  quien: SPF Finances
+  resumen: "El Servicio Público Federal de Finanzas confirma el robo de nombres y códigos postales de unos 600 000 contribuyentes; de 27 000, también dirección y cuenta bancaria. No consta el uso de IA."
+  que_paso: |
+    El 18 de diciembre, el Servicio Público Federal de Finanzas de Bélgica anunció que unos atacantes habían robado datos personales de unos **600 000 contribuyentes**, sobre todo nombres y códigos postales. De unos **27 000** se llevaron además la dirección y el número de cuenta bancaria. El servicio dice que cortó de inmediato cualquier otra transferencia. La Hacienda belga guarda datos de más de 7 millones de personas.
+
+    No se ha dicho quién fue ni que se usara IA. Coincide en fecha con el aviso europeo sobre ataques con agentes, pero nadie los ha relacionado oficialmente. [Noticia](/noticias/europa-alerta-ataques-ia/).
+  por_que_importa: "Muestra que la administración tributaria, con datos de casi toda la población, es un objetivo; sirve de referencia mientras no se sepa cómo se hizo."
+  fuentes:
+    - {titulo: "DH Net (Belga), 18-12-2026", url: "https://www.dhnet.be/dernieres-depeches/2026/12/18/le-spf-finances-victime-dune-cyberattaque-3PQO6GI2A5H5FODECHTESSC4Q4/"}
