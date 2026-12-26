@@ -309,17 +309,21 @@
 
 - id: bsd
   titulo: "La conjetura de Birch y Swinnerton-Dyer"
-  estado: abierto
+  estado: revision
   milenio: true
   planteado: 1965
-  fecha: 2026-10-07
-  quien: "Resultados parciales con IA (OpenAI, octubre de 2026)"
+  fecha: 2026-12-19
+  quien: "OpenAI (demostración anunciada el 19-12-2026)"
   campo: Matemáticas
-  resumen: "¿Cuántas soluciones en fracciones tiene una curva elíptica? La conjetura dice que la respuesta se lee en una función parecida a la zeta de Riemann. La IA ha dado pasos parciales."
+  resumen: "¿Cuántas soluciones en fracciones tiene una curva elíptica? La conjetura dice que la respuesta se lee en una función parecida a la zeta de Riemann. OpenAI dice haberla demostrado; la prueba formal comprobada cubre la versión «débil»."
   que_es: |
     Las curvas elípticas son ecuaciones como y² = x³ + ax + b. Algunas tienen infinitos puntos con coordenadas fraccionarias y otras solo unos pocos. La conjetura dice que se puede saber cuál es el caso mirando cómo se comporta una función asociada a la curva (su función L) en un punto concreto. Estas curvas se usan, por ejemplo, en la criptografía de los móviles y de las criptomonedas.
   que_paso: |
-    En octubre de 2026, OpenAI reclamó la fórmula completa para ciertas familias de curvas. Expertos como Frank Calegari lo calificaron de mejoras técnicas, y su corrección sigue en estudio.
+    En octubre de 2026, OpenAI reclamó la fórmula completa para ciertas familias de curvas. Expertos como Frank Calegari lo calificaron de mejoras técnicas.
+
+    El **19 de diciembre de 2026**, OpenAI anunció una demostración de la conjetura: un manuscrito de 896 páginas con una técnica nueva y una prueba formal en Lean de casi 2,1 millones de líneas. Andrew Sutherland (MIT) repitió 48 comprobaciones y **todas pasaron**, pero advierte de que lo verificado formalmente es la versión **débil** (la parte del rango), no la fórmula completa, y de que un verificador no comprueba que el enunciado formal diga lo que se cree. El Instituto Clay no se ha pronunciado. [Noticia](/noticias/openai-birch-swinnerton-dyer/).
   fuentes:
     - {titulo: "Papex: ¿ha resuelto la IA un problema del Milenio?", url: "https://papex.org/blog/has-ai-solved-a-millennium-prize-problem"}
-  revisado: 2026-12-18
+    - {titulo: "Quanta Magazine, 21-12-2026", url: "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/"}
+    - {titulo: "Andrew Sutherland (MIT): comprobación de las pruebas en Lean", url: "https://math.mit.edu/~drew/openai-bsd/"}
+  revisado: 2026-12-26
