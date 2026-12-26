@@ -362,3 +362,19 @@
   por_que_importa: "Por primera vez se ve desde dentro cómo trabajan los atacantes con equipos de agentes contra la banca, y lo barato que les sale."
   fuentes:
     - {titulo: "Microsoft Security, 23-12-2026", url: "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"}
+
+- id: aduanas-corea
+  titulo: "Un ataque «con IA» expone los datos de 860 000 viajeros en la web de Aduanas de Corea del Sur"
+  estado: ia
+  sectores: [administracion, transporte]
+  fecha: 2026-12-22
+  pais: Corea del Sur
+  quien: Servicio de Aduanas de Corea
+  resumen: "El propio organismo atacado dice que el ataque se «considera hecho con IA», sin explicar en qué se basa. Nombres, fechas de nacimiento y parte del pasaporte de unas 860 000 personas."
+  que_paso: |
+    El Servicio de Aduanas de Corea del Sur detectó accesos anómalos el **22 de diciembre** en su web de declaraciones de viajeros y los bloqueó de urgencia. El 25 anunció que pudieron quedar expuestos los datos de unas **860 000 personas**: nombres, fechas de nacimiento, las tres primeras cifras del pasaporte, parte de las declaraciones, número de familiares y si eran tripulantes.
+
+    Según su comunicado, el ataque se «considera hecho con inteligencia artificial». No ha explicado por qué ni qué herramienta se usó, y sigue investigando. [Noticia](/noticias/aduanas-corea-ia/).
+  por_que_importa: "Es de los pocos casos en que la víctima, un organismo público, atribuye el ataque a la IA. Falta saber en qué se apoya."
+  fuentes:
+    - {titulo: "Seoul Economic Daily, 25-12-2026", url: "https://en.sedaily.com/business/2026/12/25/korea-customs-says-ai-hack-of-traveler-declaration-site-may"}
