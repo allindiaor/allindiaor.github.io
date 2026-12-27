@@ -23,6 +23,8 @@ El matemático del MIT Andrew Sutherland [repitió las comprobaciones](https://m
 
 Varios matemáticos han retado a OpenAI a presentar la prueba en público. El Instituto Clay no se ha pronunciado; con [Riemann](/retos/riemann/) dijo que no pagará hasta que las personas entiendan la demostración.
 
+**Actualización (27 de diciembre).** OpenAI ha subido a su repositorio ocho manuscritos nuevos, con **2478 páginas** y código en Lean, en los que dice demostrar ya la **fórmula completa** de Birch y Swinnerton-Dyer, coeficiente principal incluido, no solo la versión débil ([CASRAI](https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026), [repositorio](https://github.com/openai/math/pull/11)). Son borradores sin revisar: la parte formal deja huecos (un paso se apoya en resultados de fuera de Lean) y Sutherland aún no ha comprobado esta entrega. El Instituto Clay repite que no habrá premio hasta que las personas entiendan las pruebas.
+
 ## Por qué importa
 
 Si se confirma, sería el tercer problema del Milenio resuelto con IA en cuatro meses, tras [Navier–Stokes](/retos/navier-stokes/) y Riemann. Y otra vez con el mismo problema de fondo: una prueba tan larga y tan nueva que ninguna persona puede revisarla entera pronto, así que la confianza pasa a depender de la verificación automática, que solo comprueba lo que se le pide.
