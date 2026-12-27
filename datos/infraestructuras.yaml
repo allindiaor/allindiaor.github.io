@@ -378,3 +378,20 @@
   por_que_importa: "Es de los pocos casos en que la víctima, un organismo público, atribuye el ataque a la IA. Falta saber en qué se apoya."
   fuentes:
     - {titulo: "Seoul Economic Daily, 25-12-2026", url: "https://en.sedaily.com/business/2026/12/25/korea-customs-says-ai-hack-of-traveler-declaration-site-may"}
+
+- id: artex-gobierno-eeuu
+  titulo: "Agentes de ARTEX atacan 51 organismos del Gobierno de EE. UU. y entran en proveedores de defensa"
+  estado: ia
+  sectores: [administracion, industria]
+  fecha: 2026-12-23
+  pais: Estados Unidos
+  quien: SOCRadar (vía CyberScoop)
+  resumen: "SOCRadar leyó en cinco servidores abiertos de los atacantes cómo sus agentes de IA atacaban 51 organismos del Gobierno de EE. UU. Ejecutaron código en tres proveedores de defensa y sacaron 1221 archivos de un departamento federal de asuntos exteriores."
+  que_paso: |
+    En cinco campañas, **las personas elegían los objetivos y los agentes hacían el resto**: explorar, atacar y documentar, casi siempre con [ARTEX](/incidentes/artex-2026/) o copias renombradas. Atacaron o tantearon **51 organismos del Gobierno**, ejecutaron código en **tres proveedores de defensa**, se llevaron 12 GB de un fabricante de armas, crearon una cuenta de administrador en un departamento federal de sanidad y sacaron **1221 archivos** (120 «sensibles pero no clasificados») de un departamento de asuntos exteriores. En el correo no entraron: ninguna de las 108 contraseñas probadas funcionó.
+
+    El 21 de diciembre había **23 755 servidores** con ARTEX o herramientas parecidas en 103 países. SOCRadar no atribuye las campañas a ningún grupo. [Noticia](/noticias/artex-gobierno-eeuu/).
+  por_que_importa: "Es el primer caso documentado de agentes de IA que entran en organismos del Gobierno y proveedores de defensa de EE. UU., y la herramienta se extiende muy deprisa."
+  fuentes:
+    - {titulo: "CyberScoop, 24-12-2026", url: "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"}
+    - {titulo: "SOCRadar, informe", url: "https://socradar.io/research/artex-agents-us-government-networks/"}
