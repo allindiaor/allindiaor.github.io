@@ -3,6 +3,14 @@
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-27
   tipo: Base
+  texto: "ARTEX: Singapur atribuye a herramientas de ataque con IA el robo de datos de 1,1 millones de pacientes."
+  enlace: /incidentes/artex-2026/
+- fecha: 2026-12-27
+  tipo: Base
+  texto: "La IA y el cifrado: Google también bloquea a Gemini para romper el cifrado."
+  enlace: /conceptos/ia-criptografia/
+- fecha: 2026-12-27
+  tipo: Base
   texto: "ARTEX: las campañas de agentes contra 51 organismos del Gobierno de EE. UU. y proveedores de defensa, según SOCRadar."
   enlace: /incidentes/artex-2026/
 - fecha: 2026-12-27
