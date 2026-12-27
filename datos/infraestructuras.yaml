@@ -395,3 +395,19 @@
   fuentes:
     - {titulo: "CyberScoop, 24-12-2026", url: "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"}
     - {titulo: "SOCRadar, informe", url: "https://socradar.io/research/artex-agents-us-government-networks/"}
+
+- id: singapur-nhg-health
+  titulo: "Singapur atribuye a herramientas de ataque con IA el robo de datos de 1,1 millones de personas en NHG Health"
+  estado: ia
+  sectores: [sanidad, finanzas, alimentacion]
+  fecha: 2026-12-27
+  pais: Singapur
+  quien: Policía de Singapur y Agencia de Ciberseguridad (CSA)
+  resumen: "La policía y la agencia de ciberseguridad de Singapur dicen que criminales del extranjero usaron ARTEX, CyberStrikeAI y Cairn en una ola de robos de datos. El mayor, en la red sanitaria NHG Health, afecta a 1,1 millones de personas."
+  que_paso: |
+    En un comunicado conjunto del 27 de diciembre, las autoridades de Singapur atribuyen los robos de datos del último mes a criminales que operan desde el extranjero con **marcos de ataque con agentes de IA**: [ARTEX](/incidentes/artex-2026/), CyberStrikeAI y Cairn. ARTEX sirvió para aprovechar fallos de seguridad en algunos ataques.
+
+    El caso más grave es el de **NHG Health**, con datos de unas **1,1 millones de personas**. También sufrieron robos MoneyMax (finanzas), Koufu (restauración) y Aspial Lifestyle, entre otros. Dicen haber identificado a algunos implicados y piden ayuda a policías extranjeras. [Noticia](/noticias/singapur-ataques-agentes/).
+  por_que_importa: "Es la primera vez que un Gobierno nombra, una por una, herramientas de ataque con IA como causa de ataques reales en su país, y el mayor afecta a la sanidad."
+  fuentes:
+    - {titulo: "AsiaOne, 27-12-2026", url: "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"}
