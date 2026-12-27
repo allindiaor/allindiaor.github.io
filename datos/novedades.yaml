@@ -1,6 +1,14 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2026-12-27
+  tipo: Base
+  texto: "ARTEX: las campañas de agentes contra 51 organismos del Gobierno de EE. UU. y proveedores de defensa, según SOCRadar."
+  enlace: /incidentes/artex-2026/
+- fecha: 2026-12-27
+  tipo: Base
+  texto: "Automatización de la I+D: los agentes de OpenAI ya completan el 46 % de las tareas de investigación de 2 a 4 horas."
+  enlace: /conceptos/automatizacion-id-ia/
 - fecha: 2026-12-26
   tipo: Base
   texto: "Gobernanza de la IA y Evaluación externa: el acuerdo voluntario de la Casa Blanca y sus plazos de auditoría."
