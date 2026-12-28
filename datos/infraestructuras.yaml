@@ -411,3 +411,21 @@
   por_que_importa: "Es la primera vez que un Gobierno nombra, una por una, herramientas de ataque con IA como causa de ataques reales en su país, y el mayor afecta a la sanidad."
   fuentes:
     - {titulo: "AsiaOne, 27-12-2026", url: "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"}
+
+- id: china-empresas-pagos
+  titulo: "Más de 50 empresas de pagos chinas sufren intrusiones que el sector atribuye a la IA"
+  estado: sin-ia
+  sectores: [finanzas]
+  fecha: 2026-12-26
+  pais: China
+  quien: Caixin (fuentes del sector sin nombre); reacción de los bancos según Reuters y Bloomberg
+  resumen: "Los atacantes manipularon programas de gestión y conexiones directas con los bancos para ordenar transferencias falsas. El sector habla de ataques con IA, pero sin pruebas públicas."
+  que_paso: |
+    Según Caixin, que cita a fuentes del sector sin nombre, **más de 50 empresas de pagos chinas** sufrieron intrusiones en diciembre, la última tanda el 24. Los atacantes entraron en sus programas de gestión (ERP) y de oficina, cambiaron código y manipularon las **conexiones directas con los bancos** para ordenar transferencias falsas; una empresa perdió «varios millones de yuanes».
+
+    Varios bancos han limitado los pagos directos de empresas por la noche, y ICBC, Agricultural Bank y China Construction Bank subirán un 10-15 % su gasto en ciberseguridad en 2027. Las técnicas descritas no requieren IA y no hay lista oficial de víctimas. [Noticia](/noticias/china-empresas-pagos/).
+  por_que_importa: "Ataques en serie contra el sistema de pagos de un gran país, con una reacción inmediata de la banca, aunque el papel de la IA aún no está demostrado."
+  fuentes:
+    - {titulo: "Security Affairs, 27-12-2026 (según Caixin)", url: "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"}
+    - {titulo: "Reuters, 28-12-2026", url: "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"}
+    - {titulo: "Bloomberg, 28-12-2026", url: "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks"}
