@@ -3,6 +3,10 @@
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-29
   tipo: Base
+  texto: "Marcos de seguridad: el robo del código de dos versiones de Gemini muestra lo difícil que es proteger los modelos."
+  enlace: /conceptos/marcos-seguridad/
+- fecha: 2026-12-29
+  tipo: Base
   texto: "Carrera de la IA y Hugging Face: lo que declaran bajo juramento siete investigadores de OpenAI y Anthropic."
   enlace: /conceptos/carrera-ia/
 - fecha: 2026-12-29
