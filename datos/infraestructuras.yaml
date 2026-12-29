@@ -429,3 +429,105 @@
     - {titulo: "Security Affairs, 27-12-2026 (según Caixin)", url: "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"}
     - {titulo: "Reuters, 28-12-2026", url: "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"}
     - {titulo: "Bloomberg, 28-12-2026", url: "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks"}
+
+- id: espana-agencia-tributaria
+  titulo: "La Agencia Tributaria sufre consultas masivas no autorizadas con certificados de intermediarios"
+  estado: sin-ia
+  sectores: [administracion]
+  fecha: 2026-12-09
+  pais: España
+  quien: Agencia Tributaria
+  resumen: "Del 4 al 9 de diciembre, alguien hizo consultas masivas no autorizadas en una herramienta de ayuda de Hacienda con certificados válidos de intermediarios, quizá robados, y sacó nombres y NIF."
+  que_paso: |
+    Entre el 4 y el 9 de diciembre se hicieron **consultas masivas no autorizadas** en la herramienta de ayuda de un modelo tributario, con **certificados válidos de intermediarios** que pudieron ser robados. Se obtuvieron nombres y apellidos o razones sociales asociados a NIF; según Hacienda, no declaraciones, cuentas ni contraseñas. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+    - {titulo: "The Objective, 22-12-2026", url: "https://theobjective.com/tecnologia/2026-12-22/oleada-hackeos-espana-tokens-ia-robados/"}
+
+- id: espana-redsys
+  titulo: "Robo de datos de tarjetas en la pasarela de pago de Redsys"
+  estado: sin-ia
+  sectores: [finanzas]
+  fecha: 2026-11-30
+  pais: España
+  quien: Redsys
+  resumen: "Intrusión en parte de la pasarela de comercio electrónico de Redsys, detectada el 30 de noviembre y hecha pública el 14 de diciembre: unas 500 000 tarjetas según la empresa, entre 2 y 3 millones según fuentes bancarias."
+  que_paso: |
+    Una intrusión en parte de la **pasarela de pago de comercio electrónico** de Redsys, que procesa la mayoría de los pagos con tarjeta en España, expuso número, caducidad y código de seguridad de tarjetas usadas en compras por internet. Se detectó el 30 de noviembre y se hizo pública el 14 de diciembre. Redsys habla de unas **500 000 tarjetas**; fuentes bancarias citadas por la prensa, de **2 a 3 millones**. Los bancos bloquearon cientos de miles. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+    - {titulo: "Xataka, 21-12-2026", url: "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers"}
+
+- id: espana-dgt
+  titulo: "Un ciberataque deja sin servicios digitales a la DGT"
+  estado: sin-ia
+  sectores: [administracion, transporte]
+  fecha: 2026-12-21
+  pais: España
+  quien: Dirección General de Tráfico (DGT)
+  resumen: "Desde el 21 de diciembre, la sede electrónica y la aplicación miDGT están caídas y gestorías, autoescuelas, desguaces e ITV no pueden conectarse. No está confirmado que se robaran datos."
+  que_paso: |
+    El 21 de diciembre la DGT comunicó un incidente y suspendió su **sede electrónica** y la aplicación **miDGT**; amplió plazos de trámites. Una semana después, las oficinas seguían con cortes frecuentes y gestorías, autoescuelas, desguaces, ITV y aseguradoras no podían conectarse. La DGT dice que sus centros de gestión del tráfico funcionan con normalidad y coordina la respuesta con el CCN. Según EFE, citando fuentes de la investigación, se habrían sacado más de 100 archivos de la base de datos de sanciones; no está confirmado. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+    - {titulo: "The Objective, 26-12-2026", url: "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares/"}
+
+- id: espana-renfe
+  titulo: "Renfe sufre un robo de datos de sus clientes"
+  estado: sin-ia
+  sectores: [transporte]
+  fecha: 2026-12-11
+  pais: España
+  quien: Renfe
+  resumen: "Acceso no autorizado a sistemas corporativos de Renfe el 11 de diciembre; se sacaron correos, teléfonos, números de la tarjeta Más Renfe y contraseñas cifradas."
+  que_paso: |
+    El 11 de diciembre alguien entró sin permiso en sistemas corporativos de Renfe y el 13 sacó datos de usuarios: **correo, teléfono, número de la tarjeta Más Renfe y contraseñas cifradas**. Renfe lo detectó el 14 y avisó a los afectados el 18. No ha dicho cuántos son. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-aena
+  titulo: "Filtración de documentos internos de Aena"
+  estado: sin-ia
+  sectores: [transporte]
+  fecha: 2026-12-14
+  pais: España
+  quien: Aena
+  resumen: "Un actor externo filtró documentos de varios repositorios de Aena; las operaciones de los aeropuertos no se vieron afectadas."
+  que_paso: |
+    Aena confirmó el 16 de diciembre que un actor externo había sacado información de **varios repositorios de documentos**. Las operaciones de los aeropuertos no se vieron afectadas. A clientes de sus aparcamientos les avisó de que podían haberse expuesto su nombre, sus datos de contacto y su matrícula. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-endesa
+  titulo: "Endesa: robo de datos de clientes a través de un proveedor"
+  estado: sin-ia
+  sectores: [energia]
+  fecha: 2026-12-09
+  pais: España
+  quien: Endesa
+  resumen: "Un ataque al proveedor que gestiona la firma de contratos de Endesa por correo y SMS expuso nombre, teléfono, correo y DNI de clientes, sin datos bancarios."
+  que_paso: |
+    Endesa supo el 9 de diciembre de un ataque contra el **proveedor que gestiona la firma de contratos** por correo y SMS. Se expusieron nombre, teléfono, correo y DNI de clientes; según la empresa, no datos bancarios. No ha dado cifras ni el nombre del proveedor. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-hm-hospitales
+  titulo: "Publicación de datos de pacientes de HM Hospitales"
+  estado: sin-ia
+  sectores: [sanidad]
+  fecha: 2026-12-04
+  pais: España
+  quien: HM Hospitales
+  resumen: "Se publicó sin autorización información de pacientes de HM Hospitales, con datos de identidad, de contacto y de historia clínica."
+  que_paso: |
+    HM Hospitales supo el 4 de diciembre, y lo hizo público el 11, que se había publicado sin autorización información de pacientes: **identidad, contacto y datos de historia clínica**. Es uno de los casos más delicados de la oleada, junto con el acceso a MiSanitas de finales de noviembre. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+    - {titulo: "Xataka, 21-12-2026", url: "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers"}
