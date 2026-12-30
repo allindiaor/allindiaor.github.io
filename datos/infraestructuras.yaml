@@ -469,9 +469,12 @@
   quien: Dirección General de Tráfico (DGT)
   resumen: "Desde el 21 de diciembre, la sede electrónica y la aplicación miDGT están caídas y gestorías, autoescuelas, desguaces e ITV no pueden conectarse. No está confirmado que se robaran datos."
   que_paso: |
-    El 21 de diciembre la DGT comunicó un incidente y suspendió su **sede electrónica** y la aplicación **miDGT**; amplió plazos de trámites. Una semana después, las oficinas seguían con cortes frecuentes y gestorías, autoescuelas, desguaces, ITV y aseguradoras no podían conectarse. La DGT dice que sus centros de gestión del tráfico funcionan con normalidad y coordina la respuesta con el CCN. Según EFE, citando fuentes de la investigación, se habrían sacado más de 100 archivos de la base de datos de sanciones; no está confirmado. [Noticia](/noticias/oleada-ataques-espana/).
+    El 21 de diciembre la DGT comunicó un incidente y suspendió su **sede electrónica** y la aplicación **miDGT**; amplió plazos de trámites. Una semana después, las oficinas seguían con cortes frecuentes y gestorías, autoescuelas, desguaces, ITV y aseguradoras no podían conectarse. La DGT dice que sus centros de gestión del tráfico funcionan con normalidad y coordina la respuesta con el CCN. Según EFE, citando fuentes de la investigación, la intrusión pudo empezar el 6 de diciembre a través del chat de la web y se habrían sacado más de 100 archivos de la base de datos de sanciones; la DGT no lo ha confirmado.
+
+    El 29 de diciembre, dgt.es seguía mostrando solo un aviso de mantenimiento; matriculaciones, transferencias y bajas seguían paradas y los plazos, suspendidos desde el 22. Gestores y concesionarios no esperan la vuelta antes del 4-7 de enero. [Noticia](/noticias/oleada-ataques-espana/).
   por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
   fuentes:
+    - {titulo: "OpenSecurity, 29-12-2026: la web de la DGT sigue caída", url: "https://www.opensecurity.es/dgt-web-mantenimiento-ciberataque-29-diciembre-2026-continuidad-negocio/"}
     - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
     - {titulo: "The Objective, 26-12-2026", url: "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares/"}
 
@@ -531,3 +534,46 @@
   fuentes:
     - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
     - {titulo: "Xataka, 21-12-2026", url: "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers"}
+
+- id: espana-salvamento-maritimo
+  titulo: "Un ataque de secuestro de datos obliga a Salvamento Marítimo a desconectar sistemas"
+  estado: sin-ia
+  sectores: [transporte, administracion]
+  fecha: 2026-11-04
+  pais: España
+  quien: Salvamento Marítimo
+  resumen: "El 4 de noviembre, un ataque de secuestro de datos obligó a Salvamento Marítimo a desconectar sus sistemas de información de emergencias, mantenimiento de la flota y gestión. Las comunicaciones de emergencia siguieron funcionando."
+  que_paso: |
+    De madrugada del **4 de noviembre**, un ataque de secuestro de datos (*ransomware*) obligó a Salvamento Marítimo a desconectar varios sistemas: el de información de emergencias (SIGO), el de mantenimiento de la flota y el administrativo. Llegó en plena subida de llegadas de embarcaciones a Canarias. Según el organismo, las **comunicaciones de emergencia no se vieron afectadas** y los rescates siguieron con normalidad, y no consta que se robaran datos. El sindicato CSIF denuncia que los controladores tienen que recuperar a mano la información de las operaciones de esos días. Se ha denunciado a la Policía Nacional y al CCN-CERT. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Muestra que la oleada en España llega también a un servicio de rescate, donde un fallo informático puede costar vidas."
+  fuentes:
+    - {titulo: "Escudo Digital, 16-11-2026", url: "https://www.escudodigital.com/ciberseguridad/un-ciberataque-contra-salvamento-maritimo-obliga-a-recuperar-a-mano-informacion-de-las-operaciones-de-rescate.html"}
+    - {titulo: "CSIF", url: "https://www.csif.es/es/articulo/regiondemurcia/entidadespublicasestatales/100147"}
+
+- id: vodafone-reino-unido
+  titulo: "Vodafone sufre un robo de datos de casi 25 000 clientes en el Reino Unido"
+  estado: sin-ia
+  sectores: [telecomunicaciones]
+  fecha: 2026-12-22
+  pais: Reino Unido
+  quien: Vodafone
+  resumen: "Vodafone detectó el 22 de diciembre accesos no autorizados a «partes limitadas» de su entorno digital en el Reino Unido. Afectan a casi 25 000 clientes, a algunos con su número de cuenta bancaria."
+  que_paso: |
+    Vodafone detectó el **22 de diciembre** accesos no autorizados a «partes limitadas de nuestro entorno digital» en el Reino Unido y desconectó los sistemas afectados. Los datos varían según el cliente; en algunos casos incluyen el **número de cuenta bancaria**. Son casi **25 000 clientes**, a los que ha avisado uno a uno. No ha dado detalles técnicos y no consta el uso de IA. Según Xataka Móvil, las operadoras españolas no han sufrido nada parecido en estas semanas.
+  por_que_importa: "Las telecomunicaciones son de los sectores que más sigue el registro; aquí el ataque llega a datos bancarios."
+  fuentes:
+    - {titulo: "Xataka Móvil, 28-12-2026", url: "https://xatakamovil.com/vodafone/vodafone-confirma-ciberataque-seguiremos-tomando-medidas-para-proteger-a-clientes-afectados"}
+
+- id: spark-nueva-zelanda
+  titulo: "Spark, la mayor operadora de Nueva Zelanda, admite el acceso a datos de 85 000 clientes"
+  estado: sin-ia
+  sectores: [telecomunicaciones]
+  fecha: 2026-12-28
+  pais: Nueva Zelanda
+  quien: Spark
+  resumen: "Spark, la mayor operadora de telecomunicaciones de Nueva Zelanda, reconoció que alguien accedió a datos de unos 85 000 clientes. No consta el uso de IA."
+  que_paso: |
+    Spark, la mayor operadora de telecomunicaciones de Nueva Zelanda, reconoció a finales de diciembre que alguien había accedido a datos de unos **85 000 clientes**. No ha detallado cómo ni qué datos, y no consta el uso de IA.
+  por_que_importa: "Otro gran operador de telecomunicaciones atacado en las mismas semanas, en una red que sostiene servicios básicos de todo un país."
+  fuentes:
+    - {titulo: "Infobae, 28-12-2026", url: "https://www.infobae.com/tecno/2026/12/28/spark-la-mayor-operadora-de-nueva-zelanda-admitio-que-accedieron-a-datos-de-85000-clientes/"}
