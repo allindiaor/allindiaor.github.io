@@ -2,6 +2,10 @@
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-30
+  tipo: Predicción
+  texto: "Suleyman (Microsoft): un desastre con IA obligará en 2027 a EE. UU. y China a pactar una pausa."
+  enlace: /predicciones/
+- fecha: 2026-12-30
   tipo: Base
   texto: "Concentración de poder: lo que dijo en privado el director de IA de Meta sobre los humanos y la economía."
   enlace: /conceptos/concentracion-poder/
