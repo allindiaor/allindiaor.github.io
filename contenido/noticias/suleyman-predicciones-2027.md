@@ -17,4 +17,4 @@ color: violeta
 - **Agentes que se pagan solos**, que llevan empresas y compran su propio cómputo. Pide prohibirlos.
 - **Trabajo:** la mayoría de las tareas hechas con ordenador estarán automatizadas hacia agosto de 2027, aunque la pérdida de empleos llevará cinco años o más.
 
-**Por qué importa:** no lo dice un activista, sino quien dirige la IA de Microsoft. Coincide con Hinton, que también espera un [«Chernóbil de la IA»](#x-x-hinton-chernobil-2027) antes de que acabe 2027, y con Amodei, que pide un [«disyuntor»](/noticias/amodei-60-minutes/). Es un pronóstico, no un hecho: lo seguiremos.
+**Por qué importa:** no lo dice un activista, sino quien dirige la IA de Microsoft. Coincide con Hinton, que también espera un [«Chernóbil de la IA»](#x-x-hinton-chernobil-2027) antes de que acabe 2027, y con Amodei, que pide un [«disyuntor»](/noticias/amodei-60-minutes/). Es un pronóstico, no un hecho: lo seguimos en [Predicciones](#x-x-suleyman-pausa-2027).
