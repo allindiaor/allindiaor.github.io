@@ -322,7 +322,7 @@ class Base:
               "Los experimentos publicados que sostienen lo que sabemos de cómo se comportan los sistemas de IA.",
               [fila(x["id"], str(x.get("anio", "")), x["nombre"], x.get("resumen", "")) for x in exp])
 
-        pre = sorted(self.tipos("prediccion"), key=lambda e: str(e.get("horizonte") or "9999"))
+        pre = sorted(self.tipos("prediccion"), key=lambda e: (_fecha(e.get("horizonte"), True) or _dt.date(9999, 1, 1), _fecha(e.get("fecha"), False) or _dt.date(1, 1, 1)))
         for x in pre:
             ficha(dict(x, titulo=x["enunciado"]),
                   f'<p class="meta">Quién: {esc(x.get("quien", ""))} · Plazo: {esc(texto_fecha(x.get("horizonte"), True))} · '
@@ -543,7 +543,7 @@ def panel_predicciones(base, preds, hoy=None, completo=True, sin_cumplidas=False
     lineas = "".join(f'<span class="guia" style="left:{pos(_dt.date(a, 1, 1)):.2f}%"></span>' for a in range(a0, a1 + 1))
     hoy_p = pos(hoy)
     cuerpo = []
-    for x, ini, fin in sorted(filas, key=lambda r: r[2]):
+    for x, ini, fin in sorted(filas, key=lambda r: (r[2], r[1])):
         s = SEG.get(x["id"], {})
         est, cls = ESTADOS.get(str(x.get("situacion", "pendiente")), ("En curso", "pend"))
         l, r = pos(ini), pos(fin)
