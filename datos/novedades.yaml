@@ -1,6 +1,10 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2026-12-30
+  tipo: Base
+  texto: "Concentración de poder: lo que dijo en privado el director de IA de Meta sobre los humanos y la economía."
+  enlace: /conceptos/concentracion-poder/
 - fecha: 2026-12-29
   tipo: Base
   texto: "Marcos de seguridad: el robo del código de dos versiones de Gemini muestra lo difícil que es proteger los modelos."
