@@ -7,6 +7,8 @@ etiquetas: [ciberseguridad, infraestructuras, incidentes]
 icono: aviso
 color: violeta
 ---
+**Actualización (30 de diciembre):** la Guardia Civil ha detenido al presunto autor del ataque a la DGT y dice haber hallado indicios de que usó una herramienta de IA ofensiva. Es la primera vez que una autoridad española relaciona la IA con esta oleada. [Más información](/noticias/detenido-ataque-dgt-ia/). Además, Hacienda sufrió un segundo acceso masivo el 26 de diciembre.
+
 España vive desde finales de noviembre una **oleada de ciberataques** sin precedentes. *The Objective* contó [48 robos, filtraciones o accesos indebidos](https://theobjective.com/tecnologia/2026-12-22/oleada-hackeos-espana-tokens-ia-robados/) solo entre el 1 y el 19 de diciembre, y la lista ha seguido creciendo ([recopilación de Hard2bit](https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/)). Algunos de los casos confirmados por las propias víctimas:
 
 - **Agencia Tributaria:** consultas masivas no autorizadas del 4 al 9 de diciembre, con certificados válidos de intermediarios, que sacaron nombres y NIF.

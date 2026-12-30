@@ -439,9 +439,12 @@
   quien: Agencia Tributaria
   resumen: "Del 4 al 9 de diciembre, alguien hizo consultas masivas no autorizadas en una herramienta de ayuda de Hacienda con certificados válidos de intermediarios, quizá robados, y sacó nombres y NIF."
   que_paso: |
-    Entre el 4 y el 9 de diciembre se hicieron **consultas masivas no autorizadas** en la herramienta de ayuda de un modelo tributario, con **certificados válidos de intermediarios** que pudieron ser robados. Se obtuvieron nombres y apellidos o razones sociales asociados a NIF; según Hacienda, no declaraciones, cuentas ni contraseñas. [Noticia](/noticias/oleada-ataques-espana/).
+    Entre el 4 y el 9 de diciembre se hicieron **consultas masivas no autorizadas** en la herramienta de ayuda de un modelo tributario, con **certificados válidos de intermediarios** que pudieron ser robados. Se obtuvieron nombres y apellidos o razones sociales asociados a NIF; según Hacienda, no declaraciones, cuentas ni contraseñas.
+
+    El **26 de diciembre** hubo un **segundo acceso masivo** con el mismo método; Hacienda bloqueó los formularios afectados y reforzó la vigilancia, y fuentes cercanas creen que son los mismos autores. Aún no hay cifra de afectados. [Noticia](/noticias/oleada-ataques-espana/).
   por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
   fuentes:
+    - {titulo: "El Español, 30-12-2026: el segundo robo en 20 días", url: "https://www.elespanol.com/invertia/economia/macroeconomia/20261230/segundo-robo-datos-dias-agencia-tributaria-dispara-alarmas-secreto-contribuyentes/1003744510823_0.html"}
     - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
     - {titulo: "The Objective, 22-12-2026", url: "https://theobjective.com/tecnologia/2026-12-22/oleada-hackeos-espana-tokens-ia-robados/"}
 
@@ -462,18 +465,22 @@
 
 - id: espana-dgt
   titulo: "Un ciberataque deja sin servicios digitales a la DGT"
-  estado: sin-ia
+  estado: ia
   sectores: [administracion, transporte]
   fecha: 2026-12-21
   pais: España
   quien: Dirección General de Tráfico (DGT)
-  resumen: "Desde el 21 de diciembre, la sede electrónica y la aplicación miDGT están caídas y gestorías, autoescuelas, desguaces e ITV no pueden conectarse. No está confirmado que se robaran datos."
+  resumen: "Desde el 21 de diciembre, la sede electrónica y la aplicación miDGT están caídas. El 29 de diciembre la Guardia Civil detuvo al presunto autor y halló indicios de que usó una herramienta de IA ofensiva."
   que_paso: |
     El 21 de diciembre la DGT comunicó un incidente y suspendió su **sede electrónica** y la aplicación **miDGT**; amplió plazos de trámites. Una semana después, las oficinas seguían con cortes frecuentes y gestorías, autoescuelas, desguaces, ITV y aseguradoras no podían conectarse. La DGT dice que sus centros de gestión del tráfico funcionan con normalidad y coordina la respuesta con el CCN. Según EFE, citando fuentes de la investigación, la intrusión pudo empezar el 6 de diciembre a través del chat de la web y se habrían sacado más de 100 archivos de la base de datos de sanciones; la DGT no lo ha confirmado.
 
-    El 29 de diciembre, dgt.es seguía mostrando solo un aviso de mantenimiento; matriculaciones, transferencias y bajas seguían paradas y los plazos, suspendidos desde el 22. Gestores y concesionarios no esperan la vuelta antes del 4-7 de enero. [Noticia](/noticias/oleada-ataques-espana/).
-  por_que_importa: "Forma parte de la oleada de ataques de diciembre en España; ninguna víctima ni autoridad la ha atribuido a la IA."
+    El 29 de diciembre, dgt.es seguía mostrando solo un aviso de mantenimiento; matriculaciones, transferencias y bajas seguían paradas y los plazos, suspendidos desde el 22. Gestores y concesionarios no esperan la vuelta antes del 4-7 de enero.
+
+    El 29 de diciembre la **Guardia Civil** detuvo en Barcelona al presunto autor, un ciudadano chino, en la operación Gridlock, con apoyo del CCN-CERT. En su casa halló «indicios de utilización de una herramienta de inteligencia artificial ofensiva» capaz de automatizar varias fases del ataque. Según la Guardia Civil, se sacó información de los sistemas, pero se evitó su difusión. Está en prisión provisional sin fianza y la investigación sigue abierta. [Noticia](/noticias/detenido-ataque-dgt-ia/).
+  por_que_importa: "Es el primer ataque de la oleada de diciembre en España que una autoridad relaciona con la IA, aunque de momento habla de indicios, no de una prueba en juicio."
   fuentes:
+    - {titulo: "Guardia Civil, 29-12-2026: detenido el presunto autor", url: "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT"}
+    - {titulo: "elDiario.es, 29-12-2026", url: "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html"}
     - {titulo: "OpenSecurity, 29-12-2026: la web de la DGT sigue caída", url: "https://www.opensecurity.es/dgt-web-mantenimiento-ciberataque-29-diciembre-2026-continuidad-negocio/"}
     - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
     - {titulo: "The Objective, 26-12-2026", url: "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares/"}
