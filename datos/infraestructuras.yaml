@@ -557,6 +557,78 @@
     - {titulo: "Escudo Digital, 16-11-2026", url: "https://www.escudodigital.com/ciberseguridad/un-ciberataque-contra-salvamento-maritimo-obliga-a-recuperar-a-mano-informacion-de-las-operaciones-de-rescate.html"}
     - {titulo: "CSIF", url: "https://www.csif.es/es/articulo/regiondemurcia/entidadespublicasestatales/100147"}
 
+- id: espana-ont
+  titulo: "Un ciberataque obliga a la Organización Nacional de Trasplantes a cruzar por teléfono los datos de donantes"
+  estado: sin-ia
+  sectores: [sanidad, administracion]
+  fecha: 2026-12-11
+  pais: España
+  quien: Organización Nacional de Trasplantes (ONT)
+  resumen: "El 11 de diciembre un ataque a los sistemas de la ONT ralentizó la coordinación de donaciones y trasplantes, que hubo que hacer por teléfono. La ONT dice que no se comprometió información sensible."
+  que_paso: |
+    El **11 de diciembre** atacaron los sistemas de la **Organización Nacional de Trasplantes**. El circuito de donación y trasplante no se paró, pero se ralentizó: funcionó un sistema de respaldo y el cruce de datos de donantes se hizo **por teléfono**, como antes. Se suspendió el acceso remoto a sus sistemas. Según fuentes de la ONT citadas por EFE, no se comprometió información sensible. El CCN gestiona la respuesta. Nadie lo ha reivindicado. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Un ataque informático contra el sistema de trasplantes, donde cada hora cuenta, muestra hasta dónde llega la oleada de diciembre en España."
+  fuentes:
+    - {titulo: "The Objective, 11-12-2026", url: "https://theobjective.com/sanidad/2026-12-11/organizacion-nacional-trasplantes-ciberataque/"}
+    - {titulo: "Euronews, 11-12-2026", url: "https://es.euronews.com/2026/12/11/organizacion-nacional-trasplantes-sufre-ciberataque-ralentiza-funcionamiento"}
+
+- id: espana-grifols
+  titulo: "Grifols detecta un incidente de ciberseguridad"
+  estado: sin-ia
+  sectores: [sanidad, industria]
+  fecha: 2026-12-17
+  pais: España
+  quien: Grifols
+  resumen: "La farmacéutica, gran productora mundial de derivados del plasma, comunicó un incidente de ciberseguridad y analiza su alcance para avisar a los afectados."
+  que_paso: |
+    **Grifols**, una de las mayores productoras del mundo de medicamentos derivados del plasma, comunicó a mediados de diciembre un **incidente de ciberseguridad** y dijo estar analizando su alcance para avisar a los afectados. No ha dado detalles de qué datos ni sistemas se vieron afectados. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Una empresa clave para el suministro de medicamentos de origen plasmático entra en la oleada de diciembre en España."
+  fuentes:
+    - {titulo: "Ara, 19-12-2026", url: "https://en.ara.cat/economy/wave-of-cyberattacks-affects-companies-and-institutions_1_5948647.html"}
+
+- id: espana-gls
+  titulo: "Roban datos de remitentes y destinatarios en una plataforma de GLS"
+  estado: sin-ia
+  sectores: [transporte]
+  fecha: 2026-12-18
+  pais: España
+  quien: GLS
+  resumen: "La empresa de paquetería comunicó un incidente en una plataforma que usan sus clientes para enviar paquetes, del que se sacaron datos de remitentes y destinatarios."
+  que_paso: |
+    **GLS**, una de las grandes empresas de paquetería, comunicó un incidente en una plataforma que usan sus clientes para hacer envíos: se **extrajo información de remitentes y destinatarios**. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Los datos de envíos sirven para estafas muy creíbles (falsos avisos de entrega), un uso típico de la IA para el fraude."
+  fuentes:
+    - {titulo: "Ara, 19-12-2026", url: "https://en.ara.cat/economy/wave-of-cyberattacks-affects-companies-and-institutions_1_5948647.html"}
+
+- id: espana-red-es
+  titulo: "Acceso no autorizado a sistemas de Red.es"
+  estado: sin-ia
+  sectores: [administracion, telecomunicaciones]
+  fecha: 2026-12-18
+  pais: España
+  quien: Red.es
+  resumen: "La entidad pública que impulsa la digitalización y gestiona el dominio .es sufrió un acceso no autorizado a algunos sistemas; dice no haber detectado fuga de datos personales."
+  que_paso: |
+    **Red.es**, la entidad pública que impulsa la digitalización en España y gestiona los dominios .es, sufrió un **acceso no autorizado a algunos de sus sistemas**. Dice no haber detectado fuga de datos personales. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Hasta el organismo encargado de la digitalización del país entra en la oleada de diciembre."
+  fuentes:
+    - {titulo: "Ara, 19-12-2026", url: "https://en.ara.cat/economy/wave-of-cyberattacks-affects-companies-and-institutions_1_5948647.html"}
+
+- id: francia-oleada
+  titulo: "Francia culpa a la IA de una oleada de ciberataques «sin precedentes»"
+  estado: aviso
+  sectores: [administracion, finanzas]
+  fecha: 2026-12-30
+  pais: Francia
+  quien: Primer ministro de Francia (Sébastien Lecornu)
+  resumen: "Lecornu dice que la IA permite ya «industrializar los ataques». Han caído la web de la Asamblea Nacional, servicios de Hacienda, el pago de multas, el Gobierno de Nueva Caledonia y empresas como Fnac, Ikea o Suez."
+  que_paso: |
+    El 30 de diciembre el primer ministro **Sébastien Lecornu** dijo que Francia, como otros países europeos, sufre una oleada de ciberataques «de una amplitud y una intensidad sin precedentes» y que «la inteligencia artificial permite ya una **industrialización de los ataques**». Entre las víctimas: la **web de la Asamblea Nacional** (un grupo dice tener 35 millones de registros), la Dirección General de Finanzas Públicas (catastro, 23-24 de diciembre), la agencia de multas ANTAI, la de documentos ANTS, el **Gobierno de Nueva Caledonia** (24-27 de diciembre) y empresas como Fnac, Ikea, E. Leclerc, Suez y el PSG. Medidas: priorizar la seguridad de lo existente, cortes temporales de servicios al detectar un ataque, guardia en Año Nuevo, 130 millones para automatizar detección y corrección, y cifrado poscuántico. [Noticia](/noticias/francia-oleada-ataques/).
+  por_que_importa: "Es el primer jefe de Gobierno europeo que culpa a la IA de una oleada concreta, aunque sin pruebas de ningún ataque en particular."
+  fuentes:
+    - {titulo: "Reuters en Boursorama, 30-12-2026", url: "https://www.boursorama.com/bourse/actualites/la-france-confrontee-a-une-vague-de-cyberattaques-sans-precedent-lecornu-6bd9957ad36e3a0be2a7d385a4b4f790"}
+    - {titulo: "Echos Plus, 30-12-2026", url: "https://echosplus.com/2026/12/30/cyberattaques-lecornu-annonce-un-renforcement-de-la-cybersecurite-en-france/"}
+
 - id: vodafone-reino-unido
   titulo: "Vodafone sufre un robo de datos de casi 25 000 clientes en el Reino Unido"
   estado: sin-ia
