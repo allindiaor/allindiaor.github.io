@@ -477,8 +477,11 @@
     El 29 de diciembre, dgt.es seguía mostrando solo un aviso de mantenimiento; matriculaciones, transferencias y bajas seguían paradas y los plazos, suspendidos desde el 22. Gestores y concesionarios no esperan la vuelta antes del 4-7 de enero.
 
     El 29 de diciembre la **Guardia Civil** detuvo en Barcelona al presunto autor, un ciudadano chino, en la operación Gridlock, con apoyo del CCN-CERT. En su casa halló «indicios de utilización de una herramienta de inteligencia artificial ofensiva» capaz de automatizar varias fases del ataque. Según la Guardia Civil, se sacó información de los sistemas, pero se evitó su difusión. Está en prisión provisional sin fianza y la investigación sigue abierta. [Noticia](/noticias/detenido-ataque-dgt-ia/).
+
+    Desde la tarde del 29 de diciembre vuelven en parte las matriculaciones, solo para expedientes con la documentación completa; el resto de trámites irá volviendo sin fecha fija.
   por_que_importa: "Es el primer ataque de la oleada de diciembre en España que una autoridad relaciona con la IA, aunque de momento habla de indicios, no de una prueba en juicio."
   fuentes:
+    - {titulo: "Moncloa.com, 31-12-2026: vuelven las matriculaciones", url: "https://www.moncloa.com/2026/12/31/ciberataque-dgt-hacker-detenido-barcelona-3497059"}
     - {titulo: "Guardia Civil, 29-12-2026: detenido el presunto autor", url: "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT"}
     - {titulo: "elDiario.es, 29-12-2026", url: "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html"}
     - {titulo: "OpenSecurity, 29-12-2026: la web de la DGT sigue caída", url: "https://www.opensecurity.es/dgt-web-mantenimiento-ciberataque-29-diciembre-2026-continuidad-negocio/"}
