@@ -1,6 +1,10 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2026-12-31
+  tipo: Base
+  texto: "Control de la IA: los «casos de seguridad» de OpenAI y sus 41 paradas de modelos en tres meses."
+  enlace: /conceptos/control-ia/
 - fecha: 2026-12-30
   tipo: Predicción
   texto: "Suleyman (Microsoft): un desastre con IA obligará en 2027 a EE. UU. y China a pactar una pausa."
