@@ -3,6 +3,10 @@
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2026-12-31
   tipo: Base
+  texto: "Marcos de seguridad: Anthropic resiste los ataques y Amodei pide más seguridad aunque frene los modelos."
+  enlace: /conceptos/marcos-seguridad/
+- fecha: 2026-12-31
+  tipo: Base
   texto: "Control de la IA: los «casos de seguridad» de OpenAI y sus 41 paradas de modelos en tres meses."
   enlace: /conceptos/control-ia/
 - fecha: 2026-12-30
