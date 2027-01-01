@@ -2,6 +2,10 @@
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2027-01-01
+  tipo: Base
+  texto: "La IA y el cifrado: enlaces al blog Les Pingarates para entender cómo un ordenador cuántico rompería el cifrado."
+  enlace: /conceptos/ia-criptografia/
+- fecha: 2027-01-01
   tipo: Sección
   texto: "Infraestructuras: siete casos españoles nuevos (Kutxabank, Cajamar, Mapfre, Sanitas, Iberia, SEUR y la Agencia Tributaria balear)."
   enlace: /infraestructuras/
