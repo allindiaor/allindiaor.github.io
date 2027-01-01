@@ -13,9 +13,11 @@ Se suele contar así: llegará el ordenador cuántico, se juntará con la inteli
 
 ## Dos ideas para entender el resto
 
-Un ordenador cuántico no es un ordenador normal más rápido. Aprovecha las leyes de la física cuántica para resolver de otra manera **unos pocos tipos de problemas**: simular moléculas y materiales, o encontrar los factores de un número enorme, que es lo que protege buena parte del cifrado.
+Un ordenador cuántico no es un ordenador normal más rápido, ni [prueba todas las respuestas a la vez](https://pingarates.github.io/conceptos/ventaja-cuantica/). Aprovecha las leyes de la física cuántica para resolver de otra manera **[unos pocos tipos de problemas](https://pingarates.github.io/libro/que-puede-hacer/)**: [simular moléculas y materiales](https://pingarates.github.io/conceptos/simular-materia/), o encontrar los factores de un número enorme, que es lo que protege buena parte del cifrado.
 
-Su unidad es el **cúbit**, y se equivoca mucho. Por eso se juntan muchos cúbits **físicos** para formar uno **lógico**, que vigila y corrige sus propios errores. Cuando leas que una empresa tiene «tantos cúbits», pregunta de cuáles: los que cuentan para hacer algo útil son los lógicos.
+Su unidad es el [**cúbit**](https://pingarates.github.io/conceptos/cubit/), y se equivoca mucho. Por eso se juntan muchos cúbits **físicos** para formar uno **lógico**, que [vigila y corrige sus propios errores](https://pingarates.github.io/conceptos/correccion-errores/). Cuando leas que una empresa tiene «tantos cúbits», pregunta de cuáles: los que cuentan para hacer algo útil son los lógicos.
+
+Si quieres entender la física que hay detrás, el blog **Les Pingarates** la explica desde cero en [Cómo calcula un ordenador cuántico](https://pingarates.github.io/libro/como-calcula/).
 
 ## Lo que la IA ya hace por la cuántica
 
@@ -40,7 +42,7 @@ Queda un camino indirecto: que los ordenadores cuánticos ayuden a descubrir mat
 
 ## Donde se cruzan antes: el cifrado
 
-Un ordenador cuántico lo bastante grande rompería el cifrado RSA y el de curva elíptica, los que protegen bancos, mensajes y criptomonedas. La pregunta es cómo de grande, y la respuesta no deja de encoger.
+Un ordenador cuántico lo bastante grande rompería el cifrado RSA y el de curva elíptica, los que protegen bancos, mensajes y criptomonedas. Lo haría con el [algoritmo de Shor](https://pingarates.github.io/conceptos/shor-grover/). La pregunta es cómo de grande, y la respuesta no deja de encoger.
 
 ![Cúbits físicos necesarios para romper una clave RSA de 2048 bits, según tres estimaciones teóricas.](/img/cubits-rsa.svg)
 
@@ -76,6 +78,7 @@ Nuestra lectura: máquinas útiles para la ciencia hacia el final de la década,
 
 ## Para leer más
 
+- Les Pingarates, [Ordenadores cuánticos: qué está demostrado y qué está prometido](https://pingarates.github.io/conceptos/estado-cuantica/): la situación a 1 de enero de 2027, con anuncios, réplicas y plazos. En español y para todos los públicos.
 - Alexeev y otros, [*Artificial Intelligence for Quantum Computing*](https://arxiv.org/abs/2411.09131): el repaso de referencia sobre cómo ayuda la IA a la cuántica. Varios de sus autores son de NVIDIA.
 - Chen y otros, [*When AI meets quantum information*](https://arxiv.org/abs/2607.00365) (julio de 2026): las dos direcciones, con sus límites.
 - Hoefler, Häner y Troyer, [*Disentangling Hype from Practicality*](https://arxiv.org/abs/2307.00523): corto y claro sobre qué problemas merecen un ordenador cuántico.

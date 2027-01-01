@@ -12,7 +12,7 @@ El medio económico chino Caixin contó el 26 de diciembre, citando a varias fue
 Desde entonces:
 
 - Varios bancos chinos han **endurecido los pagos directos de empresas**, con límites por la noche ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks)).
-- Los tres mayores bancos del país, ICBC, Agricultural Bank y China Construction Bank, subirán **entre un 10 y un 15 %** su gasto en ciberseguridad en 2027 por miedo a los ataques con IA, sobre todo para probar el cifrado resistente a ordenadores cuánticos ([Reuters](https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/)).
+- Los tres mayores bancos del país, ICBC, Agricultural Bank y China Construction Bank, subirán **entre un 10 y un 15 %** su gasto en ciberseguridad en 2027 por miedo a los ataques con IA, sobre todo para probar el cifrado resistente a [ordenadores cuánticos](https://pingarates.github.io/conceptos/shor-grover/) ([Reuters](https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/)).
 
 **Lo que no se sabe.** Qué papel tuvo la IA exactamente: lo dicen fuentes del sector sin nombre, y las técnicas descritas no requieren IA. Tampoco hay lista oficial de víctimas ni se sabe si hay un solo atacante.
 

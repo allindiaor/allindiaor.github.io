@@ -14,7 +14,7 @@ Lo importante:
 - Una parte de la prueba está comprobada en Lean, pero el propio artículo avisa: «en esta versión, ninguna parte del trabajo ha sido a la vez comprobada y entendida por un humano».
 - El 5 de diciembre, OpenAI y Anthropic ya habían anunciado que sus investigadores encontraron debilidades en parte de las matemáticas del cifrado, sin peligro inmediato.
 
-Por qué importa: es una idea nueva en un campo muy estudiado durante décadas, y la ha tenido en gran parte una IA. Que no sirva hoy no quiere decir que no vaya a mejorar: los expertos recomiendan a las empresas que vayan preparando el paso al cifrado poscuántico.
+Por qué importa: es una idea nueva en un campo muy estudiado durante décadas, y la ha tenido en gran parte una IA. Que no sirva hoy no quiere decir que no vaya a mejorar: los expertos recomiendan a las empresas que vayan preparando el paso al cifrado poscuántico, pensado para resistir también a los ordenadores cuánticos y su [algoritmo de Shor](https://pingarates.github.io/conceptos/shor-grover/) (explicado en Les Pingarates).
 
 [Automatización de la I+D](#c-automatizacion-id-ia) · [Ciberataques con IA](#c-ciberataques-ia)
 
