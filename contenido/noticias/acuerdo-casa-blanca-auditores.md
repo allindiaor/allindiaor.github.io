@@ -7,6 +7,8 @@ etiquetas: [gobernanza, laboratorios, evaluacion]
 icono: balanza
 color: azul
 ---
+**Actualización (1 de enero de 2027):** según Semafor, la Casa Blanca dice que OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon y Microsoft **cumplieron el plazo del 31 de diciembre**: han contratado empresas independientes, creado equipos internos de garantía y comités de seguridad en sus consejos de administración ([AI Weekly, que resume a Semafor](https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and)). Pero **no se ha dicho quiénes son los auditores** ni qué acceso tendrán, y el acuerdo sigue sin ser obligatorio.
+
 El 29 de septiembre, Trump y los jefes de Anthropic, OpenAI, Google, Meta, xAI y Nvidia firmaron el [Acuerdo de la Casa Blanca sobre la superinteligencia](https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence), un compromiso **voluntario** de vigilar sus modelos con controles internos, equipos que comprueben esos controles, **auditores externos** y comités independientes en sus consejos. En diciembre se sumaron Amazon y Microsoft.
 
 El acuerdo no tenía fechas. El 3 de diciembre, el grupo de trabajo de la Casa Blanca sobre IA, presidido por el director de Inteligencia Nacional, les puso dos ([The Next Web](https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord)):

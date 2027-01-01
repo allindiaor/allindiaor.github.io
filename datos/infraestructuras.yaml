@@ -617,6 +617,106 @@
   fuentes:
     - {titulo: "Ara, 19-12-2026", url: "https://en.ara.cat/economy/wave-of-cyberattacks-affects-companies-and-institutions_1_5948647.html"}
 
+- id: espana-kutxabank
+  titulo: "Kutxabank avisa a sus clientes de un robo de datos en un proveedor"
+  estado: sin-ia
+  sectores: [finanzas]
+  fecha: 2026-12-21
+  pais: España
+  quien: Kutxabank
+  resumen: "Acceso no autorizado a servidores de un proveedor tecnológico con formularios de contacto; según el banco, no hay datos bancarios afectados."
+  que_paso: |
+    El **21 de diciembre** Kutxabank comunicó un acceso no autorizado a servidores de un **proveedor tecnológico externo** que alojan webs secundarias y formularios de contacto con datos personales. Aisló los servidores y empezó a avisar uno a uno a los afectados. Según su primer análisis, no hay datos bancarios afectados. No ha dado cifra de afectados. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "La banca es infraestructura crítica, y los datos de contacto robados sirven para estafas dirigidas a sus clientes."
+  fuentes:
+    - {titulo: "Zona Movilidad, 23-12-2026", url: "https://www.zonamovilidad.es/cajamar-kutxabank-sufren-ciberataques-comprometen-datos-personales-clientes"}
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-cajamar
+  titulo: "Cajamar detecta un acceso no autorizado a sistemas internos"
+  estado: sin-ia
+  sectores: [finanzas]
+  fecha: 2026-12-22
+  pais: España
+  quien: Cajamar
+  resumen: "Acceso no autorizado a sistemas internos que pudo exponer datos personales de clientes; según el banco, no datos bancarios."
+  que_paso: |
+    El **22 de diciembre** Cajamar hizo público un **acceso no autorizado a sistemas internos**. No ha dicho cuándo ocurrió ni qué datos personales pudieron verse expuestos; según su primer análisis, no hay datos bancarios afectados. Avisa de posibles estafas que suplanten al banco. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Segundo banco afectado en dos días; no hay relación conocida con el caso de Kutxabank."
+  fuentes:
+    - {titulo: "Zona Movilidad, 23-12-2026", url: "https://www.zonamovilidad.es/cajamar-kutxabank-sufren-ciberataques-comprometen-datos-personales-clientes"}
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-mapfre
+  titulo: "Roban datos de clientes de Mapfre con credenciales de corredurías"
+  estado: sin-ia
+  sectores: [finanzas]
+  fecha: 2026-11-30
+  pais: España
+  quien: Mapfre
+  resumen: "Acceso al portal de intermediarios con credenciales válidas de varias corredurías: nombre, DNI, datos de pólizas y, a veces, la cuenta bancaria."
+  que_paso: |
+    A finales de noviembre se detectó un acceso no autorizado al **portal de intermediarios** de Mapfre con **credenciales válidas** de usuarios de varias corredurías. Se expusieron nombre, DNI, datos de pólizas y de cobro y, en algunos casos, la cuenta bancaria de pago. Los avisos a clientes se conocieron el 22 de diciembre. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Como en Hacienda, se entra con credenciales legítimas de intermediarios: el eslabón débil es la cadena de proveedores."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-sanitas
+  titulo: "Accesos masivos a la aplicación MiSanitas exponen la lista de informes médicos"
+  estado: sin-ia
+  sectores: [sanidad, finanzas]
+  fecha: 2026-11-24
+  pais: España
+  quien: Sanitas
+  resumen: "Intentos masivos de acceso a la app MiSanitas, algunos con éxito: nombre, DNI y la lista de informes médicos con fechas y especialidades, no su contenido."
+  que_paso: |
+    El **24 de noviembre** Sanitas detectó **intentos masivos de acceso no autorizado** a su aplicación MiSanitas, algunos con éxito. Se expusieron nombre, DNI y la **lista de informes médicos** con fechas y especialidades, pero no su contenido. Lo admitió el 27 de noviembre. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Los datos de salud son de los más sensibles, y los accesos masivos automatizados son justo lo que la IA abarata."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-iberia
+  titulo: "Acceso no autorizado al sistema de equipaje perdido de Iberia"
+  estado: sin-ia
+  sectores: [transporte]
+  fecha: 2026-12-25
+  pais: España
+  quien: Iberia
+  resumen: "Se expusieron nombre, contacto, número de billete, ruta y dirección de entrega de pasajeros con equipaje perdido."
+  que_paso: |
+    Iberia avisó hacia el **25 de diciembre** de un acceso no autorizado a su **sistema de equipaje perdido**. Se expusieron nombre, datos de contacto, número de billete, ruta y dirección de entrega. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Se suma a Aena y Renfe: la oleada toca ya los tres grandes operadores del transporte en España."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-seur
+  titulo: "Robo de datos de clientes y destinatarios en la plataforma SEUR Pro"
+  estado: sin-ia
+  sectores: [transporte]
+  fecha: 2026-12-11
+  pais: España
+  quien: SEUR
+  resumen: "Incidente en SEUR Pro, su plataforma para empresas: nombre, dirección, teléfono y correo de clientes y destinatarios."
+  que_paso: |
+    El **11 de diciembre** SEUR confirmó un incidente en **SEUR Pro**, su plataforma para empresas, con nombre, dirección, teléfono y correo de clientes y destinatarios; avisó el 12. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Con GLS, dos grandes de la paquetería: datos perfectos para falsos avisos de entrega."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
+- id: espana-atib
+  titulo: "Roban un certificado de sello electrónico a la Agencia Tributaria de las Illes Balears"
+  estado: sin-ia
+  sectores: [administracion]
+  fecha: 2026-12-10
+  pais: España
+  quien: Agencia Tributaria de las Illes Balears (ATIB)
+  resumen: "Robo de credenciales de bases de datos y de un certificado de sello electrónico, ya revocado."
+  que_paso: |
+    Hacia el **9-10 de diciembre** se robaron a la Agencia Tributaria balear **credenciales de bases de datos y un certificado de sello electrónico**, que ya se ha revocado. Se conoció hacia el 16 de diciembre. [Noticia](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Un sello electrónico robado permite firmar como si fuera la propia Administración."
+  fuentes:
+    - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
+
 - id: francia-oleada
   titulo: "Francia culpa a la IA de una oleada de ciberataques «sin precedentes»"
   estado: aviso
