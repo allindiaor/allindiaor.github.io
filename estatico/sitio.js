@@ -87,23 +87,76 @@
   }
 })();
 
-// Filtro por sector en /infraestructuras/
+// /infraestructuras/: filtro por sector, calendario y cambio de vista (por fecha o por tipo)
 (function () {
   var botones = document.querySelectorAll('.chip-filtro');
   if (!botones.length) return;
+  function todos(sel, raiz) { return Array.prototype.slice.call((raiz || document).querySelectorAll(sel)); }
+  function visibles(raiz, sel) { return todos(sel, raiz).filter(function (x) { return !x.hidden; }).length; }
+  function total(raiz, n) {
+    var t = raiz.querySelector('[data-total]');
+    if (t) t.textContent = n ? n + (n === 1 ? ' caso' : ' casos') : 'sin casos';
+  }
+
   botones.forEach(function (b) {
     b.addEventListener('click', function () {
       var s = b.getAttribute('data-sector');
       botones.forEach(function (x) { x.classList.toggle('activo', x === b); });
-      document.querySelectorAll('.bloque-infra').forEach(function (bloque) {
-        var visibles = 0;
-        bloque.querySelectorAll('.reto').forEach(function (t) {
-          var ok = !s || (' ' + t.getAttribute('data-sectores') + ' ').indexOf(' ' + s + ' ') >= 0;
-          t.hidden = !ok; if (ok) visibles++;
-        });
-        bloque.hidden = !visibles;
+      todos('[data-sectores]').forEach(function (t) {
+        t.hidden = !!s && (' ' + t.getAttribute('data-sectores') + ' ').indexOf(' ' + s + ' ') < 0;
       });
+      todos('.bloque-infra').forEach(function (x) { x.hidden = !visibles(x, '.reto'); });
+      todos('.dia-infra').forEach(function (x) { x.hidden = !visibles(x, '.caso-dia'); });
+      todos('.mes-infra').forEach(function (x) { var n = visibles(x, '.caso-dia'); x.hidden = !n; total(x, n); });
+      todos('.ci-con, .ci-sin-dia').forEach(function (x) { x.classList.toggle('ci-vacio', !visibles(x, '.marca-caso')); });
+      todos('.ci-mes').forEach(function (x) { total(x, visibles(x, '.marca-caso')); });
     });
   });
-})();
 
+  // Dos vistas del mismo registro; sin JavaScript se ven las dos seguidas.
+  var vistas = document.querySelector('.vistas-infra');
+  if (!vistas) return;
+  function ver(v) {
+    todos('button', vistas).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-vista') === v)); });
+    document.getElementById('vista-fecha').hidden = v !== 'fecha';
+    document.getElementById('vista-tipo').hidden = v !== 'tipo';
+  }
+  vistas.hidden = false;
+  ver('fecha');
+  todos('button', vistas).forEach(function (b) { b.addEventListener('click', function () { ver(b.getAttribute('data-vista')); }); });
+
+  // Un enlace a un día abre su mes; un enlace a un tipo (#ia, #aviso…) cambia de vista.
+  function ir(id) {
+    var destino = id && document.getElementById(id);
+    if (!destino || !destino.closest('#vista-fecha, #vista-tipo')) return;
+    ver(destino.closest('#vista-tipo') ? 'tipo' : 'fecha');
+    var mes = destino.closest('details'); if (mes) mes.open = true;
+    todos('.dia-marcado').forEach(function (x) { x.classList.remove('dia-marcado'); });
+    if (destino.classList.contains('dia-infra')) destino.classList.add('dia-marcado');
+    destino.scrollIntoView();
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('.ci-con, .ci-sin-dia, .marcador-4 a');
+    if (a) ir(a.hash.slice(1));
+  });
+  addEventListener('hashchange', function () { ir(location.hash.slice(1)); });
+
+  var meses = document.querySelector('.ci-meses'), mover = document.querySelector('.ci-botones');
+  mover.hidden = false;
+  meses.scrollLeft = meses.scrollWidth;
+  function limites() {
+    var b = mover.querySelectorAll('button');
+    b[0].disabled = meses.scrollLeft < 4;
+    b[1].disabled = meses.scrollLeft + meses.clientWidth > meses.scrollWidth - 4;
+  }
+  todos('button', mover).forEach(function (b) {
+    b.addEventListener('click', function () {
+      var paso = meses.children.length > 1 ? meses.children[1].offsetLeft - meses.children[0].offsetLeft : meses.clientWidth;
+      meses.scrollBy({ left: paso * Number(b.getAttribute('data-mover')) });
+    });
+  });
+  meses.addEventListener('scroll', limites);
+  addEventListener('resize', limites);
+  limites();
+  ir(location.hash.slice(1));
+})();
