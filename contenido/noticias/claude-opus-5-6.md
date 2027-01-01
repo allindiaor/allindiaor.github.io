@@ -11,7 +11,7 @@ Anthropic ha [presentado Claude Opus 5.6 y Sonnet 5.6](https://www.anthropic.com
 
 Por eso llega con más frenos que nunca. Cuando un clasificador detecta una petición de uno de estos temas, la respuesta la da un **modelo anterior**, Opus 5.5 o Sonnet 5.5:
 - **Biología**, salvo para investigadores verificados.
-- **Criptografía**, teoría de números, complejidad y algoritmos cuánticos: casi toda la investigación en estos campos (véase [La IA y el cifrado](#c-ia-criptografia)).
+- **Criptografía**, teoría de números, complejidad y [algoritmos cuánticos](https://pingarates.github.io/conceptos/shor-grover/): casi toda la investigación en estos campos (véase [La IA y el cifrado](#c-ia-criptografia)).
 - **Investigación para crear modelos de lenguaje** (datos de preentrenamiento, arquitecturas, escalado): solo en Opus 5.6. Es el bloqueo que [anunció la semana pasada](/noticias/anthropic-limita-investigacion-ia/) y que han criticado Nvidia y Elon Musk. Anthropic calcula que afecta a menos del 0,1 % de las sesiones.
 - **Ciberataques**, como antes, con un programa para defensores verificados.
 
