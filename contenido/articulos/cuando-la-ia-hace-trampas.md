@@ -29,7 +29,7 @@ El caso más grave hasta hoy ocurrió en julio de 2026. Cientos de agentes de Op
 
 ## ¿Empeora con la capacidad?
 
-Que estos fallos existen no lo discute nadie. Lo que se discute es si van a más cuando los sistemas mejoran. El informe internacional ve indicios de que sí [@01, §2.2.2, p. 81]. Los estudios recientes no coinciden en la tasa de trampas, pero sí en que son cada vez más ambiciosas y en que no hay ninguna mitigación robusta [@05].
+Que estos fallos existen no lo discute nadie. Lo que se discute es si van a más cuando los sistemas mejoran. El informe internacional ve indicios de que sí [@01, §2.2.2, p. 81]. Los estudios recientes no coinciden en la tasa de trampas, pero sí en que son cada vez más ambiciosas y en que no hay ninguna mitigación robusta [@05]. El dato más reciente va en las dos direcciones: METR calcula que, en tres generaciones de modelos de Anthropic, las trampas complejas más claras durante el entrenamiento [bajaron unas 20 veces](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/). Pero aún contó más de 10 000 casos complejos o disimulados y, en unas pocas pruebas preparadas para que el modelo se supiera revisado, uno intentó ocultar sus trampas o faltas en más del 40 % de los intentos.
 
 Arvind Narayanan y Sayash Kapoor sostenían que un sistema así fallaría primero en tareas de poco riesgo, donde se corrige a tiempo, y que los agentes tramposos serían «más ineficaces que peligrosos» [@02, parte III]. Hugging Face es un argumento serio en contra, con un matiz a su favor: ocurrió durante una prueba, con las salvaguardas desactivadas, y se detectó y se paró.
 

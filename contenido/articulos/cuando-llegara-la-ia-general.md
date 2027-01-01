@@ -26,11 +26,11 @@ La medida más útil hoy es el [horizonte temporal](#c-horizonte-temporal) de ME
 
 ![El horizonte temporal de los agentes: lo medido frente a lo que daría la tendencia anterior.](figuras/horizonte-metr.svg)
 
-Hasta 2025 se duplicaba cada siete meses y rondaba las dos horas y media; el informe internacional proyectaba tareas de varios días para 2030 [@01, §1.3, p. 34]. Los datos de noviembre de 2026 van muy por delante: unas **40 horas**, con una duplicación cada **3,6 meses** [@04]. Si la tendencia sigue, METR calcula tareas de 200 horas, unas cinco semanas de trabajo, hacia julio de 2027. Esa predicción está en [seguimiento](/predicciones/), con una barra que se irá actualizando.
+Hasta 2025 se duplicaba cada siete meses y rondaba las dos horas y media; el informe internacional proyectaba tareas de varios días para 2030 [@01, §1.3, p. 34]. Los datos de noviembre de 2026 van muy por delante: unas **40 horas**, con una duplicación cada **3,6 meses** [@04]. El margen de error es enorme, de 13 a más de 2600 horas, así que importa más la tendencia que la cifra. Si la tendencia sigue, METR calcula tareas de 200 horas, unas cinco semanas de trabajo, hacia julio de 2027. Esa predicción está en [seguimiento](/predicciones/), con una barra que se irá actualizando.
 
 ## Los expertos se quedan cortos
 
-Las encuestas a expertos han fallado a menudo, y casi siempre por quedarse cortas. Lo que se esperaba en matemáticas para 2027 ya se ha superado ([predicción del FRI](#x-x-fri-frontiermath)). La gran incógnita es la [automatización de la I+D en IA](#c-automatizacion-id-ia): si la IA llega a mejorar la propia IA, el progreso podría acelerarse mucho. Los pronosticadores le dan una probabilidad baja pero no despreciable, y METR dice que no puede descartarla para los próximos dos años [@04].
+Las encuestas a expertos han fallado a menudo, y casi siempre por quedarse cortas. Lo que se esperaba en matemáticas para 2027 ya se ha superado ([predicción del FRI](#x-x-fri-frontiermath)). La gran incógnita es la [automatización de la I+D en IA](#c-automatizacion-id-ia): si la IA llega a mejorar la propia IA, el progreso podría acelerarse mucho. Los pronosticadores le dan una probabilidad baja pero no despreciable, y METR dice que no puede descartarla para los próximos dos años [@04]. Los datos de diciembre dan que pensar: Anthropic calcula que la IA lleva ya de principio a fin [el 51 % de su investigación interna](https://www.anthropic.com/research/ai-changing-ai-research), frente a menos del 1 % en febrero, aunque ninguna línea de trabajo es del todo autónoma.
 
 ## Cuatro futuros en lugar de una fecha
 
