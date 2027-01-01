@@ -41,5 +41,7 @@ x-anthropic-aeci-2028:
     fuente: "https://anthropic.com/research/working-papers/2026-04"
 x-hinton-chernobil-2027:
   corto: "Un «Chernóbil» de la IA antes de 2028"
+x-musk-superinteligencia-2027:
+  corto: "Musk: superinteligencia en 2027"
 x-suleyman-pausa-2027:
   corto: "Un desastre obligará a frenar la IA en 2027"
