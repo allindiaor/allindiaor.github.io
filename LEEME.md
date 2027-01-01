@@ -80,3 +80,5 @@ Cada publicación compara las huellas del contenido (`huellas.json`) con las de 
 ## Ataques a infraestructuras (/infraestructuras/)
 
 Registro en `datos/infraestructuras.yaml`, generado por `infraestructuras.py`. Cada caso: id, titulo, estado (`ia`, `laboratorio`, `sin-ia`, `aviso`), sectores (agua, energia, finanzas, sanidad, transporte, telecomunicaciones, alimentacion, administracion, industria), fecha (con `solo_mes: true` si solo se sabe el mes), pais, quien, resumen, que_paso, por_que_importa y fuentes. La revisión diaria añade aquí cada caso nuevo.
+
+El calendario «Día a día» y la lista «Por fecha» salen solos de ese mismo archivo: no hay que mantener nada aparte. `fecha` es el día del ataque o, si no se sabe, el día en que se conoció; con `solo_mes: true` el caso aparece como «Sin día exacto». Cada día con casos tiene su enlace, por ejemplo `/infraestructuras/#dia-2026-12-18`.

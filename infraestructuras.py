@@ -1,6 +1,8 @@
 """Sección «Ataques a infraestructuras» (/infraestructuras/), a partir de datos/infraestructuras.yaml."""
+import calendar
 import datetime as dt
 import html
+import itertools
 import re
 
 import yaml
@@ -22,6 +24,7 @@ SECTORES = {"agua": "Agua", "energia": "Energía", "finanzas": "Finanzas", "sani
             "administracion": "Administración", "industria": "Industria"}
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+DIAS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
 ARTICULO = "/articulos/infraestructuras-criticas/"
 
 
@@ -48,7 +51,7 @@ def cargar(raiz):
         if malos or not isinstance(c.get("fecha"), dt.date):
             raise SystemExit(f"Sector o fecha no válidos en datos/infraestructuras.yaml ({c.get('id')}): {malos or c.get('fecha')!r}")
         c["url"] = f"/infraestructuras/{c['id']}/"
-    casos.sort(key=lambda c: c["fecha"], reverse=True)
+    casos.sort(key=lambda c: (-c["fecha"].toordinal(), list(ESTADOS).index(c["estado"])))  # el mismo día, primero los ataques con IA
     return casos
 
 
@@ -76,6 +79,83 @@ def tarjeta(c):
             f'<span class="reto-pie">{meta}</span></a>')
 
 
+def n_casos(n):
+    return f"{n} caso" + ("" if n == 1 else "s")
+
+
+def atributo_sectores(c):
+    return f'data-sectores="{" ".join(c.get("sectores", []))}"'
+
+
+def marca(c):
+    return f'<i class="marca-caso mc-{c["estado"]}" {atributo_sectores(c)}></i>'
+
+
+def meses_calendario(casos, hoy):
+    """Meses seguidos hasta hoy. Si hay un hueco de más de tres meses sin casos, el calendario empieza después (lo anterior queda en la lista)."""
+    con_casos = {c["fecha"].year * 12 + c["fecha"].month - 1 for c in casos}
+    ultimo = max(con_casos | {hoy.year * 12 + hoy.month - 1})
+    primero = ultimo
+    for m in sorted(con_casos, reverse=True):
+        if primero - m > 4:
+            break
+        primero = min(primero, m)
+    return [divmod(m, 12) for m in range(primero, ultimo + 1)]
+
+
+def calendario(casos, hoy):
+    meses = []
+    for ano, m0 in meses_calendario(casos, hoy):
+        del_mes = [c for c in casos if (c["fecha"].year, c["fecha"].month) == (ano, m0 + 1)]
+        celdas = ['<span class="dia-sem" aria-hidden="true">' + d + "</span>" for d in "LMXJVSD"]
+        celdas += ["<span></span>"] * dt.date(ano, m0 + 1, 1).weekday()
+        for d in range(1, calendar.monthrange(ano, m0 + 1)[1] + 1):
+            f = dt.date(ano, m0 + 1, d)
+            lista = [c for c in del_mes if c["fecha"] == f and not c.get("solo_mes")]
+            clase = "ci-dia" + (" ci-hoy" if f == hoy else "")
+            if lista:
+                celdas.append(f'<a class="{clase} ci-con" href="#dia-{f}" title="{esc(" · ".join(c["titulo"] for c in lista))}" '
+                              f'aria-label="{d} de {MESES[m0]}: {n_casos(len(lista))}"><b>{d}</b>'
+                              f'<span class="ci-marcas">{"".join(marca(c) for c in lista)}</span></a>')
+            else:
+                celdas.append(f'<span class="{clase}"><b>{d}</b></span>')
+        sin_dia = [c for c in del_mes if c.get("solo_mes")]
+        pie = (f'<a class="ci-sin-dia" href="#mes-{ano}-{m0 + 1:02d}-sin-dia">{"".join(marca(c) for c in sin_dia)} Sin día exacto</a>' if sin_dia else "")
+        meses.append(f'<div class="ci-mes"><h3>{MESES[m0].capitalize()} de {ano} <span class="ci-total" data-total>{n_casos(len(del_mes)) if del_mes else "sin casos"}</span></h3>'
+                     f'<div class="ci-rejilla">{"".join(celdas)}</div>{pie}</div>')
+    leyenda = "".join(f'<span><i class="marca-caso mc-{e}"></i> {v[0]}</span>' for e, v in ESTADOS.items())
+    return ('<section class="cal-infra" aria-labelledby="cal-infra-t"><div class="ci-cab"><h2 id="cal-infra-t" class="titulo-seccion">Día a día</h2>'
+            '<div class="ci-botones" hidden><button type="button" class="boton-icono" data-mover="-1" aria-label="Meses anteriores">‹</button>'
+            '<button type="button" class="boton-icono" data-mover="1" aria-label="Meses siguientes">›</button></div></div>'
+            f'<div class="ci-leyenda">{leyenda}</div><div class="ci-meses" tabindex="0" role="group" aria-label="Calendario por meses">{"".join(meses)}</div>'
+            '<p class="cal-nota">Cada marca es un caso; pulsa un día para ver qué pasó. La fecha es la del ataque o, si no se sabe, la del día en que se conoció. '
+            'El registro empezó el 20 de diciembre de 2026: lo anterior está menos completo, así que más marcas no siempre significa más ataques.</p></section>')
+
+
+def caso_lista(c):
+    meta = " · ".join(esc(x) for x in [c.get("pais", "")] + [SECTORES[s] for s in c.get("sectores", [])] if x)
+    return (f'<a class="caso-dia" href="{c["url"]}" {atributo_sectores(c)}><span class="caso-cab">{marca(c)}{sello(c)}</span>'
+            f'<strong>{esc(c["titulo"])}</strong><span class="caso-meta">{meta}</span></a>')
+
+
+def lista_por_fecha(casos):
+    meses = []
+    for (ano, mes), grupo in itertools.groupby(casos, key=lambda c: (c["fecha"].year, c["fecha"].month)):
+        grupo = list(grupo)
+        dias = []
+        con_dia = [c for c in grupo if not c.get("solo_mes")]
+        for f, lista in itertools.groupby(con_dia, key=lambda c: c["fecha"]):
+            dias.append(f'<div class="dia-infra" id="dia-{f}"><div class="dia-fecha"><strong>{f.day}</strong><span>{DIAS[f.weekday()]}</span></div>'
+                        f'<div class="dia-casos">{"".join(caso_lista(c) for c in lista)}</div></div>')
+        sin_dia = [c for c in grupo if c.get("solo_mes")]
+        if sin_dia:
+            dias.append(f'<div class="dia-infra" id="mes-{ano}-{mes:02d}-sin-dia"><div class="dia-fecha"><span>Sin día exacto</span></div>'
+                        f'<div class="dia-casos">{"".join(caso_lista(c) for c in sin_dia)}</div></div>')
+        meses.append(f'<details class="mes-infra"{" open" if len(meses) < 2 else ""}><summary>{MESES[mes - 1].capitalize()} de {ano} '
+                     f'<span data-total>{n_casos(len(grupo))}</span></summary>{"".join(dias)}</details>')
+    return "".join(meses)
+
+
 def resumen_portada(casos):
     if not casos:
         return ""
@@ -84,7 +164,7 @@ def resumen_portada(casos):
     return marcador(casos) + f'<div class="lista-noticias">{filas}</div>'
 
 
-def construir(casos, escribir, pagina, cabecera_seccion, md_a_html, lateral):
+def construir(casos, escribir, pagina, cabecera_seccion, md_a_html, lateral, hoy):
     if not casos:
         return []
     usados = [s for s in SECTORES if any(s in c.get("sectores", []) for c in casos)]
@@ -101,7 +181,11 @@ def construir(casos, escribir, pagina, cabecera_seccion, md_a_html, lateral):
               + '<p class="entradilla">Registro de ataques a servicios esenciales (agua, energía, finanzas, sanidad, transporte, telecomunicaciones, alimentación) '
               'en los que interviene o podría intervenir la inteligencia artificial. Cada caso lleva un sello que separa lo confirmado de lo demostrado en laboratorio, '
               f'lo que no tiene IA demostrada y lo que solo se prevé. La explicación de fondo está en el artículo <a href="{ARTICULO}">¿Puede una IA apagar la luz?</a></p>'
-              + f'<div class="panel-pred">{marcador(casos)}</div>' + filtro + "".join(bloques))
+              + f'<div class="panel-pred">{marcador(casos)}</div><div class="registro-infra">' + filtro + calendario(casos, hoy)
+              + '<div class="vistas-infra" role="group" aria-label="Ordenar los casos" hidden>'
+              '<button type="button" data-vista="fecha" aria-pressed="true">Por fecha</button>'
+              '<button type="button" data-vista="tipo" aria-pressed="false">Por tipo de caso</button></div>'
+              + f'<div id="vista-fecha">{lista_por_fecha(casos)}</div><div id="vista-tipo">{"".join(bloques)}</div></div>')
     escribir("infraestructuras/index.html", pagina("Ataques a infraestructuras", cuerpo, "/infraestructuras/",
                                                    "Registro de ataques con IA a infraestructuras críticas (agua, energía, finanzas, sanidad, transporte), separando lo confirmado de lo demostrado en laboratorio y lo previsto.",
                                                    lateral=lateral))

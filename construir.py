@@ -502,7 +502,7 @@ def main():
 
     indice_base = base.construir(escribir, pagina, cabecera_seccion, lat) if base.ok else []
     indice_base += _retos.construir(retos, escribir, pagina, cabecera_seccion, md_a_html, lat)
-    indice_base += _infra.construir(infra, escribir, pagina, cabecera_seccion, md_a_html, lat)
+    indice_base += _infra.construir(infra, escribir, pagina, cabecera_seccion, md_a_html, lat, HOY)
 
     # Etiquetas y archivo
     for t, es in etiquetas.items():
