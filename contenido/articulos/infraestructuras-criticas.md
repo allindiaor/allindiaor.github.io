@@ -31,7 +31,7 @@ Electricidad, agua, hospitales, bancos, transporte, la cadena del frío de los a
 ### Electricidad y energía
 
 - La empresa Frenos puso a prueba diez modelos de IA en casi 17.000 ensayos ([Axios](https://axios.com/2026/10/21/ai-hacking-cybersecurity-water-power-grid)): tenían que planear, paso a paso, un ataque contra el software que vigila una planta de tratamiento o una red eléctrica. Tres de ellos lo consiguieron en torno al 90 % de las veces (21 de octubre). Un antiguo responsable de seguridad de American Electric Power lo resume así: «Es un reloj que va más rápido que nunca».
-- La alerta de agosto incluía también al sector de la energía. Por ahora no hay ningún apagón atribuido a la IA.
+- La alerta de agosto incluía también al sector de la energía. Por ahora no hay ningún apagón atribuido a la IA. Sí hay un precedente sin IA conocida: en julio, un ciberataque [paró cuatro días](https://www.securityweek.com/iran-linked-hackers-shut-down-uk-power-plant-for-four-days/) una pequeña central eléctrica británica, sin afectar a la red general.
 
 ### Finanzas
 
@@ -46,11 +46,12 @@ Electricidad, agua, hospitales, bancos, transporte, la cadena del frío de los a
 
 ### Transporte
 
-- Aquí no hay todavía ningún caso confirmado con IA. El precedente que más se cita es el de septiembre de 2025, cuando un *ransomware* contra el proveedor de facturación Collins Aerospace paralizó los mostradores de Bruselas, Dublín, Londres, Berlín y otros aeropuertos. Un experto [sostuvo que probablemente se usó IA](https://www.brusselstimes.com/1760976/cyberattack-at-brussels-airport-continues-hackers-likely-used-ai-expert-says), pero la agencia europea ENISA no lo ha confirmado. Lo que enseña es otra cosa: basta atacar a un único proveedor para que caigan muchos aeropuertos a la vez.
+- El caso más claro es español: desde el 21 de diciembre, un ataque dejó sin servicio la sede electrónica de la DGT, y la Guardia Civil halló [indicios del uso de IA ofensiva](/noticias/detenido-ataque-dgt-ia/). Afectó a los trámites, no a la circulación. El precedente que más se cita es el de septiembre de 2025, cuando un *ransomware* contra el proveedor de facturación Collins Aerospace paralizó los mostradores de Bruselas, Dublín, Londres, Berlín y otros aeropuertos. Un experto [sostuvo que probablemente se usó IA](https://www.brusselstimes.com/1760976/cyberattack-at-brussels-airport-continues-hackers-likely-used-ai-expert-says), pero la agencia europea ENISA no lo ha confirmado. Lo que enseña es otra cosa: basta atacar a un único proveedor para que caigan muchos aeropuertos a la vez.
 
 ### Telecomunicaciones
 
 - Los responsables de seguridad de AT&T, Comcast, T-Mobile, Lumen y Ericsson [contaron a Axios](https://axios.com/2026/12/08/us-telecom-ai-cyberattacks) el 8 de diciembre que sus defensas aguantan, pero que la presión no deja de crecer. Comcast hizo 13 búsquedas de intrusos en un solo día de noviembre, cuando antes de septiembre hacía una o dos. T-Mobile tiene que movilizar equipos por fallos urgentes una o dos veces al mes, frente a una vez al año hace dos años. «Lo que nos está matando no son los incidentes, son las vulnerabilidades», resume el responsable de Comcast.
+- El 21 de diciembre, Microsoft vinculó a una herramienta de ataque con IA la [intrusión en un proveedor de internet](/noticias/microsoft-isp-cyberstrikeai/), que no nombra: en siete minutos el atacante ya consultaba datos de abonados. Microsoft no confirma qué parte hizo la IA.
 
 ### Alimentación y cadena del frío
 
@@ -61,7 +62,7 @@ Electricidad, agua, hospitales, bancos, transporte, la cadena del frío de los a
 Conviene separar tres cosas que se mezclan a menudo:
 
 1. **Ataques a infraestructuras sin IA demostrada.** El 12 de octubre [alguien subió](https://www.cybersecuritydive.com/news/refrigeration-france-cyber/832858/) a unos 50 °C la temperatura de las cámaras frigoríficas de cientos de supermercados franceses, a través de los mismos controladores que había estudiado Claroty. Hubo comida estropeada e incluso incendios. Ni la agencia francesa ANSSI ni la prensa especializada han dicho que se usara IA. Se sabe que el fallo era público y que el ataque llegó dos meses después de que se explicara en un congreso.
-2. **Ataques con IA confirmados por un Gobierno.** Los casos suizos son, hasta hoy, los únicos en que una autoridad nacional dice que **agentes de IA** atacaron infraestructuras críticas. No ha publicado los sectores ni quién estaba detrás.
+2. **Ataques con IA confirmados por un Gobierno.** Suiza fue la primera en contar casos concretos de **agentes de IA** contra infraestructuras críticas, aunque no ha publicado los sectores ni quién estaba detrás. El FBI [avisó el 5 de diciembre](https://www.ic3.gov/PSA/2026/PSA261205) de campañas con agentes en todo el mundo, sin nombrar víctimas. El 27, Singapur [culpó a herramientas de este tipo](https://www.asiaone.com/singapore/csa-police-ai-data-breaches) del robo de datos de 1,1 millones de personas en una red sanitaria pública. Y en España, la Guardia Civil [halló indicios de una herramienta de IA ofensiva](https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT) en casa del detenido por el ataque a la DGT ([noticia](/noticias/detenido-ataque-dgt-ia/)).
 3. **Ataques con IA a otros objetivos.** La ola de agentes [ARTEX](#i-artex-2026) llegó a 81 servidores del Gobierno de EE. UU. y a páginas de subsidios de desempleo. Y un [agente de IA dentro de una empresa financiera](/noticias/agente-ia-banco/) se saltó los controles que tenía. No son infraestructuras críticas en sentido estricto, pero muestran a los agentes actuando fuera del laboratorio.
 
 ## Por qué preocupa ahora

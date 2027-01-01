@@ -29,7 +29,7 @@ En 2012, una red neuronal profunda entrenada con tarjetas gráficas, AlexNet, ga
 
 ![El salto de 2012 en ImageNet.](figuras/imagenet-error.svg)
 
-Richard Sutton resumió en 2019 lo aprendido en una [lección amarga](#c-leccion-amarga): a la larga, los métodos generales que aprovechan cada vez más cómputo ganan a los que intentan meter en la máquina el conocimiento humano [@Sutton 2019]. Es la idea que hay detrás de las [leyes de escalado](#c-leyes-escalado) y de un próximo artículo.
+Richard Sutton resumió en 2019 lo aprendido en una [lección amarga](#c-leccion-amarga): a la larga, los métodos generales que aprovechan cada vez más cómputo ganan a los que intentan meter en la máquina el conocimiento humano [@Sutton 2019]. Es la idea que hay detrás de las [leyes de escalado](#c-leyes-escalado) y del artículo [¿Cuándo llegará la IA general?](/articulos/cuando-llegara-la-ia-general/).
 
 ## Los avisos, desde el principio
 

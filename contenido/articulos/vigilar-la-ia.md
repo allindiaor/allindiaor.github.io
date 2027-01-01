@@ -25,6 +25,8 @@ El instituto prueba los modelos de frontera antes de que salgan al mercado. Esta
 
 Los laboratorios ven lo mismo. Google DeepMind dice que su último Gemini es menos vigilable que los anteriores, y OpenAI ha informado de una caída importante en GPT-6 Astra.
 
+Y en la práctica se nota. METR probó durante el otoño la vigilancia real de los agentes internos de Anthropic: [el 85 % de los ataques simulados](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) de la primera ronda superó los dos filtros, y ninguno llegó a preocupar a los revisores humanos. Anthropic ha corregido en parte la mayoría de los fallos ([noticia](/noticias/metr-evalua-anthropic/)).
+
 ## Lo que el informe no dice
 
 Conviene leerlo con cuidado, porque el propio AISI pone límites a sus conclusiones:
