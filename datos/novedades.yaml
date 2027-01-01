@@ -2,6 +2,10 @@
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
 - fecha: 2027-01-01
+  tipo: Sección
+  texto: "Infraestructuras: nuevo calendario «Día a día» y lista por fecha, con enlace a cada caso."
+  enlace: /infraestructuras/
+- fecha: 2027-01-01
   tipo: Predicción
   texto: "Musk: superinteligencia en 2027. Los escépticos la sitúan hacia 2030."
   enlace: /predicciones/x-musk-superinteligencia-2027/
