@@ -1,6 +1,14 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2027-01-01
+  tipo: Sección
+  texto: "Infraestructuras: siete casos españoles nuevos (Kutxabank, Cajamar, Mapfre, Sanitas, Iberia, SEUR y la Agencia Tributaria balear)."
+  enlace: /infraestructuras/
+- fecha: 2027-01-01
+  tipo: Base
+  texto: "Gobernanza de la IA: los laboratorios cumplen el plazo de los auditores externos, aunque no se sabe quiénes son."
+  enlace: /conceptos/gobernanza-ia/
 - fecha: 2026-12-31
   tipo: Base
   texto: "Marcos de seguridad: Anthropic resiste los ataques y Amodei pide más seguridad aunque frene los modelos."
