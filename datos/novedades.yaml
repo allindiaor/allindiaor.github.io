@@ -1,6 +1,18 @@
 # Novedades de la página que no son artículos ni noticias (las noticias se añaden solas).
 # tipo: Base (fichas, capítulos, figuras), Sección (partes nuevas de la web) o Predicción.
 # Más recientes arriba. Texto breve, para el público: nada de notas internas.
+- fecha: 2027-01-02
+  tipo: Base
+  texto: "La IA y el cifrado: la NSA y CISA nombran los cifrados que hay que retirar ya."
+  enlace: /conceptos/ia-criptografia/
+- fecha: 2027-01-02
+  tipo: Base
+  texto: "Gobernanza de la IA: Jeffries pide pausar la IA avanzada y entra en vigor la ley RAISE de Nueva York."
+  enlace: /conceptos/gobernanza-ia/
+- fecha: 2027-01-02
+  tipo: Sección
+  texto: "Infraestructuras: Michelin y el Centro Dramático Nacional, primeros ataques de 2027."
+  enlace: /infraestructuras/
 - fecha: 2027-01-01
   tipo: Sección
   texto: "Infraestructuras: nuevo calendario «Día a día» y lista por fecha, con enlace a cada caso."

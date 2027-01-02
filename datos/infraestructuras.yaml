@@ -717,6 +717,34 @@
   fuentes:
     - {titulo: "Hard2bit: la oleada de ciberataques en España", url: "https://hard2bit.com/en/blog/spain-cyberattack-wave-2026/"}
 
+- id: michelin-2027
+  titulo: "Un ciberataque afecta a parte de los sistemas de Michelin"
+  estado: sin-ia
+  sectores: [industria]
+  fecha: 2027-01-01
+  pais: Francia
+  quien: Michelin
+  resumen: "El grupo aisló los sistemas afectados y avisa de posibles interrupciones; no ha dicho qué tipo de ataque fue ni cuándo ocurrió."
+  que_paso: |
+    El **1 de enero de 2027** Michelin comunicó que un ciberataque había afectado a «una parte de sus sistemas informáticos» y que podía alterar su actividad. Aisló los sistemas comprometidos y avisó de posibles interrupciones en algunos servicios. No ha dicho qué tipo de ataque fue, cuándo empezó ni si se robaron datos. Tiene varias fábricas en España.
+  por_que_importa: "Es la primera gran empresa industrial atacada en 2027, tras la oleada de diciembre."
+  fuentes:
+    - {titulo: "El Español, 1-1-2027", url: "https://www.elespanol.com/omicrono/20270101/centro-dramatico-nacional-michelin-primeras-victimas-oleada-ciberataques/1003744513703_0.html"}
+
+- id: espana-cdn
+  titulo: "El Centro Dramático Nacional suspende la venta de entradas por un ataque a su proveedor"
+  estado: sin-ia
+  sectores: [administracion]
+  fecha: 2027-01-01
+  pais: España
+  quien: Centro Dramático Nacional (Ministerio de Cultura)
+  resumen: "Incidente de seguridad en la empresa que le gestiona la venta de entradas; no se sabe si hay datos expuestos."
+  que_paso: |
+    El **1 de enero de 2027** el Centro Dramático Nacional, que depende del Ministerio de Cultura, suspendió la venta de entradas después de que la empresa que se la gestiona le comunicara un «incidente de seguridad». No ha dicho si se expusieron datos de los compradores. [Noticia de la oleada](/noticias/oleada-ataques-espana/).
+  por_que_importa: "Otra vez el ataque llega por un proveedor, como en Endesa, Ikea o Kutxabank."
+  fuentes:
+    - {titulo: "El Español, 1-1-2027", url: "https://www.elespanol.com/omicrono/20270101/centro-dramatico-nacional-michelin-primeras-victimas-oleada-ciberataques/1003744513703_0.html"}
+
 - id: francia-oleada
   titulo: "Francia culpa a la IA de una oleada de ciberataques «sin precedentes»"
   estado: aviso
